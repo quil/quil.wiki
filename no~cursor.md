@@ -1,0 +1,25 @@
+##no-cursor 
+
+**Category**
+`Environment`
+
+**Arguments**
+
+`[]`
+
+**Applet Only?**
+
+`true`
+
+**Original Processing Method**
+
+`noCursor()`
+
+**Docstring**
+
+```text
+Hides the cursor from view. Will not work when running the in full
+  screen (Present) mode.
+```
+
+

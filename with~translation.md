@@ -1,0 +1,28 @@
+##with-translation 
+
+**Category**
+`Transform`
+
+**Subcategory**
+`Utility Macros`
+
+**Arguments**
+
+`[translation-vector & body]`
+
+**Applet Only?**
+
+`true`
+
+**Original Processing Method**
+
+`:none`
+
+**Docstring**
+
+```text
+Performs body with translation, restores current transformation on
+  exit.
+```
+
+
