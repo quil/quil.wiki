@@ -1,9 +1,11 @@
 ##shape-mode 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Loading-&-Displaying]]
 
 **Arguments**

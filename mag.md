@@ -1,9 +1,11 @@
 ##mag 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

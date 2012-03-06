@@ -1,9 +1,11 @@
 ##curve-tangent 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Curves]]
 
 **Arguments**

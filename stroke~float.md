@@ -1,9 +1,11 @@
 ##stroke-float 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Setting]]
 
 **Arguments**

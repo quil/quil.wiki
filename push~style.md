@@ -1,6 +1,7 @@
 ##push-style 
 
 **Category**
+
 [[Structure]]
 
 **Arguments**

@@ -1,9 +1,11 @@
 ##degrees 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Trigonometry]]
 
 **Arguments**

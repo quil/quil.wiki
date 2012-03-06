@@ -1,9 +1,11 @@
 ##background-float 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Setting]]
 
 **Arguments**

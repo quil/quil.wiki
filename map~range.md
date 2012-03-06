@@ -1,9 +1,11 @@
 ##map-range 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

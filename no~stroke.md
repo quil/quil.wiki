@@ -1,9 +1,11 @@
 ##no-stroke 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Setting]]
 
 **Arguments**

@@ -1,9 +1,11 @@
 ##ambient-light 
 
 **Category**
+
 [[Lights,-Camera]]
 
 **Subcategory**
+
 [[Lights]]
 
 **Arguments**

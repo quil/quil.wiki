@@ -1,9 +1,11 @@
 ##tint-float 
 
 **Category**
+
 [[Image]]
 
 **Subcategory**
+
 [[Loading-&-Displaying]]
 
 **Arguments**

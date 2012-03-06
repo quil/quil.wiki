@@ -1,9 +1,11 @@
 ##blend 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Pixels]]
 
 **Arguments**

@@ -1,6 +1,7 @@
 ##create-graphics 
 
 **Category**
+
 [[Rendering]]
 
 **Arguments**

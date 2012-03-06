@@ -1,9 +1,11 @@
 ##curve-tightness 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Curves]]
 
 **Arguments**

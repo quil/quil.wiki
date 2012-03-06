@@ -1,9 +1,11 @@
 ##model-y 
 
 **Category**
+
 [[Lights,-Camera]]
 
 **Subcategory**
+
 [[Coordinates]]
 
 **Arguments**

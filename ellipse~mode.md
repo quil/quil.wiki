@@ -1,9 +1,11 @@
 ##ellipse-mode 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

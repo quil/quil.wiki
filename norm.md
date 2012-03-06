@@ -1,9 +1,11 @@
 ##norm 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

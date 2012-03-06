@@ -1,9 +1,11 @@
 ##stroke-cap 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

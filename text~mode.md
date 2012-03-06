@@ -1,9 +1,11 @@
 ##text-mode 
 
 **Category**
+
 [[Typography]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

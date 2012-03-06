@@ -1,9 +1,11 @@
 ##directional-light 
 
 **Category**
+
 [[Lights,-Camera]]
 
 **Subcategory**
+
 [[Lights]]
 
 **Arguments**

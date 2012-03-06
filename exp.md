@@ -1,9 +1,11 @@
 ##exp 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

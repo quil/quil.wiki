@@ -1,9 +1,11 @@
 ##pixels 
 
 **Category**
+
 [[Image]]
 
 **Subcategory**
+
 [[Pixels]]
 
 **Arguments**

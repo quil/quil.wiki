@@ -1,9 +1,11 @@
 ##constrain 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

@@ -1,9 +1,11 @@
 ##ceil 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

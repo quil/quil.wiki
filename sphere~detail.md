@@ -1,9 +1,11 @@
 ##sphere-detail 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[3D-Primitives]]
 
 **Arguments**

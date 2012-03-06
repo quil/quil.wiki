@@ -1,9 +1,11 @@
 ##lerp 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

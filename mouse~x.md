@@ -1,9 +1,11 @@
 ##mouse-x 
 
 **Category**
+
 [[Input]]
 
 **Subcategory**
+
 [[Mouse]]
 
 **Arguments**

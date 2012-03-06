@@ -1,9 +1,11 @@
 ##text-leading 
 
 **Category**
+
 [[Typography]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

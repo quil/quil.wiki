@@ -1,9 +1,11 @@
 ##background-image 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Setting]]
 
 **Arguments**

@@ -1,9 +1,11 @@
 ##begin-camera 
 
 **Category**
+
 [[Lights,-Camera]]
 
 **Subcategory**
+
 [[Camera]]
 
 **Arguments**

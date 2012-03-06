@@ -1,9 +1,11 @@
 ##mask-image 
 
 **Category**
+
 [[Image]]
 
 **Subcategory**
+
 [[Loading-&-Displaying]]
 
 **Arguments**

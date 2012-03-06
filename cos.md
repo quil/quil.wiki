@@ -1,9 +1,11 @@
 ##cos 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Trigonometry]]
 
 **Arguments**

@@ -1,9 +1,11 @@
 ##curve-detail 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Curves]]
 
 **Arguments**

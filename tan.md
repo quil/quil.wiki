@@ -1,9 +1,11 @@
 ##tan 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Trigonometry]]
 
 **Arguments**

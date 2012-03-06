@@ -1,9 +1,11 @@
 ##point-light 
 
 **Category**
+
 [[Lights,-Camera]]
 
 **Subcategory**
+
 [[Lights]]
 
 **Arguments**

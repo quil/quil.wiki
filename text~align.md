@@ -1,9 +1,11 @@
 ##text-align 
 
 **Category**
+
 [[Typography]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

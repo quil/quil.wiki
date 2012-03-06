@@ -1,9 +1,11 @@
 ##text-char 
 
 **Category**
+
 [[Typography]]
 
 **Subcategory**
+
 [[Loading-&-Displaying]]
 
 **Arguments**

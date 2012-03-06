@@ -1,9 +1,11 @@
 ##image-mode 
 
 **Category**
+
 [[Image]]
 
 **Subcategory**
+
 [[Loading-&-Displaying]]
 
 **Arguments**

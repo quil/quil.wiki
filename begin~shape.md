@@ -1,9 +1,11 @@
 ##begin-shape 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Vertex]]
 
 **Arguments**

@@ -1,6 +1,7 @@
 ##pop-style 
 
 **Category**
+
 [[Structure]]
 
 **Arguments**

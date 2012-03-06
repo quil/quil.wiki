@@ -1,9 +1,11 @@
 ##sqrt 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Calculation]]
 
 **Arguments**

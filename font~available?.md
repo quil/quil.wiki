@@ -1,9 +1,11 @@
 ##font-available? 
 
 **Category**
+
 [[Typography]]
 
 **Subcategory**
+
 [[Loading-&-Displaying]]
 
 **Arguments**

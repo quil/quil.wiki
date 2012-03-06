@@ -1,9 +1,11 @@
 ##stroke-weight 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

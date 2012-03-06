@@ -1,9 +1,11 @@
 ##set-pixel 
 
 **Category**
+
 [[Image]]
 
 **Subcategory**
+
 [[Pixels]]
 
 **Arguments**

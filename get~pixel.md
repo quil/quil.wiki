@@ -1,9 +1,11 @@
 ##get-pixel 
 
 **Category**
+
 [[Image]]
 
 **Subcategory**
+
 [[Pixels]]
 
 **Arguments**

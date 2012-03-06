@@ -1,9 +1,11 @@
 ##bezier-point 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Curves]]
 
 **Arguments**

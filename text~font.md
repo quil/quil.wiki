@@ -1,9 +1,11 @@
 ##text-font 
 
 **Category**
+
 [[Typography]]
 
 **Subcategory**
+
 [[Loading-&-Displaying]]
 
 **Arguments**

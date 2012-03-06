@@ -1,9 +1,11 @@
 ##no-fill 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Setting]]
 
 **Arguments**

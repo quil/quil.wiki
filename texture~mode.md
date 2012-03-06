@@ -1,9 +1,11 @@
 ##texture-mode 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Vertex]]
 
 **Arguments**

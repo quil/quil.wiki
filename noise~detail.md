@@ -1,9 +1,11 @@
 ##noise-detail 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Random]]
 
 **Arguments**

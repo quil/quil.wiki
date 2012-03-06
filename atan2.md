@@ -1,9 +1,11 @@
 ##atan2 
 
 **Category**
+
 [[Math]]
 
 **Subcategory**
+
 [[Trigonometry]]
 
 **Arguments**

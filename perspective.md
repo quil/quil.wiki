@@ -1,9 +1,11 @@
 ##perspective 
 
 **Category**
+
 [[Lights,-Camera]]
 
 **Subcategory**
+
 [[Camera]]
 
 **Arguments**

@@ -1,9 +1,11 @@
 ##screen-y 
 
 **Category**
+
 [[Lights,-Camera]]
 
 **Subcategory**
+
 [[Coordinates]]
 
 **Arguments**

@@ -1,9 +1,11 @@
 ##hue 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Creating-&-Reading]]
 
 **Arguments**

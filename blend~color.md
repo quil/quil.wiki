@@ -1,9 +1,11 @@
 ##blend-color 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Creating-&-Reading]]
 
 **Arguments**

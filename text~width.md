@@ -1,9 +1,11 @@
 ##text-width 
 
 **Category**
+
 [[Typography]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

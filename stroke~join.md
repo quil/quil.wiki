@@ -1,9 +1,11 @@
 ##stroke-join 
 
 **Category**
+
 [[Shape]]
 
 **Subcategory**
+
 [[Attributes]]
 
 **Arguments**

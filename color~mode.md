@@ -1,9 +1,11 @@
 ##color-mode 
 
 **Category**
+
 [[Color]]
 
 **Subcategory**
+
 [[Creating-&-Reading]]
 
 **Arguments**

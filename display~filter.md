@@ -1,9 +1,11 @@
 ##display-filter 
 
 **Category**
+
 [[Image]]
 
 **Subcategory**
+
 [[Pixels]]
 
 **Arguments**
