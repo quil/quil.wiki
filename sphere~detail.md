@@ -1,10 +1,10 @@
 ##sphere-detail 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`3D Primitives`
+[[3D-Primitives]]
 
 **Arguments**
 

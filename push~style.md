@@ -1,7 +1,7 @@
 ##push-style 
 
 **Category**
-`Structure`
+[[Structure]]
 
 **Arguments**
 

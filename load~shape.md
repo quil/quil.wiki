@@ -1,10 +1,10 @@
 ##load-shape 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Loading & Displaying`
+[[Loading-&-Displaying]]
 
 **Arguments**
 

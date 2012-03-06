@@ -1,10 +1,10 @@
 ##text-mode 
 
 **Category**
-`Typography`
+[[Typography]]
 
 **Subcategory**
-`Attributes`
+[[Attributes]]
 
 **Arguments**
 

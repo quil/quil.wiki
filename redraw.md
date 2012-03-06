@@ -1,7 +1,7 @@
 ##redraw 
 
 **Category**
-`Structure`
+[[Structure]]
 
 **Arguments**
 

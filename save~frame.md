@@ -1,10 +1,10 @@
 ##save-frame 
 
 **Category**
-`Output`
+[[Output]]
 
 **Subcategory**
-`Image`
+[[Image]]
 
 **Arguments**
 

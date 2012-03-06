@@ -1,10 +1,10 @@
 ##no-lights 
 
 **Category**
-`Lights, Camera`
+[[Lights,-Camera]]
 
 **Subcategory**
-`Lights`
+[[Lights]]
 
 **Arguments**
 

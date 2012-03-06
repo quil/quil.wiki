@@ -1,10 +1,10 @@
 ##no-tint 
 
 **Category**
-`Color`
+[[Color]]
 
 **Subcategory**
-`Loading & Displaying`
+[[Loading-&-Displaying]]
 
 **Arguments**
 

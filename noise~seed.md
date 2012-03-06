@@ -1,10 +1,10 @@
 ##noise-seed 
 
 **Category**
-`Math`
+[[Math]]
 
 **Subcategory**
-`Random`
+[[Random]]
 
 **Arguments**
 

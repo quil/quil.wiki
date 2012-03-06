@@ -1,10 +1,10 @@
 ##hour 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Time & Date`
+[[Time-&-Date]]
 
 **Arguments**
 

@@ -1,10 +1,10 @@
 ##text-char 
 
 **Category**
-`Typography`
+[[Typography]]
 
 **Subcategory**
-`Loading & Displaying`
+[[Loading-&-Displaying]]
 
 **Arguments**
 

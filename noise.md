@@ -1,10 +1,10 @@
 ##noise 
 
 **Category**
-`Math`
+[[Math]]
 
 **Subcategory**
-`Random`
+[[Random]]
 
 **Arguments**
 

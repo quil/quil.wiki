@@ -1,10 +1,10 @@
 ##acos 
 
 **Category**
-`Math`
+[[Math]]
 
 **Subcategory**
-`Trigonometry`
+[[Trigonometry]]
 
 **Arguments**
 

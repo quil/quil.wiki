@@ -1,7 +1,7 @@
 ##pop-style 
 
 **Category**
-`Structure`
+[[Structure]]
 
 **Arguments**
 

@@ -1,10 +1,10 @@
 ##blend 
 
 **Category**
-`Color`
+[[Color]]
 
 **Subcategory**
-`Pixels`
+[[Pixels]]
 
 **Arguments**
 

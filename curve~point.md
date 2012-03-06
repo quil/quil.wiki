@@ -1,10 +1,10 @@
 ##curve-point 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Curves`
+[[Curves]]
 
 **Arguments**
 

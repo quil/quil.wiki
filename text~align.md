@@ -1,10 +1,10 @@
 ##text-align 
 
 **Category**
-`Typography`
+[[Typography]]
 
 **Subcategory**
-`Attributes`
+[[Attributes]]
 
 **Arguments**
 

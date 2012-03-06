@@ -1,7 +1,7 @@
 ##cursor-image 
 
 **Category**
-`Environment`
+[[Environment]]
 
 **Arguments**
 

@@ -1,10 +1,10 @@
 ##perspective 
 
 **Category**
-`Lights, Camera`
+[[Lights,-Camera]]
 
 **Subcategory**
-`Camera`
+[[Camera]]
 
 **Arguments**
 

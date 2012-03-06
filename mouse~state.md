@@ -1,10 +1,10 @@
 ##mouse-state 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Mouse`
+[[Mouse]]
 
 **Arguments**
 

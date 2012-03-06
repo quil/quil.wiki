@@ -1,10 +1,10 @@
 ##ellipse 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`2D Primitives`
+[[2D-Primitives]]
 
 **Arguments**
 

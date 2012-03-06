@@ -1,7 +1,7 @@
 ##scale 
 
 **Category**
-`Transform`
+[[Transform]]
 
 **Arguments**
 

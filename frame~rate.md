@@ -1,7 +1,7 @@
 ##frame-rate 
 
 **Category**
-`Environment`
+[[Environment]]
 
 **Arguments**
 

@@ -1,7 +1,7 @@
 ##screen-width 
 
 **Category**
-`Environment`
+[[Environment]]
 
 **Arguments**
 

@@ -1,10 +1,10 @@
 ##display-filter 
 
 **Category**
-`Image`
+[[Image]]
 
 **Subcategory**
-`Pixels`
+[[Pixels]]
 
 **Arguments**
 

@@ -1,7 +1,7 @@
 ##rotate-y 
 
 **Category**
-`Transform`
+[[Transform]]
 
 **Arguments**
 

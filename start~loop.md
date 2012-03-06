@@ -1,7 +1,7 @@
 ##start-loop 
 
 **Category**
-`Structure`
+[[Structure]]
 
 **Arguments**
 

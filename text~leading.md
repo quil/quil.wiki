@@ -1,10 +1,10 @@
 ##text-leading 
 
 **Category**
-`Typography`
+[[Typography]]
 
 **Subcategory**
-`Attributes`
+[[Attributes]]
 
 **Arguments**
 

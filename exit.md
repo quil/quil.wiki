@@ -1,7 +1,7 @@
 ##exit 
 
 **Category**
-`Structure`
+[[Structure]]
 
 **Arguments**
 

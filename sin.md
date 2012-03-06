@@ -1,10 +1,10 @@
 ##sin 
 
 **Category**
-`Math`
+[[Math]]
 
 **Subcategory**
-`Trigonometry`
+[[Trigonometry]]
 
 **Arguments**
 

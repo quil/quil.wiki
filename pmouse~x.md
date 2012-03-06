@@ -1,10 +1,10 @@
 ##pmouse-x 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Mouse`
+[[Mouse]]
 
 **Arguments**
 

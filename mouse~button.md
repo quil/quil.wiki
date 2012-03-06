@@ -1,10 +1,10 @@
 ##mouse-button 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Mouse`
+[[Mouse]]
 
 **Arguments**
 

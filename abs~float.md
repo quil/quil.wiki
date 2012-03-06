@@ -1,10 +1,10 @@
 ##abs-float 
 
 **Category**
-`Math`
+[[Math]]
 
 **Subcategory**
-`Calculation`
+[[Calculation]]
 
 **Arguments**
 

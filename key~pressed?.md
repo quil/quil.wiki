@@ -1,10 +1,10 @@
 ##key-pressed? 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Keyboard`
+[[Keyboard]]
 
 **Arguments**
 

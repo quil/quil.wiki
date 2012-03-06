@@ -1,7 +1,7 @@
 ##cursor 
 
 **Category**
-`Environment`
+[[Environment]]
 
 **Arguments**
 

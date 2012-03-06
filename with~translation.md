@@ -1,10 +1,10 @@
 ##with-translation 
 
 **Category**
-`Transform`
+[[Transform]]
 
 **Subcategory**
-`Utility Macros`
+[[Utility-Macros]]
 
 **Arguments**
 

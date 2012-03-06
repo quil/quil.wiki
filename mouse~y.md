@@ -1,10 +1,10 @@
 ##mouse-y 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Mouse`
+[[Mouse]]
 
 **Arguments**
 

@@ -1,7 +1,7 @@
 ##create-image 
 
 **Category**
-`Image`
+[[Image]]
 
 **Arguments**
 

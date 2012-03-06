@@ -1,10 +1,10 @@
 ##screen-x 
 
 **Category**
-`Lights, Camera`
+[[Lights,-Camera]]
 
 **Subcategory**
-`Coordinates`
+[[Coordinates]]
 
 **Arguments**
 

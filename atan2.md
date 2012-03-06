@@ -1,10 +1,10 @@
 ##atan2 
 
 **Category**
-`Math`
+[[Math]]
 
 **Subcategory**
-`Trigonometry`
+[[Trigonometry]]
 
 **Arguments**
 

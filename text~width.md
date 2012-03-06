@@ -1,10 +1,10 @@
 ##text-width 
 
 **Category**
-`Typography`
+[[Typography]]
 
 **Subcategory**
-`Attributes`
+[[Attributes]]
 
 **Arguments**
 

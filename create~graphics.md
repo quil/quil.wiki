@@ -1,7 +1,7 @@
 ##create-graphics 
 
 **Category**
-`Rendering`
+[[Rendering]]
 
 **Arguments**
 

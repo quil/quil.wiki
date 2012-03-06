@@ -1,10 +1,10 @@
 ##text-size 
 
 **Category**
-`Typography`
+[[Typography]]
 
 **Subcategory**
-`Attributes`
+[[Attributes]]
 
 **Arguments**
 

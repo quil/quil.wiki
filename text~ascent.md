@@ -1,10 +1,10 @@
 ##text-ascent 
 
 **Category**
-`Typography`
+[[Typography]]
 
 **Subcategory**
-`Metrics`
+[[Metrics]]
 
 **Arguments**
 

@@ -1,10 +1,10 @@
 ##dist 
 
 **Category**
-`Math`
+[[Math]]
 
 **Subcategory**
-`Calculation`
+[[Calculation]]
 
 **Arguments**
 

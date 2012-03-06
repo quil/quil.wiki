@@ -1,10 +1,10 @@
 ##stroke 
 
 **Category**
-`Color`
+[[Color]]
 
 **Subcategory**
-`Setting`
+[[Setting]]
 
 **Arguments**
 

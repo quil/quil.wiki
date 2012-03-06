@@ -1,10 +1,10 @@
 ##curve-detail 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Curves`
+[[Curves]]
 
 **Arguments**
 

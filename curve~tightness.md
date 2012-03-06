@@ -1,10 +1,10 @@
 ##curve-tightness 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Curves`
+[[Curves]]
 
 **Arguments**
 

@@ -1,7 +1,7 @@
 ##shear-y 
 
 **Category**
-`Transform`
+[[Transform]]
 
 **Arguments**
 

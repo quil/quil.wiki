@@ -1,10 +1,10 @@
 ##shape-mode 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Loading & Displaying`
+[[Loading-&-Displaying]]
 
 **Arguments**
 

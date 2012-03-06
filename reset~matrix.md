@@ -1,7 +1,7 @@
 ##reset-matrix 
 
 **Category**
-`Transform`
+[[Transform]]
 
 **Arguments**
 

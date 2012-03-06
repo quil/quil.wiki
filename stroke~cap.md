@@ -1,10 +1,10 @@
 ##stroke-cap 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Attributes`
+[[Attributes]]
 
 **Arguments**
 

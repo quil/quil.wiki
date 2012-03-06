@@ -1,7 +1,7 @@
 ##translate 
 
 **Category**
-`Transform`
+[[Transform]]
 
 **Arguments**
 

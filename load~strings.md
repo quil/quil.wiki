@@ -1,10 +1,10 @@
 ##load-strings 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Files`
+[[Files]]
 
 **Arguments**
 

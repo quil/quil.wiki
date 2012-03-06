@@ -1,10 +1,10 @@
 ##get-pixel 
 
 **Category**
-`Image`
+[[Image]]
 
 **Subcategory**
-`Pixels`
+[[Pixels]]
 
 **Arguments**
 

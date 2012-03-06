@@ -1,10 +1,10 @@
 ##load-bytes 
 
 **Category**
-`Input`
+[[Input]]
 
 **Subcategory**
-`Files`
+[[Files]]
 
 **Arguments**
 

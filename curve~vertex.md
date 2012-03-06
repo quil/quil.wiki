@@ -1,10 +1,10 @@
 ##curve-vertex 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Vertex`
+[[Vertex]]
 
 **Arguments**
 

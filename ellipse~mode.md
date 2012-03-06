@@ -1,10 +1,10 @@
 ##ellipse-mode 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Attributes`
+[[Attributes]]
 
 **Arguments**
 

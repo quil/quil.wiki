@@ -1,7 +1,7 @@
 ##hint 
 
 **Category**
-`Rendering`
+[[Rendering]]
 
 **Arguments**
 

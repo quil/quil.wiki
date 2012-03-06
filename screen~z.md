@@ -1,10 +1,10 @@
 ##screen-z 
 
 **Category**
-`Lights, Camera`
+[[Lights,-Camera]]
 
 **Subcategory**
-`Coordinates`
+[[Coordinates]]
 
 **Arguments**
 

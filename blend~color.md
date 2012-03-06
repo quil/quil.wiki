@@ -1,10 +1,10 @@
 ##blend-color 
 
 **Category**
-`Color`
+[[Color]]
 
 **Subcategory**
-`Creating & Reading`
+[[Creating-&-Reading]]
 
 **Arguments**
 

@@ -1,10 +1,10 @@
 ##emissive-int 
 
 **Category**
-`Lights, Camera`
+[[Lights,-Camera]]
 
 **Subcategory**
-`Material Properties`
+[[Material-Properties]]
 
 **Arguments**
 

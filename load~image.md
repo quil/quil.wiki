@@ -1,10 +1,10 @@
 ##load-image 
 
 **Category**
-`Image`
+[[Image]]
 
 **Subcategory**
-`Loading & Displaying`
+[[Loading-&-Displaying]]
 
 **Arguments**
 

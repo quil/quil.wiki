@@ -1,7 +1,7 @@
 ##delay-frame 
 
 **Category**
-`Structure`
+[[Structure]]
 
 **Arguments**
 

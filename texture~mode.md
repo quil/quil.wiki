@@ -1,10 +1,10 @@
 ##texture-mode 
 
 **Category**
-`Shape`
+[[Shape]]
 
 **Subcategory**
-`Vertex`
+[[Vertex]]
 
 **Arguments**
 

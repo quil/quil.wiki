@@ -1,10 +1,10 @@
 ##point-light 
 
 **Category**
-`Lights, Camera`
+[[Lights,-Camera]]
 
 **Subcategory**
-`Lights`
+[[Lights]]
 
 **Arguments**
 

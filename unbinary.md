@@ -1,10 +1,10 @@
 ##unbinary 
 
 **Category**
-`Data`
+[[Data]]
 
 **Subcategory**
-`Conversion`
+[[Conversion]]
 
 **Arguments**
 

@@ -1,7 +1,7 @@
 ##print-matrix 
 
 **Category**
-`Transform`
+[[Transform]]
 
 **Arguments**
 

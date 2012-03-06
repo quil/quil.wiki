@@ -1,10 +1,10 @@
 ##tint 
 
 **Category**
-`Image`
+[[Image]]
 
 **Subcategory**
-`Loading & Displaying`
+[[Loading-&-Displaying]]
 
 **Arguments**
 

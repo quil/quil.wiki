@@ -1,7 +1,7 @@
 ##no-loop 
 
 **Category**
-`Structure`
+[[Structure]]
 
 **Arguments**
 
