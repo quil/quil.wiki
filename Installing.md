@@ -46,13 +46,13 @@ Next, pull your dependencies:
 
 Finally, fire up a REPL for coding fun:
 
-```text
-∴ /Users/sam/demo/my-art
-λ lein repl
-REPL started; server listening on localhost port 23467
-user=> (use '[quil core applet])
-nil
-user=> (applet :setup (fn [] (background 20) (ellipse 50 50 80 80)) :size [500 300] :title "The moon delights the night")
-```
+ 
+    ∴ /Users/sam/demo/my-art
+    λ lein repl
+    REPL started; server listening on localhost port 23467
+    user=> (use '[quil core applet])
+    nil
+    user=> (applet :setup (fn [] (background 20) (ellipse 50 50 80 80)) :size [500 300] :title "The moon delights the night")
+
 
 Behold, your first Quil painting...
