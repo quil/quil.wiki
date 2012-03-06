@@ -30,13 +30,12 @@ Now use your super best editor to modify `project.clj`:
 
 It should look like this post-modification:
 
-    ∴ /Users/sam/tmp/tmp/my-art
-    λ cat project.clj 
-    (defproject my-art "1.0.0-SNAPSHOT"
-      :description "FIXME: write description"
-      :dependencies [[org.clojure/clojure "1.3.0"]
-                     [quil "1.0.0-SNAPSHOT"]])
-
+```text
+(defproject my-art "1.0.0-SNAPSHOT"
+  :description "FIXME: write description"
+  :dependencies [[org.clojure/clojure "1.3.0"]
+                 [quil "1.0.0-SNAPSHOT"]])
+```
 
 Next, pull your dependencies:
 
