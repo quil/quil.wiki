@@ -19,13 +19,13 @@ Now `cd` into your new project dir:
 
 Check to see if everything is in order:
 
-    ∴ /Users/sam/tmp/tmp/my-art
+    ∴ /Users/sam/demo/my-art
     λ ls
     README      project.clj src         test
 
 Now use your super best editor to modify `project.clj`:
 
-    ∴ /Users/sam/tmp/tmp/my-art
+    ∴ /Users/sam/demo/my-art
     λ emacs project.clj 
 
 It should look like this post-modification:
