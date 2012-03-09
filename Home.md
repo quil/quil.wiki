@@ -2,3 +2,4 @@ Things are still growing around here...
 
 * [[Installing]]
 * [[API]] 
+* [[Dynamic Workflow (for generic editors)|Dynamic-Workflow-(for-generic-editors)]]
