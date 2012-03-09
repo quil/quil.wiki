@@ -6,10 +6,7 @@ Let's assume you're hacking with [Notepad](http://en.wikipedia.org/wiki/Notepad_
 
 So, let's get started. First up create a new project...
 
-    ∴ /Users/sam/demo
-    λ lein new quil-workflow
-    Created new project in: /Users/sam/demo/quil-workflow
-    Look over project.clj and start coding in quil_workflow/core.clj
+    lein new quil-workflow
 
 Open notepad and edit `project.clj`. It should look as follows:
 
