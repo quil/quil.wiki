@@ -34,7 +34,7 @@ It should look like this post-modification:
 (defproject my-art "1.0.0-SNAPSHOT"
   :description "FIXME: write description"
   :dependencies [[org.clojure/clojure "1.3.0"]
-                 [quil "1.1.0"]])
+                 [quil "1.2.0"]])
 ```
 
 Next, pull your dependencies:
