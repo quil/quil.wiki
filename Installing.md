@@ -37,7 +37,7 @@ It should look like this post-modification:
   :license {:name "Eclipse Public License"
             :url "http://www.eclipse.org/legal/epl-v10.html"}
   :dependencies [ [org.clojure/clojure "1.4.0"]
-                     [quil "1.4.1"] ])
+                     [quil "1.5.0"] ])
 ```
 
 Next, pull your dependencies:
