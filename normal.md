@@ -12,7 +12,7 @@
 
 `[nx ny nz]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

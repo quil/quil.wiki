@@ -13,7 +13,7 @@
 `[val]`
 `[val num-digits]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `false`
 

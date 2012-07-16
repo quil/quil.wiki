@@ -12,7 +12,7 @@
 
 `[color]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

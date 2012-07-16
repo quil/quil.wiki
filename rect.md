@@ -12,7 +12,7 @@
 
 `[x y width height]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

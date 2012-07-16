@@ -13,7 +13,7 @@
 `[[sx1 sy1 sx2 sy2] [dx1 dy1 dx2 dy2]]`
 `[img [sx1 sy1 sx2 sy2] [dx1 dy1 dx2 dy2]]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

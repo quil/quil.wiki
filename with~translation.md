@@ -12,7 +12,7 @@
 
 `[translation-vector & body]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

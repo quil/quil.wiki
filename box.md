@@ -13,7 +13,7 @@
 `[size]`
 `[width height depth]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

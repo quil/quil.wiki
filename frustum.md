@@ -12,7 +12,7 @@
 
 `[left right bottom top near far]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

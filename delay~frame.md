@@ -8,7 +8,7 @@
 
 `[freeze-ms]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

@@ -8,7 +8,7 @@
 
 `[& state-vals]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

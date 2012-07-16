@@ -14,7 +14,7 @@
 `[name size smooth]`
 `[name size smooth charset]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

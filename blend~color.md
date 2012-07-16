@@ -12,7 +12,7 @@
 
 `[c1 c2 mode]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

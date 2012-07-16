@@ -8,7 +8,7 @@
 
 `[orig-name]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `false`
 

@@ -13,7 +13,7 @@
 `[red green blue]`
 `[red green blue x y z]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

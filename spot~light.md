@@ -13,7 +13,7 @@
 `[r g b x y z nx ny nz angle concentration]`
 `[[r g b] [x y z] [nx ny nz] angle concentration]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

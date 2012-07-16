@@ -8,7 +8,7 @@
 
 `[& args]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `false`
 

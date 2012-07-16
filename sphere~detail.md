@@ -13,7 +13,7 @@
 `[res]`
 `[ures vres]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

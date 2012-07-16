@@ -12,7 +12,7 @@
 
 `[val low1 high1 low2 high2]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

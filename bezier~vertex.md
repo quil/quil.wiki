@@ -13,7 +13,7 @@
 `[cx1 cy1 cx2 cy2 x y]`
 `[cx1 cy1 cz1 cx2 cy2 cz2 x y z]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

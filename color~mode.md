@@ -15,7 +15,7 @@
 `[mode max-x max-y max-z]`
 `[mode max-x max-y max-z max-a]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

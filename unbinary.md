@@ -12,7 +12,7 @@
 
 `[str-val]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `false`
 

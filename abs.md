@@ -12,7 +12,7 @@
 
 `[n]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

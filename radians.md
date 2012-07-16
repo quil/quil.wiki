@@ -12,7 +12,7 @@
 
 `[degrees]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

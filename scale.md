@@ -9,7 +9,7 @@
 `[s]`
 `[sx sy]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

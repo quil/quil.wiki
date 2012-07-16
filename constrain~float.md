@@ -12,7 +12,7 @@
 
 `[amt low high]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

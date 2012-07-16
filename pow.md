@@ -12,7 +12,7 @@
 
 `[num exponent]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

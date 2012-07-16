@@ -9,7 +9,7 @@
 `[angle]`
 `[angle vx vy vz]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

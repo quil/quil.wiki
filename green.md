@@ -12,7 +12,7 @@
 
 `[col]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

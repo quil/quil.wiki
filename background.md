@@ -15,7 +15,7 @@
 `[r g b]`
 `[r g b a]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

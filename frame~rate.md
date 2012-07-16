@@ -8,7 +8,7 @@
 
 `[new-rate]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

@@ -7,7 +7,7 @@
 **Arguments**
 
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `false`
 

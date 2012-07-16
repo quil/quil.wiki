@@ -12,7 +12,7 @@
 
 `[int-val]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

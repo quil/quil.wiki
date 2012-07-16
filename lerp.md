@@ -12,7 +12,7 @@
 
 `[start stop amt]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

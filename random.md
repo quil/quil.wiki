@@ -13,7 +13,7 @@
 `[max]`
 `[min max]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

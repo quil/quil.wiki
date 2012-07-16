@@ -13,7 +13,7 @@
 `[c]`
 `[r g b]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

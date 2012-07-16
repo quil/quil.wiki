@@ -12,7 +12,7 @@
 
 `[weight]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

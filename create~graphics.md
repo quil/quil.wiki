@@ -9,7 +9,7 @@
 `[w h renderer]`
 `[w h renderer path]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

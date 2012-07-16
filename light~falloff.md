@@ -12,7 +12,7 @@
 
 `[constant linear quadratic]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

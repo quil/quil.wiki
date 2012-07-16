@@ -13,7 +13,7 @@
 `[font]`
 `[font size]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

@@ -12,7 +12,7 @@
 
 `[rotation & body]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

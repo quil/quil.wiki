@@ -15,7 +15,7 @@
 `[x y z]`
 `[x y z a]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

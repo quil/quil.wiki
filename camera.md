@@ -13,7 +13,7 @@
 `[]`
 `[eyeX eyeY eyeZ centerX centerY centerZ upX upY upZ]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

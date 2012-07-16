@@ -13,7 +13,7 @@
 `[mode]`
 `[mode level]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

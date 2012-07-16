@@ -13,7 +13,7 @@
 `[rgb]`
 `[x y z]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

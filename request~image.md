@@ -13,7 +13,7 @@
 `[filename]`
 `[filename extension]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

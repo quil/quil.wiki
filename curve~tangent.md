@@ -12,7 +12,7 @@
 
 `[a b c d t]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

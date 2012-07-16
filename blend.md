@@ -13,7 +13,7 @@
 `[x y width height dx dy dwidth dheight mode]`
 `[src x y width height dx dy dwidth dheight mode]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

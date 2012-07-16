@@ -12,7 +12,7 @@
 
 `[val start stop]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

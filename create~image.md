@@ -8,7 +8,7 @@
 
 `[w h format]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

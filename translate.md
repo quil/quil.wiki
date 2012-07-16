@@ -10,7 +10,7 @@
 `[tx ty]`
 `[tx ty tz]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

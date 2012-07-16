@@ -13,7 +13,7 @@
 `[octaves]`
 `[octaves falloff]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

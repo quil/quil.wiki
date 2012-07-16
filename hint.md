@@ -8,7 +8,7 @@
 
 `[hint-type]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

@@ -9,7 +9,7 @@
 `[img]`
 `[img hx hy]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

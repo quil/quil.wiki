@@ -9,7 +9,7 @@
 `[n00 n01 n02 n10 n11 n12]`
 `[n00 n01 n02 n03 n10 n11 n12 n13 n20 n21 n22 n23 n30 n31 n32 n33]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

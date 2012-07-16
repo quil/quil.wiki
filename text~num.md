@@ -13,7 +13,7 @@
 `[num x y]`
 `[num x y z]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

@@ -12,7 +12,7 @@
 
 `[shine]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

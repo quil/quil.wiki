@@ -13,7 +13,7 @@
 `[align]`
 `[align-x align-y]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

@@ -13,7 +13,7 @@
 `[]`
 `[fovy aspect z-near z-far]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

@@ -12,7 +12,7 @@
 
 `[x y src]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 

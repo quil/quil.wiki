@@ -12,7 +12,7 @@
 
 `[x y c]`
 
-**Applet Only?**
+**Sketch/UI Thread Only?**
 
 `true`
 
