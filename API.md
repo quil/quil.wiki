@@ -8,7 +8,7 @@
 *  [[Output]]
 *  [[Rendering]]
 *  [[Shape]]
-*  [[State]]
+*  [[State|state-category]]
 *  [[Structure]]
 *  [[Transform]]
 *  [[Typography]]
