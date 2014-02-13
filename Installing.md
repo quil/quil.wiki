@@ -7,17 +7,16 @@ So you want to live program some art do you? Eh? Well, lucky thing that - this i
 
 OK, so the first step is to create yourself a new project directory structure. You can do that with `lein new ....`. For example:
 
-```shell
-    /Users/sam/demo > lein new my-art
-    λ lein new my-art
-    Created new project in: /Users/sam/demo/my-art
-    Look over project.clj and start coding in my_art/core.cl
+```bash
+/Users/sam/demo > lein new my-art
+Created new project in: /Users/sam/demo/my-art
+Look over project.clj and start coding in my_art/core.cl
 ```
 
 Now `cd` into your new project dir:
-
-    ∴ /Users/sam/demo/
-    λ cd my-art 
+```bash
+/Users/sam/demo/ > cd my-art
+```
 
 Check to see if everything is in order:
 
