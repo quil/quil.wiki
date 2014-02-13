@@ -41,17 +41,13 @@ It should look like this post-modification:
                   [quil "1.7.0"] ])
 ```
 
-Next, pull your dependencies:
-```text
-/Users/sam/demo/my-art $ lein deps
-Retrieving quil/quil/1.7.0/quil-1.7.0.pom from clojars
-Retrieving quil/quil/1.7.0/quil-1.7.0.jar from clojars
-```
-
 Finally, fire up a REPL for coding fun:
 
  ```text
 /Users/sam/demo/my-art $ lein repl
+Retrieving quil...
+Retrieveing processing...
+...
 nREPL server started on port 54408 on host 127.0.0.1
 ...
 user=> (use 'quil.core)
