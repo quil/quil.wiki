@@ -9,8 +9,8 @@ OK, so the first step is to create yourself a new project directory structure. Y
 
 ```text
 /Users/sam/demo $ lein new my-art
-Created new project in: /Users/sam/demo/my-art
-Look over project.clj and start coding in my_art/core.cl
+Generating a project called my-art based on the 'default' template.
+To see other templates (app, lein plugin, etc), try `lein help new`.
 ```
 
 Now `cd` into your new project dir:
