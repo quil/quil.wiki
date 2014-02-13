@@ -21,7 +21,7 @@ Now `cd` into your new project dir:
 Check to see if everything is in order:
 ```text
 /Users/sam/demo/my-art $ ls
-README      project.clj src         test
+doc  LICENSE  project.clj  README.md  resources  src  test
 ```
 
 Now use your super best editor to modify `project.clj`:
@@ -44,14 +44,16 @@ It should look like this post-modification:
 Next, pull your dependencies:
 ```text
 /Users/sam/demo/my-art $ lein deps
-Copying 8 files to /Users/sam/tmp/tmp/my-art/lib
+Retrieving quil/quil/1.7.0/quil-1.7.0.pom from clojars
+Retrieving quil/quil/1.7.0/quil-1.7.0.jar from clojars
 ```
 
 Finally, fire up a REPL for coding fun:
 
  ```text
 /Users/sam/demo/my-art $ lein repl
-REPL started; server listening on localhost port 23467
+nREPL server started on port 54408 on host 127.0.0.1
+...
 user=> (use 'quil.core)
 nil
 user=> (sketch :setup (fn [] (background 20) (ellipse 50 50 80 80)) :title "The moon delights the night")
