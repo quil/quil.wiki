@@ -7,27 +7,27 @@ So you want to live program some art do you? Eh? Well, lucky thing that - this i
 
 OK, so the first step is to create yourself a new project directory structure. You can do that with `lein new ....`. For example:
 
-```bash
-/Users/sam/demo > lein new my-art
+```text
+/Users/sam/demo $ lein new my-art
 Created new project in: /Users/sam/demo/my-art
 Look over project.clj and start coding in my_art/core.cl
 ```
 
 Now `cd` into your new project dir:
-```bash
-/Users/sam/demo/ > cd my-art
+```text
+/Users/sam/demo/ $ cd my-art
 ```
 
 Check to see if everything is in order:
-
-    ∴ /Users/sam/demo/my-art
-    λ ls
-    README      project.clj src         test
+```text
+/Users/sam/demo/my-art $ ls
+README      project.clj src         test
+```
 
 Now use your super best editor to modify `project.clj`:
-
-    ∴ /Users/sam/demo/my-art
-    λ emacs project.clj 
+```text
+/Users/sam/demo/my-art $ emacs project.clj
+```
 
 It should look like this post-modification:
 
@@ -42,21 +42,18 @@ It should look like this post-modification:
 ```
 
 Next, pull your dependencies:
-
-    ∴ /Users/sam/demo/my-art
-    λ lein deps
-    Copying 8 files to /Users/sam/tmp/tmp/my-art/lib
-
+```text
+/Users/sam/demo/my-art $ lein deps
+Copying 8 files to /Users/sam/tmp/tmp/my-art/lib
+```
 
 Finally, fire up a REPL for coding fun:
 
- 
-    ∴ /Users/sam/demo/my-art
-    λ lein repl
-    REPL started; server listening on localhost port 23467
-    user=> (use 'quil.core)
-    nil
-    user=> (sketch :setup (fn [] (background 20) (ellipse 50 50 80 80)) :title "The moon delights the night")
-
-
+ ```text
+/Users/sam/demo/my-art $ lein repl
+REPL started; server listening on localhost port 23467
+user=> (use 'quil.core)
+nil
+user=> (sketch :setup (fn [] (background 20) (ellipse 50 50 80 80)) :title "The moon delights the night")
+```
 Behold, your first Quil painting...
