@@ -5,7 +5,7 @@ Here is instructions how to do it:
 1. Add `(:gen-class)` to sketch's namespace declaration.
 2. Add `-main` function to sketch's namespace that launches sketch.
   * You should use `sketch` function instead of `defsketch` to run sketch. Latter is good for interactive development and doesn't give any benefits when using in runnable jar.
-3. Add `:aot` and `:main` settings to `project.clj`. They should point to namespace with `-main` function.
+3. Add `:aot` and `:main` settings to `project.clj`. They should point to namespace with `-main` function. Read more about this options in [sample.project.clj](https://github.com/technomancy/leiningen/blob/master/sample.project.clj).
 4. Run `lein uberjar`. It will create jar file with all dependencies included. Example of generated jar: `target/runnable-quil-0.1.0-SNAPSHOT-standalone.jar` 
 5. Run `java -jar $YOUR_JAR` or double click on jar file and enjoy your wonderful sketch!
 
