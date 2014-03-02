@@ -9,11 +9,11 @@ So, let's get started. First up create a new project...
     lein new quil-workflow
 
 Open notepad and edit `project.clj`. It should look as follows:
-
+ 
     (defproject quil-workflow "1.0.0-SNAPSHOT"
       :description "FIXME: write description"
-      :dependencies [[[[org.clojure/clojure "1.3.0"]]]
-                     [[[quil "1.5.0"]]]])
+      :dependencies [[org.clojure/clojure "1.3.0"]
+                     [[quil "1.5.0"]])
 
 Now pull in all your deps with `lein deps`. Great, we're now ready to rock. Open up `quil_workflow/core.clj` and make it look as follows:
 
