@@ -75,6 +75,7 @@ Basically script does following: download all dependencies of provided artifacts
 
 3-6 - Repeat steps 3-6 of **"Uploading Processing jars"** part.
 
-7. Congratulations! Finally you can have fun fixing all issues caused by updating to latest Processing!
+Congratulations! Finally you can have fun fixing all issues caused by updating to latest Processing!
+
 
 
