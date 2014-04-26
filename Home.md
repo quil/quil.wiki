@@ -4,3 +4,4 @@ Things are still growing around here...
 * [[API]] 
 * [[Dynamic Workflow (for generic editors)|Dynamic-Workflow-(for-generic-editors)]]
 * [[Runnable Jar|Runnable-jar]]
+* [[Dev notes]]
