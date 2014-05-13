@@ -62,7 +62,7 @@ fat.jar
       lib1.dll
       lib2.dll
 ```
-Undoubtedly it increases size of jar. But who don't really care in case of uberjar where whole clojure library is included. One always can remove unnecessary native libraries from uberjar afterwards. So we want to create our own Fat-Jar for jogl and gluegen-rt libraries and upload it to clojars just like we did with Processing jars. Here are what we should do:  
+Undoubtedly it increases size of jar. But in case of uberjar it is not so mmm... crucial because whole clojure library is included in uberjar which is pretty heavy. One always can remove unnecessary native libraries from uberjar afterwards. So we want to create our own Fat-Jar for jogl and gluegen-rt libraries and upload it to clojars just like we did with Processing jars. Here are what we should do:  
 
 1 - Figure out what versions of jogl and gluegen-rt are used in processing. Go to `core/library/` and check `gluegen-rt.jar/meta-inf/manifest.mf`, it should contain version used. Let it be `4.5.6` for example. 
  
