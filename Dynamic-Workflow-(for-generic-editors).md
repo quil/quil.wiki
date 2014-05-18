@@ -12,8 +12,8 @@ Open notepad and edit `project.clj`. It should look as follows:
  
     (defproject quil-workflow "1.0.0-SNAPSHOT"
       :description "FIXME: write description"
-      :dependencies [[org.clojure/clojure "1.5.1"]
-                     [quil "1.7.0"]])
+      :dependencies [[org.clojure/clojure "1.6.0"]
+                     [quil "2.0.0"]])
 
 Now pull in all your deps with `lein deps`. Great, we're now ready to rock. Open up `quil_workflow/core.clj` and make it look as follows:
 
@@ -30,7 +30,7 @@ Now pull in all your deps with `lein deps`. Great, we're now ready to rock. Open
 Now, create a new file `quil_workflow/dynamic.clj` and make it look as follows:
 
     (ns quil-workflow.dynamic
-      (:use quil.core))
+      (:require [quil.core :refer :all])) 
 
     (defn setup []
       (smooth)
