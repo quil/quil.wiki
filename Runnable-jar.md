@@ -36,18 +36,18 @@ Example of `core.clj`:
     :setup setup
     :draw draw
     :size [323 200]
-    :on-close #(System/exit 0)))
+    :features [:exit-on-close]))
 ```
 And here is `project.clj`:
 ```clojure
 (defproject runnable-quil "0.1.0-SNAPSHOT"
-  :dependencies [[org.clojure/clojure "1.5.1"]
-                 [quil "1.7.0"]]
+  :dependencies [[org.clojure/clojure "1.6.0"]
+                 [quil "2.0.0"]]
   :aot [runnable-quil.core]
   :main runnable-quil.core)
 ```
 #### Note
 
-* By default JVM doesn't exit when you sketch is closed, so process is still alive even if you don't see any window, just headless lonely process. To prevent this you can use `:on-close` handler in `sketch` function and pass `#(System/exit 0)` function to it. See `core.clj` example above.
+* By default JVM doesn't exit when you sketch is closed, so process is still alive even if you don't see any window, just headless lonely process. To prevent this you can use `:exit-on-close` feature. See `core.clj` example above.
 * `runnable-quil.core` should be replaced with your actual namespace.
 * If you use resources in your sketch (e.g. images) you should put them to `resources` folder and load them inside `core.clj` via `clojure.java.io/resource` function.
