@@ -17,11 +17,27 @@ You can see that `:middleware` takes vector of middlewares so you can use multip
 Our simple middleware will add current frame rate in the top left corner of the screen. Here is the middleware:
 ```clojure
 (defn show-frame-rate [options]
-  (let [draw (:draw options (fn []))
+  (let [; retrieve existing draw function or use empty one if not present
+        draw (:draw options (fn []))
+        ; updated draw first calls draw and then draw current-frame rate on a screen
         updated-draw (fn []
                        (draw)
+                       ; make fill black so we can see text
                        (fill 0)
                        (text-num (current-frame-rate) 10 10))]
+    ; set updated-draw as :draw function
     (assoc options :draw updated-draw)))
 ```
+And here how we use it:
+```clojure
+(defsketch my-sketch
+  :size [500 500]
+  :draw draw
+  :middleware [show-frame-rate])
+```
+If you run - you'll see repeatedly updated frame rate! Though our middleware is not ideal and it can be improved. For example it overrides `fill` value, it would be better if we store current fill and restore it back after we drew frame rate. 
+
+##### Built-in middleware
+You can find all built-in middleware in `src/quil/middleware.clj` file/namespace. Here is the list:
+* `fun-mode` - introduces functional mode
     
