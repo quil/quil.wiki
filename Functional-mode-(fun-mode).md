@@ -10,8 +10,19 @@ Fun-mode changes semantics of all handler functions like `setup`, `draw`, `mouse
 
 ##### How to enable fun-mode?
 To enable fun-mode do following:
-Update all you functions as described above to take and return arguments.
-Add quil.middleware/fun-mode as middleware:
+* Update all you functions as described above to take and return arguments.
+* Add `quil.middleware/fun-mode` as middleware:
+```clojure
+(ns my-sketch
+  (:require [quil.core :refer :all]
+            [quil.middleware :refer [fun-mode]]))
+
+...
+
+(defsketch fun-sketch
+  ...
+  :middleware [fun-mode])
+```
 
 ##### Signature of handkers in fun-mode:
 
