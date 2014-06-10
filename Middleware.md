@@ -43,3 +43,6 @@ If you run - you'll see repeatedly updated frame rate! Though our middleware is 
 You can find all built-in middleware in `src/quil/middleware.clj` file/namespace. Here is the list:
 * `fun-mode` - introduces functional mode
     
+##### Ideas for middleware
+* middleware for creating gifs from sketch;
+* middleware for supporting 3D "flying": it handles all mouse and keyboard events, coordinates. User needs only draw 3D objects and he can "fly" around them.  
