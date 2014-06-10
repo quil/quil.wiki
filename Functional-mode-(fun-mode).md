@@ -24,7 +24,17 @@ To enable fun-mode do following:
   :middleware [fun-mode])
 ```
 
-##### Signature of handkers in fun-mode:
+##### Signature of handlers in fun-mode:
+
+|name|signature|
+|-------|---------|
+| setup | (fn []) -> initial-state |
+| update | (fn [old-state])-> new-state |
+| draw  | (fn [state]) |
+| focus-gained | (fn [old-state]) -> new-state |
+| focus-lost | (fn [old-state]) -> new-state |
+| mouse-entered | (fn [old-state {:keys [:x :y]}]) -> new-state |
+
 
 ##### How does fun-mode work?
 It is a quil middleware which uses only public functions from quil.core. Take a look at sources: 
