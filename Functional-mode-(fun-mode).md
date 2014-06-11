@@ -25,16 +25,65 @@ To enable fun-mode do following:
 ```
 
 ##### Signature of handlers in fun-mode:
-
-|name|signature|
-|-------|---------|
-| setup | (fn []) -> initial-state |
-| update | (fn [old-state])-> new-state |
-| draw  | (fn [state]) |
-| focus-gained | (fn [old-state]) -> new-state |
-| focus-lost | (fn [old-state]) -> new-state |
-| mouse-entered | (fn [old-state {:keys [:x :y]}]) -> new-state |
-
+Some handlers take additional parameter - event. Example of an event will be provided below each handler.
+* **setup**: (fn []) -> initial-state
+* **update**: (fn [old-state]) -> new-state
+* **draw**: (fn [old-state])
+* **focus-gained**: (fn [old-state]) -> new-state
+* **focus-lost**: (fn [old-state]) -> new-state
+* **mouse-entered**: (fn [old-state event]) -> new-state
+```clojure
+{:x 10 :y 20}
+```
+* **mouse-exited**: (fn [old-state event]) -> new-state
+```clojure
+{:x 10 :y 20}
+```
+* **mouse-pressed**: (fn [old-state event]) -> new-state
+```clojure
+{:x 10 :y 20 
+ :button :left ; possible values are :left, :right, :middle
+}
+```
+* **mouse-released**: (fn [old-state event]) -> new-state
+```clojure
+{:x 10 :y 20}
+```
+* **mouse-clicked**: (fn [old-state event]) -> new-state
+```clojure
+{:x 10 :y 20 
+ :button :left ; possible values are :left, :right, :middle
+}
+```
+* **mouse-moved**: (fn [old-state event]) -> new-state
+```clojure
+{:x 10 :y 20 
+ :p-x 5 :p-y 10 ; p-x and p-y are previous mouse position
+}
+```
+* **mouse-dragged**: (fn [old-state event]) -> new-state
+```clojure
+{:x 10 :y 20 
+ :p-x 5 :p-y 10 ; p-x and p-y are previous mouse position
+ :button :left ; possible values are :left, :right, :middle
+}
+```
+* **key-pressed**: (fn [old-state event]) -> new-state
+```clojure
+{:key :c      ; might be nil, see quil.core/key-as-keyword
+ :key-code 67 ; see quil.core/key-code
+ :raw-key \c  ; see quil.core/raw-key
+}
+```
+* **key-released**: (fn [old-state]) -> new-state
+* **key-typed**: (fn [old-state event]) -> new-state
+```clojure
+{:key :c      ; might be nil, see quil.core/key-as-keyword
+ :key-code 67 ; see quil.core/key-code
+ :raw-key \c  ; see quil.core/raw-key
+}
+```
+* **on-close**: (fn [old-state]) 
 
 ##### How does fun-mode work?
 It is a quil middleware which uses only public functions from quil.core. Take a look at sources: 
