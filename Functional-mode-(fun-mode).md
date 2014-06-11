@@ -86,4 +86,4 @@ Some handlers take additional parameter - event. Example of an event will be pro
 * **on-close**: (fn [old-state]) 
 
 ##### How does fun-mode work?
-It is a quil middleware which uses only public functions from quil.core. Take a look at sources: 
+It is a quil middleware which uses only public functions from quil.core. Take a look at [fun_mode.clj](https://github.com/quil/quil/blob/master/src/quil/middleware/fun_mode.clj).
