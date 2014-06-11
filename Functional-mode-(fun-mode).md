@@ -26,6 +26,7 @@ To enable fun-mode do following:
 
 ##### Signature of handlers in fun-mode:
 Some handlers take additional parameter - event. Example of an event will be provided below each handler.
+
 **setup**: (fn []) -> initial-state  
 **update**: (fn [old-state]) -> new-state  
 **draw**: (fn [old-state])  
