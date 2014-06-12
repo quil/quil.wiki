@@ -96,7 +96,7 @@ It is a quil middleware which uses only public functions from `quil.core`. Take 
 ##### Example
 Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows mouse. It expands on every frame and shrinks when mouse is moved. All function except `draw` are pure functions and `draw` only draws (yay!). 
 ```clojure
-(ns clojuresandox.core
+(ns fun-mode-sketch
   (:require [quil.core :as q]
             [quil.middleware :as m]))
 
