@@ -30,6 +30,9 @@ Our middleware will draw current frame rate in the top left corner of the screen
     ; set updated-draw as :draw function
     (assoc options :draw updated-draw)))
 
+(defn setup []
+  (q/frame-rate 10))
+
 ; draw ellipse of random size
 (defn draw []
   (q/background 255)
@@ -37,6 +40,7 @@ Our middleware will draw current frame rate in the top left corner of the screen
 
 (q/defsketch my-sketch
   :size [500 500]
+  :setup setup
   :draw draw
   :middleware [show-frame-rate])
 ```
