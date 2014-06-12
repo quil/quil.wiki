@@ -1,5 +1,5 @@
 ##### What is functional mode?
-Functional mode (fun-mode) is a quil middleware which introduces functional style to quil. Initially quil had no special techniques to deal with state: you had to come up with your own like modifying an atom inside `draw` function and use new value as current state. `fun-mode` fixes it by making state explicit and handling it for you.
+Functional mode (fun-mode) is a quil middleware which introduces functional style to quil. Initially quil had no special techniques to deal with state: you had to come up with your own like modifying an atom inside `draw` function and use new value as current state. `fun-mode` fixes it by making state explicit and handling it for you.   
 
 ##### What does fun-mode do?
 Fun-mode changes semantics of all handler functions: `setup`, `draw`, `mouse-click`, `mouse-wheel`, etc. Here are the changes:
