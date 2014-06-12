@@ -1,3 +1,5 @@
+### NOT RELEASED YET
+
 **tl;dr**: go to [example](#example) and figure out what fun-mode does by yourself
 
 ##### What is functional mode?
