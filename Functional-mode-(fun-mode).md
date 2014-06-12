@@ -2,11 +2,11 @@
 Functional mode (fun-mode) is a quil middleware which introduces functional style to quil. Initially quil had no special approaches to deal with state: you simply modified some atom inside `draw` function and used new value as current state. `fun-mode` tries to fix it by making state explicit and handling it for you.
 
 ##### What does fun-mode do?
-Fun-mode changes semantics of all handler functions like `setup`, `draw`, `mouse-click`, `mouse-wheel`, etc. Here are the changes:
-* Value returned from `setup` function is used as initual state now. Thus you should not use `set-state!` inside `setup` function because it will be called by the middleware.
+Fun-mode changes semantics of all handler functions: `setup`, `draw`, `mouse-click`, `mouse-wheel`, etc. Here are the changes:
+* Value returned from `setup` function is used as initual state. Thus you should not use `set-state!` inside `setup` function.
 * New `update` function is introduced. `update` is a pure function, which takes old state and returns new state. It will be called before `draw` on each frame except the first one.
-* `draw` function now takes state as argument and draws the passed state. Value returned from `draw` is ignored. `draw` function ideally should not have any side effects beside drawing. 
-* All other handlers like mouse and keyboard handlers take one or two arguments now. First argument is old state. Most handlers receive additional second argument - event object. In mouse events it is mouse position, in keyboard - key pressed. See detailed events description below. Value returned from handler is used as a new state. Handlers are similar to `update` function: they should be pure functions which transform state.
+* `draw` function takes state as argument and draws the passed state. Value returned from `draw` is ignored. 
+* All other handlers like mouse and keyboard handlers take one or two arguments. First argument is an old state. Most handlers receive additional second argument - event object. Value returned from handler is used as a new state. 
 
 ##### How to enable fun-mode?
 To enable fun-mode do following:
@@ -14,14 +14,14 @@ To enable fun-mode do following:
 * Add `quil.middleware/fun-mode` as middleware:
 ```clojure
 (ns my-sketch
-  (:require [quil.core :refer :all]
-            [quil.middleware :refer [fun-mode]]))
+  (:require [quil.core :as q]
+            [quil.middleware :as m]]))
 
 ...
 
-(defsketch fun-sketch
+(q/defsketch fun-sketch
   ...
-  :middleware [fun-mode])
+  :middleware [m/fun-mode])
 ```
 
 ##### Signature of handlers in fun-mode:
@@ -89,14 +89,14 @@ event is a number, either 1 or -1
 **on-close**: (fn [old-state])  
 
 ##### How does fun-mode work?
-It is a quil middleware which uses only public functions from quil.core. Take a look at [fun_mode.clj](https://github.com/quil/quil/blob/master/src/quil/middleware/fun_mode.clj).
+It is a quil middleware which uses only public functions from `quil.core`. Take a look at [fun_mode.clj](https://github.com/quil/quil/blob/master/src/quil/middleware/fun_mode.clj).
 
 ##### Example
-Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows mouse movement. It expands on every frame and shrinks when mouse is moved. 
+Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows mouse. It expands on every frame and shrinks when mouse is moved. 
 ```clojure
 (ns clojuresandox.core
   (:require [quil.core :as q]
-            [quil.middleware :refer [fun-mode]]))
+            [quil.middleware :as m]))
 
 (def min-r 10)
 
@@ -129,6 +129,6 @@ Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle 
   :draw draw
   :update update
   :mouse-moved mouse-moved
-  :middleware [fun-mode])
+  :middleware [m/fun-mode])
 
 
