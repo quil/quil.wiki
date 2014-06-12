@@ -48,7 +48,7 @@ Our middleware will draw current frame rate in the top left corner of the screen
                (* 150 (q/cos angle)))))
 
 (q/defsketch my-sketch
-  :size [500 500]
+  :size [200 200]
   :setup setup
   :draw draw
   :middleware [show-frame-rate])
