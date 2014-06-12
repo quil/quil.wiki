@@ -12,26 +12,26 @@ Here is instructions how to do it:
 Example of `core.clj`:
 ```clojure
 (ns runnable-quil.core
-  (:require [quil.core :refer :all])
+  (:require [quil.core :as q])
   (:gen-class))
  
 (defn setup []
-  (smooth)
-  (frame-rate 1)
-  (background 200))
+  (q/smooth)
+  (q/frame-rate 1)
+  (q/background 200))
  
 (defn draw []
-  (stroke (random 255))
-  (stroke-weight (random 10))
-  (fill (random 255))
+  (q/stroke (q/random 255))
+  (q/stroke-weight (q/random 10))
+  (q/fill (q/random 255))
  
-  (let [diam (random 100)
-        x    (random (width))
-        y    (random (height))]
-    (ellipse x y diam diam)))
+  (let [diam (q/random 100)
+        x    (q/random (q/width))
+        y    (q/random (q/height))]
+    (q/ellipse x y diam diam)))
  
 (defn -main [& args]
-  (sketch
+  (q/sketch
     :title "Oh so many grey circles"
     :setup setup
     :draw draw
