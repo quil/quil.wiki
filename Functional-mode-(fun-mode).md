@@ -132,5 +132,7 @@ Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle 
   :update update
   :mouse-moved mouse-moved
   :middleware [m/fun-mode])
-
+```
+And result:  
+![animation](https://cloud.githubusercontent.com/assets/252053/3262815/e866ea2a-f269-11e3-83f2-8c8d39c61b70.gif)
 
