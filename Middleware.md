@@ -31,12 +31,21 @@ Our middleware will draw current frame rate in the top left corner of the screen
     (assoc options :draw updated-draw)))
 
 (defn setup []
-  (q/frame-rate 10))
+  (q/frame-rate 30)
+  (q/color-mode :hsb))
 
-; draw ellipse of random size
+; draw ellipse of random size and random color
 (defn draw []
-  (q/background 255)
-  (q/ellipse 250 250 (rand-int 300) (rand-int 300))
+  (q/background 240)
+  (let [period 100
+        cur (mod (q/frame-count) period)
+        angle (q/map-range cur
+                           0 period
+                           0 q/PI)]
+    (q/fill (q/map-range cur 0 period 0 255) 255 255)
+    (q/ellipse 100 100
+               (* 150 (q/sin angle))
+               (* 150 (q/cos angle)))))
 
 (q/defsketch my-sketch
   :size [500 500]
@@ -44,7 +53,9 @@ Our middleware will draw current frame rate in the top left corner of the screen
   :draw draw
   :middleware [show-frame-rate])
 ```
-If you run the sketch - you'll see frame rate being constantly updated! The middleware is not ideal and it can be improved. For example it overrides `fill` value, it would be better if we store current fill and restore it back after we drew frame rate. But it's another task. 
+And result:  
+![animation](https://cloud.githubusercontent.com/assets/252053/3263235/8cd68b74-f26f-11e3-9072-f9d41ff08643.gif)  
+The middleware is not ideal and it can be improved. For example it overrides `fill` value, it would be better if we store current fill and restore it back after we drew frame rate. But it's another task. 
 
 ##### Built-in middleware
 You can find all built-in middleware in `quil.middleware` namespace. Here is the list:
