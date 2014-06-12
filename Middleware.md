@@ -6,7 +6,7 @@ middleware is a function which takes a map containing options passed to `defsket
 ##### How to use middleware?
 To enable middleware you use `:middleware` option for `defsketch` or `sketch`. Suppose that we have `my-middleware` function - our custom middleware which does something. Here how we use it:
 ```clojure
-(defsketch my-sketch
+(q/defsketch my-sketch
   :size [500 500]
   :draw draw
   :middleware [my-middleware])
