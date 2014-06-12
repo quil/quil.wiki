@@ -34,7 +34,7 @@ And here how we use it:
   :draw draw
   :middleware [show-frame-rate])
 ```
-If you run the sketch - you'll see frame rate being constantly updated! Though our middleware is not ideal and it can be improved. For example it overrides `fill` value, it would be better if we store current fill and restore it back after we drew frame rate. 
+If you run the middleware - you'll see frame rate being constantly updated! Though our middleware is not ideal and it can be improved. For example it overrides `fill` value, it would be better if we store current fill and restore it back after we drew frame rate. 
 
 ##### Built-in middleware
 You can find all built-in middleware in `quil.middleware` namespace. Here is the list:
