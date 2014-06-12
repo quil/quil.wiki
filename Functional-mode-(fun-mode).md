@@ -92,7 +92,7 @@ event is a number, either 1 or -1
 It is a quil middleware which uses only public functions from `quil.core`. Take a look at [fun_mode.clj](https://github.com/quil/quil/blob/master/src/quil/middleware/fun_mode.clj).
 
 ##### Example
-Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows mouse. It expands on every frame and shrinks when mouse is moved. 
+Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows mouse. It expands on every frame and shrinks when mouse is moved. All function except `draw` are pure functions and `draw` only draws (yay!). 
 ```clojure
 (ns clojuresandox.core
   (:require [quil.core :as q]
