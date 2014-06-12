@@ -108,16 +108,19 @@ Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle 
   ; increase radius of the circle by 1 on each frame
   (update-in state [:r] inc))
 
-(defn draw [{:keys [x y r]}]
+(defn draw [state]
   (q/background 255)
-  (q/ellipse x y r r))
+  (q/ellipse (:x state) (:y state) (:r state) (:r state)))
 
+; decrease radius by 1 but not less than min-r
 (defn shrink [r]
   (max min-r (dec r)))
 
 (defn mouse-moved [state event]
   (-> state
+      ; set circle position to mouse position
       (assoc :x (:x event) :y (:y event))
+      ; decrease radius
       (update-in [:r] shrink)))
 
 (q/defsketch example
