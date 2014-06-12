@@ -16,6 +16,9 @@ You can see that `:middleware` takes vector of middlewares so you can use multip
 ##### Example of a middelware
 Our middleware will draw current frame rate in the top left corner of the screen. Here is the middleware:
 ```clojure
+(ns middleware-example 
+  (:require [quil.core :as q]))
+
 (defn show-frame-rate [options]
   (let [; retrieve existing draw function or use empty one if not present
         draw (:draw options (fn []))
@@ -26,15 +29,18 @@ Our middleware will draw current frame rate in the top left corner of the screen
                        (q/text-num (q/current-frame-rate) 10 10))]
     ; set updated-draw as :draw function
     (assoc options :draw updated-draw)))
-```
-And here how we use it:
-```clojure
+
+; draw ellipse of random size
+(defn draw []
+  (q/background 255)
+  (q/ellipse 250 250 (rand-int 300) (rand-int 300))
+
 (q/defsketch my-sketch
   :size [500 500]
   :draw draw
   :middleware [show-frame-rate])
 ```
-If you run the middleware - you'll see frame rate being constantly updated! Though our middleware is not ideal and it can be improved. For example it overrides `fill` value, it would be better if we store current fill and restore it back after we drew frame rate. 
+If you run the sketch - you'll see frame rate being constantly updated! The middleware is not ideal and it can be improved. For example it overrides `fill` value, it would be better if we store current fill and restore it back after we drew frame rate. But it's another task. 
 
 ##### Built-in middleware
 You can find all built-in middleware in `quil.middleware` namespace. Here is the list:
