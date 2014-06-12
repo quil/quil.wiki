@@ -1,4 +1,4 @@
-**tl;dr**: go to [example](#example) and figure our what fun-mode does by yourself
+**tl;dr**: go to [example](#example) and figure out what fun-mode does by yourself
 
 ##### What is functional mode?
 Functional mode (fun-mode) is a quil middleware which introduces functional style to quil. Initially quil had no special techniques to deal with state: you had to come up with your own like modifying an atom inside `draw` function and use new value as current state. `fun-mode` fixes it by making state explicit and handling it for you.   
