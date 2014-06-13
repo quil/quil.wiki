@@ -1,7 +1,5 @@
-### NOT RELEASED YET
-
 ##### What is middleware?
-middleware is a function which takes a map containing options passed to `defsketch` or `sketch` and returns updated map. Simplest middleware which does nothing is `identity` function: it takes a map and returns the map unmodified. Idea is similar to ring middleware.
+middleware is a function which takes a map containing options passed to `defsketch` or `sketch` and returns updated map. Simplest middleware which does nothing is `identity` function: it takes a map and returns the map unmodified. Idea is similar to ring middleware. Middleware support was added in Quil 2.1.0.
 
 ##### How to use middleware?
 To enable middleware you use `:middleware` option for `defsketch` or `sketch`. Suppose that we have `my-middleware` function - our custom middleware which does something. Here how we use it:
