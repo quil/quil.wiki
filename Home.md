@@ -4,4 +4,5 @@ Things are still growing around here...
 * [API](http://quil.info)
 * [[Dynamic Workflow (for generic editors)|Dynamic-Workflow-(for-generic-editors)]]
 * [[Runnable Jar|Runnable-jar]]
-* [[Dev notes]]
+* [[Middleware]]
+* [[Functional mode|Functional-mode-(fun-mode)]]
