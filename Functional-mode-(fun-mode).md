@@ -1,19 +1,18 @@
 
-
 **tl;dr**: go to [example](#example) and figure out what fun-mode does by yourself
 
 ##### What is functional mode?
-Functional mode (fun-mode) is a Quil middleware which introduces functional style to Quil. It is available starting from Quil 2.1.0. Initially Quil had no special techniques to deal with state: you had to come up with your own like modifying an atom inside `draw` function and use new value as current state. `fun-mode` fixes it by making state explicit and handling it for you.   
+Functional mode (fun-mode) is a Quil middleware that introduces functional style to Quil. It is available starting from Quil 2.1.0. Initially Quil had no special techniques to deal with state, so you had to come up with your own, like modifying an atom inside `draw` function and use the new value as the current state. `fun-mode` fixes it by making state explicit and handling it for you.   
 
 ##### What does fun-mode do?
 Fun-mode changes semantics of all handler functions: `setup`, `draw`, `mouse-click`, `mouse-wheel`, etc. Here are the changes:
-* Value returned from `setup` function is used as initual state. Thus you should not use `set-state!` inside `setup` function.
-* New `update` function is introduced. `update` is a pure function, which takes old state and returns new state. It will be called before `draw` on each frame except the first one.
-* `draw` function takes state as argument and draws the passed state. Value returned from `draw` is ignored. 
-* All other handlers like mouse and keyboard handlers take one or two arguments. First argument is an old state. Most handlers receive additional second argument - event object. Value returned from handler is used as a new state. 
+* Value returned from `setup` function is used as initial state. Thus, you should not use `set-state!` inside `setup` function.
+* New `update` function is introduced. `update` is a pure function, which takes an old state and returns a new state. It will be called before `draw` on each frame except the first one.
+* `draw` function takes state as an argument and draws the passed state. Value returned from `draw` is ignored. 
+* All other handlers, like mouse and keyboard handlers, take one or two arguments. First argument is an old state. Most handlers receive additional second argument - event object. Value returned from handler is used as a new state. 
 
 ##### How to enable fun-mode?
-To enable fun-mode do following:
+To enable fun-mode, do the following:
 * Update all you functions as described above to take and return arguments.
 * Add `quil.middleware/fun-mode` as middleware:
 ```clojure
@@ -29,7 +28,7 @@ To enable fun-mode do following:
 ```
 
 ##### Signature of handlers
-Some handlers take additional parameter - event. Example of an event will be provided below each handler.
+Some handlers take an additional parameter - event. Example of an event will be provided below each handler.
 
 **setup**: (fn []) -> initial-state  
 **update**: (fn [old-state]) -> new-state  
@@ -96,7 +95,7 @@ event is a number, either 1 or -1
 It is a Quil middleware which uses only public functions from `quil.core`. Take a look at [fun_mode.clj](https://github.com/quil/quil/blob/master/src/quil/middleware/fun_mode.clj).
 
 ##### Example
-Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows mouse. It expands on every frame and shrinks when mouse is moved. All function except `draw` are pure functions and `draw` only draws (yay!). 
+Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows the mouse. It expands on every frame and shrinks when mouse is moved. All functions except `draw` are pure functions and `draw` only draws (yay!). 
 ```clojure
 (ns fun-mode-sketch
   (:require [quil.core :as q]
