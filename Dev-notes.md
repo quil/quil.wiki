@@ -77,5 +77,12 @@ Basically script does following: download all dependencies of provided artifacts
 
 Congratulations! Finally you can have fun fixing all issues caused by updating to latest Processing!
 
+### Where update Quil version
+* https://github.com/quil/quil/blob/master/README.md
+* https://github.com/quil/quil/wiki/Dynamic-Workflow-%28for-generic-editors%29
+* https://github.com/quil/quil/wiki/Runnable-jar
+* https://github.com/quil/quil-examples/blob/master/project.clj
+* https://github.com/nbeloglazov/blog-projects
+* https://github.com/nbeloglazov/nbeloglazov.github.io
 
 
