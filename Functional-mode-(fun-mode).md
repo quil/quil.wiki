@@ -1,4 +1,3 @@
-
 **tl;dr**: go to [example](#example) and figure out what fun-mode does by yourself
 
 ##### What is functional mode?
@@ -92,7 +91,7 @@ event is a number, either 1 or -1
 **on-close**: (fn [old-state])  
 
 ##### How does fun-mode work?
-It is a Quil middleware which uses only public functions from `quil.core`. Take a look at [fun_mode.clj](https://github.com/quil/quil/blob/master/src/quil/middleware/fun_mode.clj).
+It is a Quil middleware which uses only public functions from `quil.core`. Take a look at [fun_mode.clj](https://github.com/quil/quil/blob/master/src/quil/middlewares/fun_mode.clj).
 
 ##### Example
 Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle which follows the mouse. It expands on every frame and shrinks when mouse is moved. All functions except `draw` are pure functions and `draw` only draws (yay!). 
