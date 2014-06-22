@@ -61,4 +61,5 @@ You can find all built-in middleware in the `quil.middleware` namespace. Here is
     
 ##### Ideas for middleware applications
 * middleware for creating gifs from sketch;
-* middleware for supporting 3D "flying": it handles all mouse and keyboard events, camera position and direction. User needs only draw 3D objects and he can "fly" around them.  
+* middleware for supporting 3D "flying": it handles all mouse and keyboard events, camera position and direction. User needs only draw 3D objects and he can "fly" around them. 
+* middleware for drag and zoom-in/zoom-out support: similar to how it is done in maps or mobiles  
