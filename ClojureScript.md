@@ -15,7 +15,7 @@ Short plan:
 
 The main thing in Quil it's defsketch macros. Therefore describe the main differences in the macro in the ClojureScript version.
 
-The key point is that we must store own sketch in canvas element of html page. This canvas element is described using "id" field. This means that ClojureScript sketch has to store information about this id. You can use :host properties for it:
+The key point is that we must store own sketch in canvas element of html page. This canvas element is described using id field. This means that ClojureScript sketch has to store information about this id. You can use :host properties for it:
 
 ```
 (defsketch my-sketch-definition
