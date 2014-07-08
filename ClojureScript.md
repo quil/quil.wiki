@@ -10,3 +10,30 @@ Short plan:
     1. Advanced compilation;
     2. Processing.min.js;
     3. Ways to integrate sketch in html page.
+
+# defsketch macro
+
+The main thing in Quil it's defsketch macros. Therefore describe the main differences in the macro in the ClojureScript version.
+
+The key point is that we must store own sketch in canvas element of html page. This canvas element is described using "id" field. This means that ClojureScript sketch has to store information about this id. You can use :host properties for it:
+
+```
+(defsketch my-sketch-definition
+  :host "canvas-id"
+  :draw draw
+  :size [300 300])
+```
+
+If :host properties not defined then Quil using sketch name for searching canvas element by id.
+
+Currently you can use the follow properties for defsketch macro in ClojureScript:
+
+1. :host
+2. :features
+3. :setup
+4. :draw
+5. :size
+6. :renderer
+7. :key-pressed, :key-released, :key-typed
+8. :mouse-clicked, :mouse-dragged, :mouse-moved, :mouse-pressed, :mouse-released, :mouse-out
+9. :middleware with middlewares fun-mode and navigation_3d
