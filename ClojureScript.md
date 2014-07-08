@@ -48,3 +48,5 @@ In project subdir ```src``` you have ClojureScript with sketch example.
 In project subdir ```web``` you have host html page for that sketch and (in ```js``` subdir) ```Processing.js``` library.
 
 ```Processing.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```Processing.js``` to [```Processing.min.js```](http://processingjs.org/download/) for production. 
+
+For running sketch you must run ```lein compile``` command and open ```web/index.html``` after that.
