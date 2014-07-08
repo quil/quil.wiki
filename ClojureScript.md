@@ -37,3 +37,14 @@ Currently you can use the follow properties for defsketch macro in ClojureScript
 7. :key-pressed, :key-released, :key-typed
 8. :mouse-clicked, :mouse-dragged, :mouse-moved, :mouse-pressed, :mouse-released, :mouse-out
 9. :middleware with middlewares fun-mode and navigation_3d
+
+# Leiningen template for ClojureScript Quil project
+
+You can use quil-cljs Leiningen template for making project from scratch:
+
+```lein new quil-cljs hello-quil-on-clojurescript```
+
+In project subdir ```src``` you have ClojureScript with sketch example.
+In project subdir ```web``` you have host html page for that sketch and (in ```js``` subdir) ```Processing.js``` library.
+
+```Processing.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```Processing.js``` to [```Processing.min.js```](http://processingjs.org/download/) for production. 
