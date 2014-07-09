@@ -17,7 +17,7 @@ The main thing in Quil it's defsketch macros. Therefore describe the main differ
 
 The key point is that we must store own sketch in canvas element of html page. This canvas element is described using id field. This means that ClojureScript sketch has to store information about this id. You can use :host properties for it:
 
-```
+```Clojure
 (defsketch my-sketch-definition
   :host "canvas-id"
   :draw draw
@@ -67,7 +67,7 @@ For minimize size of generated JavaScript code you must use ```:advanced``` para
 
 Processing.js API description included in Quil and you can just connect it:
 
-```
+```Clojure
 :cljsbuild
 {:builds [{:source-paths ["src"]
            :jar false
@@ -77,3 +77,89 @@ Processing.js API description included in Quil and you can just connect it:
            :optimizations :advanced
            :pretty-print true}}]})
 ```
+
+# Ways to run sketch
+
+## Simple
+
+You can use leiningen template and autostart feature for integrate sketch to page.
+
+HTML example:
+
+```html
+<html>
+<head>
+	<title>hello</title>
+	<script type="text/javascript" src="js/processing-1.4.8.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+</head>
+<body>
+	<canvas id="hello"></canvas>
+</body>
+</html>
+```
+
+Sketch code:
+
+```Clojure
+(ns hello.core
+	(:require [quil.core :as q])
+	(:use-macros [quil.core :only [defsketch]]))
+
+(defn draw []
+	(q/background 255)
+	(q/fill 0)
+	(q/ellipse 56 46 55 55))
+
+(defsketch hello
+	:draw draw
+	:host "hello"
+	:size [300 300])
+```
+
+In this case you can just run ```lein compile``` and open you html page in browser. And sketch automatically started when html page loaded.
+
+## Advanced
+
+This method based on ```:features [:no-start]``` ```defsketch``` option.
+
+Suppose you have the following code:
+
+```Clojure
+(ns hello.core
+	(:require [quil.core :as q])
+	(:use-macros [quil.core :only [defsketch]]))
+
+(defn draw []
+	(q/background 255)
+	(q/fill 0)
+	(q/ellipse 56 46 55 55))
+
+(defsketch hello
+	:draw draw
+	:host "hello"
+	:features [:no-start]
+	:size [300 300])
+```
+
+For running this sketch you must call ```(hello.core/hello)``` from ClojureScript or ```hello.core.hello()``` from JavaScript. Look at the following code:
+
+```html
+<html>
+<head>
+	<title>hello</title>
+	<script type="text/javascript" src="js/processing-1.4.8.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+</head>
+<body>
+	<canvas id="hello"></canvas>
+	<button onclick="hello.core.hello()">Reload image</button>
+</body>
+</html>
+```
+
+If the button is pressed - the sketch starts.
+
+## Manual
+
+If you want to have all control to you sketches you must use ```quil.core/sketch``` function to create sketch. Look at the source code for investigate how to do it.
