@@ -35,7 +35,7 @@ Currently you can use the follow properties for defsketch macro in ClojureScript
 5. :size
 6. :renderer
 7. :key-pressed, :key-released, :key-typed
-8. :mouse-clicked, :mouse-dragged, :mouse-moved, :mouse-pressed, :mouse-released, :mouse-out
+8. :mouse-clicked, :mouse-dragged, :mouse-moved, :mouse-pressed, :mouse-released, :mouse-exited, :mouse-entered
 9. :middleware with middlewares fun-mode and navigation_3d
 10. :features with one option :no-start. If you set sketch option ":no-start" then sketch not started when html page loaded.
 
