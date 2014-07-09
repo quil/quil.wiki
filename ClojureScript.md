@@ -39,6 +39,15 @@ Currently you can use the follow properties for defsketch macro in ClojureScript
 9. :middleware with middlewares fun-mode and navigation_3d
 10. :features with one option :no-start. If you set sketch option ":no-start" then sketch not started when html page loaded.
 
+# ClojureScript limitations
+
+ClojureScript have a few important limitations:
+
+1. You can't use ```:refer :all``` or ```(:use some-ns-name)``` in ```ns``` form. Only ```(:require [some-ns :only [refers-list]])``` or ```(:require [some-ns :as ns-alias])``` available;
+2. You must use ```(:require-macros [some-ns :only [imported-macros-list]])``` in ```ns``` from;
+3. You can't define macroses in cljs files. Macroses can be defined only in clj files.
+
+
 # Leiningen template for ClojureScript Quil project
 
 You can use quil-cljs Leiningen template for making project from scratch:
