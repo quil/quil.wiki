@@ -60,3 +60,20 @@ In project subdir ```web``` you have host html page for that sketch and (in ```j
 ```processing-1.4.8.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```processing.min.js```](http://processingjs.org/download/) for production. 
 
 For running sketch you must run ```lein compile``` command and open ```web/index.html``` after that.
+
+# Advanced compilation of Quil ClojureScript project
+
+For minimize size of generated JavaScript code you must use :advanced parameter of cljsbuild. But Processing.js not supported Google Closure compiler. This means that we must include it as extern library and provide (for Google Closure JavaScript compiler) objects and functions declarations description in special JS file.
+
+Processing.js API description included in Quil and you can just connect it:
+
+```
+:cljsbuild
+{:builds [{:source-paths ["src"]
+           :jar false
+           :compiler
+          {:output-to "web/js/main.js"
+           :externs ["externs/processing-externs.js"]
+           :optimizations :advanced
+           :pretty-print true}}]})
+```
