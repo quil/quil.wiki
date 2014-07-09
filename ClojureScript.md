@@ -9,7 +9,7 @@ Short plan:
 3. Production level:
     1. Advanced compilation; [d]
     2. Processing.min.js; [d]
-    3. Ways to integrate sketch in html page.
+    3. Ways to integrate sketch in html page. [d]
 
 # defsketch macro
 
