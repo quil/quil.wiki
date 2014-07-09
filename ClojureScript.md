@@ -7,7 +7,7 @@ Short plan:
     4. Differences in ns declaration. [d]
 2. quil-cljs Leiningen template for quick start; [d]
 3. Production level:
-    1. Advanced compilation;
+    1. Advanced compilation; [d]
     2. Processing.min.js; [d]
     3. Ways to integrate sketch in html page.
 
@@ -63,7 +63,7 @@ For running sketch you must run ```lein compile``` command and open ```web/index
 
 # Advanced compilation of Quil ClojureScript project
 
-For minimize size of generated JavaScript code you must use :advanced parameter of cljsbuild. But Processing.js not supported Google Closure compiler. This means that we must include it as extern library and provide (for Google Closure JavaScript compiler) objects and functions declarations description in special JS file.
+For minimize size of generated JavaScript code you must use ```:advanced``` parameter for cljsbuild. But Processing.js not supported Google Closure compiler. This means that we must include it as extern library and provide (for Google Closure JavaScript compiler) objects and functions declarations description in special JS file.
 
 Processing.js API description included in Quil and you can just connect it:
 
