@@ -55,8 +55,8 @@ You can use quil-cljs Leiningen template for making project from scratch:
 ```lein new quil-cljs hello-quil-on-clojurescript```
 
 In project subdir ```src``` you have ClojureScript with sketch example.
-In project subdir ```web``` you have host html page for that sketch and (in ```js``` subdir) ```Processing.js``` library.
+In project subdir ```web``` you have host html page for that sketch and (in ```js``` subdir) ```processing-1.4.8.js``` library.
 
-```Processing.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```Processing.js``` to [```Processing.min.js```](http://processingjs.org/download/) for production. 
+```processing-1.4.8.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```Processing.min.js```](http://processingjs.org/download/) for production. 
 
 For running sketch you must run ```lein compile``` command and open ```web/index.html``` after that.
