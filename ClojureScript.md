@@ -1,15 +1,10 @@
-Short plan:
+This description of the specific implementation Quil on ClojureScript. If you don't used ClojureScript previously look at the follow links:
 
-1. How to define sketch on ClojureScript. Diffs with Clojure version:
-    1. defsketch unique options; [d]
-    2. List of available Quil functions in ClojureScript;
-    3. List of available middlewares in ClojureScript; [d]
-    4. Differences in ns declaration. [d]
-2. quil-cljs Leiningen template for quick start; [d]
-3. Production level:
-    1. Advanced compilation; [d]
-    2. Processing.min.js; [d]
-    3. Ways to integrate sketch in html page. [d]
+1. ClojureScript: https://github.com/clojure/clojurescript
+2. cljsbuild Leiningen plugin: https://github.com/emezeske/lein-cljsbuild
+3. CljX Leiningen plugin: https://github.com/lynaghk/cljx
+
+And keep in the mind that **ClojureScript code translated to JavaScript**.
 
 # defsketch macro
 
