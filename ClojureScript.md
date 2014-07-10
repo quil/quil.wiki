@@ -4,7 +4,7 @@ This description of the specific implementation Quil on ClojureScript. If you do
 2. cljsbuild Leiningen plugin: https://github.com/emezeske/lein-cljsbuild
 3. CljX Leiningen plugin: https://github.com/lynaghk/cljx
 
-And keep in the mind that **ClojureScript code translated to JavaScript**.
+And keep in the mind that _ClojureScript code translated to JavaScript outside the browser_.
 
 # defsketch macro
 
