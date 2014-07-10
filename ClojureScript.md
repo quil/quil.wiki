@@ -114,6 +114,8 @@ Sketch code:
 
 In this case you can just run ```lein compile``` and open you html page in browser. And sketch automatically started when html page loaded.
 
+You can use it in the development process or in you fully developed sites.
+
 ## Advanced
 
 This method based on ```:features [:no-start]``` ```defsketch``` option.
@@ -154,6 +156,8 @@ For running this sketch you must call ```(hello.core/hello)``` from ClojureScrip
 ```
 
 If the button is pressed - the sketch starts.
+
+You can use this approach for embedding sketches to some blog platforms (which allow you to edit raw html of post).
 
 ## Manual
 
