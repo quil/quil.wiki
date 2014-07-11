@@ -10,7 +10,7 @@ And keep in the mind that _ClojureScript code translated to JavaScript outside t
 We try to save maximal compatibility between Clojure and ClojureScript versions of Quil. But it impossible now.
 You can see list of supported (in ClojureScript version) functions on this page: https://github.com/quil/quil/wiki/List-of-available-functions-in-ClojureScript
 
-# ```defsketch``` macro
+### ```defsketch``` macro
 
 The main thing in Quil it's defsketch macros. Therefore describe the main differences in the macro in the ClojureScript version.
 
@@ -38,7 +38,7 @@ Currently you can use the follow properties for defsketch macro in ClojureScript
 9. :middleware with middlewares fun-mode and navigation_3d
 10. :features with one option :no-start. If you set sketch option :no-start then sketch not started when html page loaded.
 
-# ```with-sketch``` macro
+### ```with-sketch``` macro
 
 For call some code in sketch environment from html page you can use ```with-sketch``` macro.
 In code wrapped in ```with-sketch``` you can call any Quill functions. For [example](https://github.com/Norgat/quil-cljs-examples/blob/master/src/quil_cljs_examples/circles.cljs#L9):
@@ -51,7 +51,7 @@ In code wrapped in ```with-sketch``` you can call any Quill functions. For [exam
 
 ```with-sketch``` macro defined only for ClojureScript Quil code.
 
-# ClojureScript limitations
+### ClojureScript limitations
 
 ClojureScript have a few important limitations:
 
@@ -59,13 +59,13 @@ ClojureScript have a few important limitations:
 2. You must use ```(:require-macros [some-ns :only [imported-macros-list]])``` in ```ns``` from;
 3. You can't define macroses in cljs files. Macroses can be defined only in clj files.
 
-## ClojureScript and Clojure versions in project.clj
+#### ClojureScript and Clojure versions in project.clj
 
 In [0.0-2261](https://github.com/clojure/clojurescript/blob/master/changes.md#00-2261) version of ClojureScript support of Clojure less than 1.6.0 is dropped.
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we not test Quil for previous versions of Clojure).
 
 
-# Leiningen template for ClojureScript Quil project
+### Leiningen template for ClojureScript Quil project
 
 You can use quil-cljs Leiningen template for making project from scratch:
 
@@ -78,7 +78,7 @@ In project subdir ```web``` you have host html page for that sketch and (in ```j
 
 For running sketch you must run ```lein compile``` command and open ```web/index.html``` after that.
 
-# Advanced compilation of Quil ClojureScript project
+### Advanced compilation of Quil ClojureScript project
 
 For minimize size of generated JavaScript code you must use ```:advanced``` parameter for cljsbuild. But Processing.js not supported Google Closure compiler. This means that we must include it as extern library and provide (for Google Closure JavaScript compiler) objects and functions declarations description in special JS file.
 
@@ -95,9 +95,9 @@ Processing.js API description included in Quil and you can just connect it:
            :pretty-print true}}]})
 ```
 
-# Ways to run sketch
+### Ways to run sketch
 
-## Simple
+#### Simple
 
 You can use leiningen template and autostart feature for integrate sketch to page.
 
@@ -138,7 +138,7 @@ In this case you can just run ```lein compile``` and open you html page in brows
 
 You can use it in the development process or in you fully developed sites.
 
-## Advanced
+#### Advanced
 
 This method based on ```:features [:no-start]``` ```defsketch``` option.
 
@@ -181,7 +181,7 @@ If the button is pressed - the sketch starts.
 
 You can use this approach for embedding sketches to some blog platforms (which allow you to edit raw html of post).
 
-## Manual
+#### Manual
 
 If you want to have all control to you sketches you must use ```quil.core/sketch``` function to create sketch. Look at the source code for investigate how to do it:
 
