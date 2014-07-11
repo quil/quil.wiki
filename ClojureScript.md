@@ -64,6 +64,7 @@ If you have not worked with ClojureScript before carefully read the links at the
 #### ClojureScript and Clojure versions in project.clj
 
 In [0.0-2261](https://github.com/clojure/clojurescript/blob/master/changes.md#00-2261) version of ClojureScript support of Clojure less than 1.6.0 is dropped.
+
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we not test Quil for previous versions of Clojure).
 
 
