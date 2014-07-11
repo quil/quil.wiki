@@ -18,7 +18,6 @@ If you haven't used ClojureScript before check following links:
 
 1. ClojureScript: https://github.com/clojure/clojurescript
 2. cljsbuild Leiningen plugin: https://github.com/emezeske/lein-cljsbuild
-3. CljX Leiningen plugin: https://github.com/lynaghk/cljx
 4. JavaScript libraries in ClojureScript: http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html
 
 And keep in the mind that _ClojureScript code translated to JavaScript outside of the browser_.
