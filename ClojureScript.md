@@ -58,7 +58,7 @@ Currently you can use the following properties for ```defsketch``` macro in Cloj
 7. ```:key-pressed```, ```:key-released```, ```:key-typed```
 8. ```:mouse-clicked```, ```:mouse-dragged```, ```:mouse-moved```, ```:mouse-pressed```, ```:mouse-released```, ```:mouse-exited```, ```:mouse-entered```
 9. ```:middleware``` with middlewares ```fun-mode``` and ```navigation_3d```
-10. ```:features``` with one option ```:no-start```. If you set sketch option ```:no-start``` then sketch not initialized when html page loaded.
+10. ```:features``` with one option ```:no-start```. _By default sketch started when html page is loaded_. But if you set sketch option ```:no-start``` then sketch not initialized when html page loaded. 
 
 ### ```with-sketch``` macro
 
@@ -112,7 +112,7 @@ Processing.js API externs file is included in Quil and you can use it like this:
 
 #### Simple
 
-You can create project with Leiningen template and use autostart feature.
+You can create project with Leiningen template and use autostart feature. 
 Look at the example:
 
 HTML page:
