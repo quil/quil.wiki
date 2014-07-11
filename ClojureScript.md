@@ -14,7 +14,7 @@ You can see list of supported (in ClojureScript version) functions on this page:
 
 The main thing in Quil it's ```defsketch``` macro. Therefore consider the main differences in this macro between Clojure and ClojureScript versions.
 
-The key point is that we must store own sketch in canvas element of html page. This canvas element is described using ```id``` field. This means that ClojureScript sketch has to store information about this id. You can use :host properties for it:
+The key point is that we must store own sketch in canvas element of html page. This canvas element is described using ```id``` field. This means that ClojureScript sketch has to store information about this ```id```. Use ```:host``` properties for it:
 
 ```Clojure
 (defsketch my-sketch-definition
@@ -23,20 +23,20 @@ The key point is that we must store own sketch in canvas element of html page. T
   :size [300 300])
 ```
 
-If :host properties not defined then Quil using sketch name for searching canvas element by id.
+If ```:host``` properties not defined then Quil using sketch name for searching canvas element by ```id```.
 
 Currently you can use the follow properties for defsketch macro in ClojureScript:
 
-1. :host
-2. :features
-3. :setup
-4. :draw
-5. :size
-6. :renderer
-7. :key-pressed, :key-released, :key-typed
-8. :mouse-clicked, :mouse-dragged, :mouse-moved, :mouse-pressed, :mouse-released, :mouse-exited, :mouse-entered
-9. :middleware with middlewares fun-mode and navigation_3d
-10. :features with one option :no-start. If you set sketch option :no-start then sketch not started when html page loaded.
+1. ```:host```
+2. ```:features```
+3. ```:setup```
+4. ```:draw```
+5. ```:size```
+6. ```:renderer```
+7. ```:key-pressed```, ```:key-released```, ```:key-typed```
+8. ```:mouse-clicked```, ```:mouse-dragged```, ```:mouse-moved```, ```:mouse-pressed```, ```:mouse-released```, ```:mouse-exited```, ```:mouse-entered```
+9. ```:middleware``` with middlewares ```fun-mode``` and ```navigation_3d```
+10. ```:features``` with one option ```:no-start```. If you set sketch option ```:no-start``` then sketch not started when html page loaded.
 
 ### ```with-sketch``` macro
 
