@@ -7,7 +7,8 @@ This description of the specific implementation Quil on ClojureScript. If you do
 
 And keep in the mind that _ClojureScript code translated to JavaScript outside the browser_.
 
-You can see list of supported functions on this page: https://github.com/quil/quil/wiki/List-of-available-functions-in-ClojureScript
+We try to save maximal compatibility between Clojure and ClojureScript versions of Quil. But it impossible now.
+You can see list of supported (in ClojureScript version) functions on this page: https://github.com/quil/quil/wiki/List-of-available-functions-in-ClojureScript
 
 # ```defsketch``` macro
 
