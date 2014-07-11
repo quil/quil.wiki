@@ -199,7 +199,7 @@ You can use this approach (for example) for embedding sketches to some blog plat
 
 If you want to have all control over you sketches you should use ```quil.core/sketch``` function to create a sketch. Look at the source code to investigate how to do it:
 
-1. Realization of ```defsketch``` macro: https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.clj#L8
+1. Implementation of ```defsketch``` macro: https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.clj#L8
 2. Sketch initialization on page load: 
     1. https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.cljs#L110
     2. https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.cljs#L103
