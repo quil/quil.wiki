@@ -18,7 +18,6 @@ If you haven't used ClojureScript before check following links:
 
 1. ClojureScript: https://github.com/clojure/clojurescript
 2. cljsbuild Leiningen plugin: https://github.com/emezeske/lein-cljsbuild
-4. JavaScript libraries in ClojureScript: http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html
 
 And keep in the mind that _ClojureScript code translated to JavaScript outside of the browser_.
 
@@ -89,6 +88,8 @@ ClojureScript [0.0-2261](https://github.com/clojure/clojurescript/blob/master/ch
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we don't test Quil for previous versions of Clojure, so it might work or might not).
 
 ### Advanced compilation of Quil ClojureScript project
+
+You can read this http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html for understanding how to ClojureScript provides support for external libraries.
 
 To minimize size of generated JavaScript code you must use ```:advanced``` parameter for cljsbuild. 
 
