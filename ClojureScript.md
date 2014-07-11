@@ -87,7 +87,9 @@ This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or Cloju
 
 ### Advanced compilation of Quil ClojureScript project
 
-For minimize size of generated JavaScript code you must use ```:advanced``` parameter for cljsbuild. But Processing.js not supported Google Closure compiler. This means that we must include it as extern library and provide (for Google Closure JavaScript compiler) objects and functions declarations description in special JS file.
+For minimize size of generated JavaScript code you must use ```:advanced``` parameter for cljsbuild. 
+
+But Processing.js not supported Google Closure compiler. This means that we must include Processing.js as extern library and provide (for Google Closure JavaScript compiler) objects and functions declarations description in special JS file.
 
 Processing.js API description included in Quil and you can just connect it:
 
@@ -186,7 +188,7 @@ For running this sketch you must call ```(hello.core/hello)``` from ClojureScrip
 
 If the button is pressed - the sketch starts.
 
-You can use this approach for embedding sketches to some blog platforms (which allow you to edit raw html of post).
+You can use this approach (for example) for embedding sketches to some blog platforms (which allow you to edit raw html of post).
 
 #### Manual
 
