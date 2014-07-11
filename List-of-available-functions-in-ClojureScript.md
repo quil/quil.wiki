@@ -26,3 +26,27 @@ This is a list of available Quil functions with their prototypes from [Processin
 * ```height``` as ```quil.core/height```
 * ```noCursor()``` as ```quil.core/no-cursor```
 * ```width``` as ```quil.core/width```
+
+#### Shape
+
+##### 2D Primitives
+
+* ```arc()``` as ```quil.core/arc```
+* ```ellipse()``` as ```quil.core/ellipse```
+* ```line()``` as ```quil.core/line```
+* ```point()``` as ```quil.core/point```
+* ```quad()``` as ```quil.core/quad```
+* ```rect()``` as ```quil.core/rect```
+* ```triangle()``` as ```quil.core/triangle```
+
+##### Curves
+
+* ```bezier()``` as ```quil.core/bezier```
+* ```bezierDetail()``` as ```quil.core/bezier-detail```
+* ```bezierPoint()``` as ```quil.core/bezier-point```
+* ```bezierTangent()``` as ```quil.core/bezier-tangent```
+* ```curve()``` as ```quil.core/curve```
+* ```curveDetail()``` as ```quil.core/curve-detail```
+* ```curvePoint()``` as ```quil.core/curve-point```
+* ```curveTangent()``` as ```quil.core/curve-tangent```
+* ```curveTightness()``` as ```quil.core/curve-tightness```
