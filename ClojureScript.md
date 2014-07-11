@@ -108,7 +108,8 @@ Processing.js API description included in Quil and you can just connect it:
 
 #### Simple
 
-You can use leiningen template and autostart feature for integrate sketch to page.
+You can create project with Leiningen template and use autostart feature.
+Look at next example:
 
 HTML example:
 
