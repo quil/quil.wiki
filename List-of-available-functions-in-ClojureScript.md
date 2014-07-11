@@ -100,3 +100,22 @@ This is a list of available Quil functions with their prototypes from [Processin
 * ```mouseY``` as ```quil.core/mouse-y```
 * ```pmouseX``` as ```quil.core/pmouse-x```
 * ```pmouseY``` as ```quil.core/pmouse-y```
+
+##### Keyboard
+
+* ```key``` as ```quil.core/raw-key```
+* ```keyCode``` as ```quil.core/key-code```
+* ```keyPressed()``` as ```:key-pressed``` parameter of ```defsketch```
+* ```keyPressed``` as ```quil.core/key-pressed?```
+* ```keyReleased()``` as ```:key-released``` parameter of ```defsketch```
+* ```keyTyped()``` as ```:key-typed``` parameter of ```defsketch```
+
+##### Time & Date
+
+* ```day()``` as ```quil.core/day```
+* ```hour()``` as ```quil.core/hour```
+* ```millis()``` as ```quil.core/millis```
+* ```minute()``` as ```quil.core/minute```
+* ```month()``` as ```quil.core/month```
+* ```second()``` as ```quil.core/second```
+* ```year()``` as ```quil.core/year```
