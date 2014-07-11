@@ -181,3 +181,27 @@ This is a list of available Quil functions with their prototypes from [Processin
 * ```emissive()``` as ```quil.core/emissive```
 * ```shininess()``` as ```quil.core/shininess```
 * ```specular()``` as ```quil.core/specular```
+
+#### Color
+
+##### Setting
+
+* ```background()``` as ```quil.core/background```
+* ```colorMode()``` as ```quil.core/color-mode```
+* ```fill()``` as ```quil.core/fill```
+* ```noFill()``` as ```quil.core/no-fill```
+* ```noStroke()``` as ```quil.core/no-stroke```
+* ```stroke()``` as ```quil.core/stroke```
+
+##### Creating & Reading
+
+* ```alpha()``` as ```quil.core/alpha```
+* ```blendColor()``` as ```quil.core/blend-color```
+* ```blue()``` as ```quil.core/blue```
+* ```brightness()``` as ```quil.core/brightness```
+* ```color()``` as ```quil.core/color```
+* ```green()``` as ```quil.core/green```
+* ```hue()``` as ```quil.core/hue```
+* ```lerpColor()``` as ```quil.core/lerp-color```
+* ```red()``` as ```quil.core/red```
+* ```saturation()``` as ```quil.core/saturation```
