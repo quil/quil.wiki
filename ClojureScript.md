@@ -59,6 +59,8 @@ ClojureScript have a few important limitations:
 2. You must use ```(:require-macros [some-ns :only [imported-macros-list]])``` in ```ns``` from;
 3. You can't define macroses in cljs files. Macroses can be defined only in clj files.
 
+If you have not worked with ClojureScript before carefully read the links at the beginning of the page.
+
 #### ClojureScript and Clojure versions in project.clj
 
 In [0.0-2261](https://github.com/clojure/clojurescript/blob/master/changes.md#00-2261) version of ClojureScript support of Clojure less than 1.6.0 is dropped.
