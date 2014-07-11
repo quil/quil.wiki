@@ -119,3 +119,65 @@ This is a list of available Quil functions with their prototypes from [Processin
 * ```month()``` as ```quil.core/month```
 * ```second()``` as ```quil.core/second```
 * ```year()``` as ```quil.core/year```
+
+#### Output
+
+##### Text Area
+
+* ```print()``` as ```quil.core/prc-print```
+* ```println()``` as ```quil.core/prc-println```
+
+#### Transform
+
+* ```applyMatrix()``` as ```quil.core/apply-matrix```
+* ```popMatrix()``` as ```quil.core/pop-matrix```
+* ```printMatrix()``` as ```quil.core/print-matrix```
+* ```pushMatrix()``` as ```quil.core/push-matrix```
+* ```resetMatrix()``` as ```quil.core/reset-matrix``
+* ```rotate()``` as ```quil.core/rotate```
+* ```rotateX()``` as ```quil.core/rotate-x```
+* ```rotateY()``` as ```quil.core/rotate-y```
+* ```rotateZ()``` as ```quil.core/rotate-z```
+* ```scale()``` as ```quil.core/scale```
+* ```translate()``` as ```quil.core/translate```
+
+#### Lights, Camera
+
+##### Lights
+
+* ```ambientLight()``` as ```quil.core/ambient-light```
+* ```directionalLight()``` as ```quil.core/directional-light```
+* ```lightFalloff()``` as ```quil.core/light-falloff```
+* ```lightSpecular()``` as ```quil.core/light-specular```
+* ```lights()``` as ```quil.core/lights```
+* ```noLights()``` as ```quil.core/no-lights```
+* ```normal()``` as ```quil.core/normal```
+* ```pointLight()``` as ```quil.core/point-light```
+* ```spotLight()``` as ```quil.core/spot-light```
+
+#####Camera
+
+* ```beginCamera()``` as ```quil.core/begin-camera```
+* ```camera()``` as ```quil.core/camera```
+* ```endCamera()``` as ```quil.core/end-camera```
+* ```frustum()``` as ```quil.core/frustum```
+* ```ortho()``` as ```quil.core/ortho```
+* ```perspective()``` as ```quil.core/perspective```
+* ```printCamera()``` as ```quil.core/print-camera```
+* ```printProjection()``` as ```quil.core/print-projection```
+
+#####Coordinates
+
+* ```modelX()``` as ```quil.core/model-x```
+* ```modelY()``` as ```quil.core/model-y```
+* ```modelZ()``` as ```quil.core/model-z```
+* ```screenX()``` as ```quil.core/screen-x```
+* ```screenY()``` as ```quil.core/screen-y```
+* ```screenZ()``` as ```quil.core/screen-z```
+
+##### Material Properties
+
+* ```ambient()``` as ```quil.core/ambient```
+* ```emissive()``` as ```quil.core/emissive```
+* ```shininess()``` as ```quil.core/shininess```
+* ```specular()``` as ```quil.core/specular```
