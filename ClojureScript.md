@@ -1,3 +1,16 @@
+### Quick start
+
+You can use quil-cljs Leiningen template for making project from scratch:
+
+```lein new quil-cljs hello-quil-on-clojurescript```
+
+In project subdir ```src``` you have ClojureScript with sketch example.
+In project subdir ```web``` you have host html page for that sketch and (in ```js``` subdir) ```processing-1.4.8.js``` library.
+
+```processing-1.4.8.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```processing.min.js```](http://processingjs.org/download/) for production. 
+
+For running sketch you must run ```lein compile``` command and open ```web/index.html``` after that.
+
 This description of the specific implementation Quil on ClojureScript. If you don't used ClojureScript previously look at the follow links:
 
 1. ClojureScript: https://github.com/clojure/clojurescript
@@ -66,20 +79,6 @@ If you have not worked with ClojureScript before carefully read the links at the
 In [0.0-2261](https://github.com/clojure/clojurescript/blob/master/changes.md#00-2261) version of ClojureScript support of Clojure less than 1.6.0 is dropped.
 
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we not test Quil for previous versions of Clojure).
-
-
-### Leiningen template for ClojureScript Quil project
-
-You can use quil-cljs Leiningen template for making project from scratch:
-
-```lein new quil-cljs hello-quil-on-clojurescript```
-
-In project subdir ```src``` you have ClojureScript with sketch example.
-In project subdir ```web``` you have host html page for that sketch and (in ```js``` subdir) ```processing-1.4.8.js``` library.
-
-```processing-1.4.8.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```processing.min.js```](http://processingjs.org/download/) for production. 
-
-For running sketch you must run ```lein compile``` command and open ```web/index.html``` after that.
 
 ### Advanced compilation of Quil ClojureScript project
 
