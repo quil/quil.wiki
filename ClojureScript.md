@@ -2,16 +2,19 @@
 
 You can use quil-cljs Leiningen template for making project from scratch:
 
-```lein new quil-cljs hello-quil-on-clojurescript```
+```lein new quil-cljs hello-quil```
 
 In project subdir ```src``` you have ClojureScript with sketch example.
+
 In project subdir ```web``` you have host html page for that sketch and (in ```js``` subdir) ```processing-1.4.8.js``` library.
 
-```processing-1.4.8.js``` library used as rendering backend of Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```processing.min.js```](http://processingjs.org/download/) for production. 
+Processing.js library used as rendering backend for Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```processing.min.js```](http://processingjs.org/download/) for production. 
 
 For running sketch you must run ```lein compile``` command and open ```web/index.html``` after that.
 
-This description of the specific implementation Quil on ClojureScript. If you don't used ClojureScript previously look at the follow links:
+### Useful links
+
+If you don't used ClojureScript previously look at the follow links:
 
 1. ClojureScript: https://github.com/clojure/clojurescript
 2. cljsbuild Leiningen plugin: https://github.com/emezeske/lein-cljsbuild
@@ -22,6 +25,8 @@ And keep in the mind that _ClojureScript code translated to JavaScript outside t
 
 We try to save maximal compatibility between Clojure and ClojureScript versions of Quil. But it impossible now.
 You can see list of supported (in ClojureScript version) functions on this page: https://github.com/quil/quil/wiki/List-of-available-functions-in-ClojureScript
+
+## Specification of realization
 
 ### ```defsketch``` macro
 
