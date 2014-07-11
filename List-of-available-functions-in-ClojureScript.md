@@ -255,5 +255,54 @@ This is a list of available Quil functions with their prototypes from [Processin
 
 ##### Metrics
 
-* ```textAscent()
-* ```textDescent()
+* ```textAscent()``` as ```quil.core/text-ascent```
+* ```textDescent()``` as ```quil.core/text-descent```
+
+#### Math 
+
+##### Calculation
+
+* ```abs()``` as ```quil.core/abs```
+* ```ceil()``` as ```quil.core/ceil```
+* ```constrain()``` as ```quil.core/constrain```
+* ```dist()``` as ```quil.core/dist```
+* ```exp()``` as ```quil.core/exp```
+* ```floor()``` as ```quil.core/floor```
+* ```lerp()``` as ```quil.core/lerp```
+* ```log()``` as ```quil.core/log```
+* ```mag()``` as ```quil.core/mag```
+* ```map()``` as ```quil.core/map-range```
+* ```norm()``` as ```quil.core/norm```
+* ```pow()``` as ```quil.core/pow```
+* ```round()``` as ```quil.core/round```
+* ```sq()``` as ```quil.core/sq```
+* ```sqrt()``` as ```quil.core/sqrt```
+
+##### Trigonometry
+
+* ```acos()``` as ```quil.core/acos```
+* ```asin()``` as ```quil.core/asin```
+* ```atan()``` as ```quil.core/atan```
+* ```atan2()``` as ```quil.core/atan2```
+* ```cos()``` as ```quil.core/cos```
+* ```degrees()``` as ```quil.core/degrees```
+* ```radians()``` as ```quil.core/radians```
+* ```sin()``` as ```quil.core/sin```
+* ```tan()``` as ```quil.core/tan```
+
+##### Random
+
+* ```noise()``` as ```quil.core/noise```
+* ```noiseDetail()``` as ```quil.core/noise-detail```
+* ```noiseSeed()``` as ```quil.core/noise-seed```
+* ```random()``` as ```quil.core/random```
+* ```randomSeed()``` as ```quil.core/random-seed```
+
+##### Constants
+
+* ```HALF_PI (1.57079...)``` as ```quil.core/HALF-PI```
+* ```PI (3.14159...)``` as ```quil.core/PI```
+* ```QUARTER_PI (0.78539...)``` as ```quil.core/QUARTER-PI```
+* ```TWO_PI (6.28318...)``` as ```quil.core/TWO-PI```
+* ```DEG-TO-RAD``` as ```(/ PI (float 180.0)))```
+* ```RAD-TO-DEG``` as ```(/ (float 180.0) PI))```
