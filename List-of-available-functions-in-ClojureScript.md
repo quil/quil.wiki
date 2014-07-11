@@ -205,3 +205,55 @@ This is a list of available Quil functions with their prototypes from [Processin
 * ```lerpColor()``` as ```quil.core/lerp-color```
 * ```red()``` as ```quil.core/red```
 * ```saturation()``` as ```quil.core/saturation```
+
+#### Image
+
+##### PImage
+
+* ```createImage()
+
+##### Loading & Displaying
+
+* ```image()``` as ```quil.core/image```
+* ```imageMode()``` as ```quil.core/image-mode```
+* ```loadImage()``` as ```quil.core/load-image```
+* ```noTint()``` as ```quil.core/no-tint```
+* ```requestImage()``` as ```quil.core/request-image```
+* ```tint()``` as ```quil.core/tint```
+
+##### Pixels
+
+* ```blend()``` as ```quil.core/blend```
+* ```copy()``` as ```quil.core/copy```
+* ```filter()``` as ```quil.core/filter```
+* ```get()``` as ```quil.core/get-pixel```
+* ```loadPixels()``` as ```quil.core/load-pixels```
+* ```set()``` as ```quil.core/set-pixel```
+* ```updatePixels()``` as ```quil.core/update-pixels```
+
+#### Rendering
+
+* ```createGraphics()``` as ```quil.core/create-graphics```
+* ```hint()``` as ```quil.core/hint```
+
+#### Typography
+
+##### Loading & Displaying
+
+* ```createFont()``` as ```quil.core/create-font```
+* ```loadFont()``` as ```quil.core/load-font```
+* ```text()``` as ```quil.core/text```
+* ```textFont()``` as ```quil.core/text-font```
+
+##### Attributes
+
+* ```textAlign()``` as ```quil.core/text-align```
+* ```textLeading()``` as ```quil.core/text-leading```
+* ```textMode()``` as ```quil.core/text-mode```
+* ```textSize()``` as ```quil.core/text-size```
+* ```textWidth()``` as ```quil.core/text-width```
+
+##### Metrics
+
+* ```textAscent()
+* ```textDescent()
