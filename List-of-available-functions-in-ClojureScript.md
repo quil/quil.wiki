@@ -82,3 +82,21 @@ This is a list of available Quil functions with their prototypes from [Processin
 * ```loadShape()``` as ```quil.core/load-shape```
 * ```shape()``` as ```quil.core/shape```
 * ```shapeMode()``` as ```quil.core/shape-mode```
+
+#### Input
+
+##### Mouse
+
+* ```mouseButton``` as ```quil.core/mouse-button```
+* ```mouseClicked()``` as ```:mouse-clicked``` parameter of ```defsketch```
+* ```mouseDragged()``` as ```:mouse-dragged``` parameter of ```defsketch```
+* ```mouseMoved()``` as ```:mouse-moved``` parameter of ```defsketch```
+* ```mouseOut()``` as ```:mouse-exited``` parameter of ```defsketch```
+* ```mouseOver()``` as ```:mouse-entered``` parameter of ```defsketch```
+* ```mousePressed()``` as ```:mouse-pressed``` parameter of ```defsketch```
+* ```mousePressed``` as ```quil.core/mouse-pressed?```
+* ```mouseReleased()``` as ```:mouse-released``` parameter of ```defsketch```
+* ```mouseX``` as ```quil.core/mouse-x```
+* ```mouseY``` as ```quil.core/mouse-y```
+* ```pmouseX``` as ```quil.core/pmouse-x```
+* ```pmouseY``` as ```quil.core/pmouse-y```
