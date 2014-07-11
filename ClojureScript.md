@@ -23,7 +23,7 @@ The key point is that we must store own sketch in canvas element of html page. T
   :size [300 300])
 ```
 
-If ```:host``` properties not defined then Quil using sketch name for searching canvas element by ```id```.
+If ```:host``` properties not defined then Quil using **sketch name** for searching canvas element by ```id```. In previous example sketch name is ```my-sketch-definition```.
 
 Currently you can use the follow properties for defsketch macro in ClojureScript:
 
