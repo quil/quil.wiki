@@ -50,3 +50,35 @@ This is a list of available Quil functions with their prototypes from [Processin
 * ```curvePoint()``` as ```quil.core/curve-point```
 * ```curveTangent()``` as ```quil.core/curve-tangent```
 * ```curveTightness()``` as ```quil.core/curve-tightness```
+
+##### 3D Primitives
+
+* ```box()``` as ```quil.core/box```
+* ```sphere()``` as ```quil.core/sphere```
+* ```sphereDetail()``` as ```quil.core/sphere-detail```
+
+##### Attributes
+
+* ```ellipseMode()``` as ```quil.core/ellipse-mode```
+* ```noSmooth()``` as ```quil.core/no-smooth```
+* ```rectMode()``` as ```quil.core/rect-mode```
+* ```smooth()``` as ```quil.core/smooth```
+* ```strokeCap()``` as ```quil.core/stroke-cap```
+* ```strokeJoin()``` as ```quil.core/stroke-join```
+* ```strokeWeight()``` as ```quil.core/stroke-weight```
+
+##### Vertex
+
+* ```beginShape()``` as ```quil.core/begin-shape```
+* ```bezierVertex()``` as ```quil.core/bezier-vertex```
+* ```curveVertex()``` as ```quil.core/curve-vertex```
+* ```endShape()``` as ```quil.core/end-shape```
+* ```texture()``` as ```quil.core/texture```
+* ```textureMode()``` as ```quil.core/texture-mode```
+* ```vertex()``` as ```quil.core/vertex```
+
+##### Loading & Displaying
+
+* ```loadShape()``` as ```quil.core/load-shape```
+* ```shape()``` as ```quil.core/shape```
+* ```shapeMode()``` as ```quil.core/shape-mode```
