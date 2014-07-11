@@ -12,7 +12,7 @@ You can see list of supported (in ClojureScript version) functions on this page:
 
 ### ```defsketch``` macro
 
-The main thing in Quil it's ```defsketch``` macro. Therefore describe the main differences in this macro between Clojure and ClojureScript versions.
+The main thing in Quil it's ```defsketch``` macro. Therefore consider the main differences in this macro between Clojure and ClojureScript versions.
 
 The key point is that we must store own sketch in canvas element of html page. This canvas element is described using id field. This means that ClojureScript sketch has to store information about this id. You can use :host properties for it:
 
