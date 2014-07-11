@@ -25,7 +25,7 @@ The key point is that we must store own sketch in canvas element of html page. T
 
 If ```:host``` properties not defined then Quil using **sketch name** for searching canvas element by ```id```. In previous example sketch name is ```my-sketch-definition```.
 
-Currently you can use the follow properties for defsketch macro in ClojureScript:
+Currently you can use the follow properties for ```defsketch``` macro in ClojureScript:
 
 1. ```:host```
 2. ```:features```
@@ -36,7 +36,7 @@ Currently you can use the follow properties for defsketch macro in ClojureScript
 7. ```:key-pressed```, ```:key-released```, ```:key-typed```
 8. ```:mouse-clicked```, ```:mouse-dragged```, ```:mouse-moved```, ```:mouse-pressed```, ```:mouse-released```, ```:mouse-exited```, ```:mouse-entered```
 9. ```:middleware``` with middlewares ```fun-mode``` and ```navigation_3d```
-10. ```:features``` with one option ```:no-start```. If you set sketch option ```:no-start``` then sketch not started when html page loaded.
+10. ```:features``` with one option ```:no-start```. If you set sketch option ```:no-start``` then sketch not initialized when html page loaded.
 
 ### ```with-sketch``` macro
 
@@ -49,7 +49,7 @@ In code wrapped in ```with-sketch``` you can call any Quill functions. For [exam
     (q/background 255)))
 ```
 
-```with-sketch``` macro defined only for ClojureScript Quil code.
+```with-sketch``` macro defined only for ClojureScript Quil code. It's useful for controlling sketch outside from sketch code.
 
 ### ClojureScript limitations
 
