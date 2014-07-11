@@ -182,7 +182,7 @@ For running this sketch you must call ```(hello.core/hello)``` from ClojureScrip
 </head>
 <body>
 	<canvas id="hello"></canvas>
-	<button onclick="hello.core.hello()">Reload image</button>
+	<button onclick="hello.core.hello()">Run sketch!</button>
 </body>
 </html>
 ```
