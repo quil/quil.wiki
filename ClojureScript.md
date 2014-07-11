@@ -51,11 +51,10 @@ If the ```:host``` property is not defined then Quil uses **sketch name** as ```
 Currently you can use the following properties for ```defsketch``` macro in ClojureScript:
 
 1. ```:host```
-2. ```:features```
 3. ```:setup```
 4. ```:draw```
 5. ```:size```
-6. ```:renderer```
+6. ```:renderer``` (supported ```:p2d``` and ```:p3d``` modes, ```:p2d``` is default)
 7. ```:key-pressed```, ```:key-released```, ```:key-typed```
 8. ```:mouse-clicked```, ```:mouse-dragged```, ```:mouse-moved```, ```:mouse-pressed```, ```:mouse-released```, ```:mouse-exited```, ```:mouse-entered```
 9. ```:middleware``` with middlewares ```fun-mode``` and ```navigation_3d```
