@@ -218,4 +218,4 @@ You can call ```hello.core.hello``` from ClojureScript or JavaScript to run prev
 
 ```quil.core/sketch``` support all parameters of ```defsketch```. But you must specify ```:host``` parameter for ```quil.core/sketch``` unlike ```defsketch``` macro.
 
-This approach will be necessary for you, if you want to change the order of initialization is implemented in "defsketch".
+This approach will be necessary for you, if you want to change the order of initialization is implemented in ```defsketch```.
