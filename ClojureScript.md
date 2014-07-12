@@ -196,10 +196,27 @@ You can use this approach (for example) for embedding sketches to some blog plat
 
 #### Manual
 
-If you want to have all control over you sketches you should use ```quil.core/sketch``` function to create a sketch. Look at the source code to investigate how to do it:
+If you want to have all control over you sketches you should use ```quil.core/sketch``` function to create a sketch. Look at the simple example:
 
-1. Implementation of ```defsketch``` macro: https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.clj#L8
-2. Sketch initialization on page load: 
-    1. https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.cljs#L110
-    2. https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.cljs#L103
-3. ```sketch``` implementation: https://github.com/Norgat/quil/blob/cljs/src/cljs/quil/sketch.cljs#L77
+```Clojure
+(ns hello.core
+  (:require [quil.core :as q])
+  (:use-macros [quil.core :only [defsketch]]))
+
+(defn draw []
+  (q/background 255)
+  (q/fill 0)
+  (q/ellipse 56 46 55 55))
+
+(defn hello []
+  (q/sketch
+    :draw draw
+    :host "hello"
+    :size [300 300]))
+```
+
+You can call ```hello.core.hello``` from ClojureScript or JavaScript to run previous sketch.
+
+```quil.core/sketch``` support all parameters of ```defsketch```. But you must specify ```:host``` parameter for ```quil.core/sketch``` unlike ```defsketch``` macro.
+
+This approach will be necessary for you, if you want to change the order of initialization is implemented in "defsketch".
