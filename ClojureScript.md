@@ -200,8 +200,7 @@ If you want to have all control over you sketches you should use ```quil.core/sk
 
 ```Clojure
 (ns hello.core
-  (:require [quil.core :as q])
-  (:use-macros [quil.core :only [defsketch]]))
+  (:require [quil.core :as q]))
 
 (defn draw []
   (q/background 255)
