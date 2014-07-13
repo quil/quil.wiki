@@ -52,6 +52,37 @@ You can customize the middleware by providing map as `:navigation-3d` option in 
 navigation-3d based on fun-mode, so all position-related information is stored in the state map. It means that you can access it in `draw`, `update` or any other handler and modify it if you need to. Position information is a map which is stored under `:navigation-3d` key in the state map. The position map consists of
 3 values: `:position`, `:straight` and `:up`. See \"Customization\" section above for description of each value.
 
+#### Example
+
+```clojure
+(ns example
+  (:require [quil.core :as q]
+            [quil.middleware :as m]))
+
+; Draws sphere at point [0 0 0] and 6 cubes around it.
+; This draw function is fun-mode compatible (it takes state),
+; though it's not used here, but we need fun-mode for navigation-3d.
+(defn draw [state]
+  (q/background 255)
+  (q/lights)
+  (q/fill 150 100 150)
+  (q/sphere 75)
+  (doseq [x [150 0 -150]
+          y [150 0 -150]
+          z [150 0 -150]
+          :when (->> [x y z] (filter zero?) count (= 2))]
+    (q/with-translation [x y z]
+      (q/box 75))))
+
+(q/defsketch my-sketch
+  :draw draw
+  :size [500 500]
+  :renderer :p3d
+  ; Enable navigation-3d.
+  ; Note, that it should be used together with fun-mode.
+  :middleware [m/fun-mode m/navigation-3d])
+```
+
 #### How it works
 navigation-3d wraps several handlers such as `setup`, `draw`, `mouse-dragged`, `key-pressed` so it can catch all position-changing events and update the state map. In `:draw` navigation-3d simply calls `camera`, passing values based on on current position and then calls user provided `draw`. If you're curious - check [sources](https://github.com/quil/quil/blob/master/src/cljx/quil/middlewares/navigation_3d.cljx).
 
