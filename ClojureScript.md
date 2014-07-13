@@ -86,7 +86,7 @@ If you have not worked with ClojureScript before carefully read the links at the
 Use the following outline:
 
 1. Make html page with ```canvas``` element with specified ```id``` field;
-2. Create copy of your sketch clj file with cljs extension;
+2. Create copy of your sketch ```clj``` file with ```cljs``` extension;
 3. Add ```:include-macros true``` to ```(:require [quil.core :as q])``` or add ```(:require-macro ...)``` to ```ns``` declaration. And fix all names of used functions and macros if necessary;
 4. Add ```:host``` parameter to ```q/defsketch```;
 5. Add [ClojureScript](https://github.com/clojure/clojurescript) to dependensies in ```project.clj```;
