@@ -77,6 +77,20 @@ Basically script does following: download all dependencies of provided artifacts
 
 Congratulations! Finally you can have fun fixing all issues caused by updating to latest Processing!
 
+## Release process
+
+1. Run "automated" tests: `lein test`. Watch out for exceptions in console.
+2. Run manual tests: `lein test :manual`.
+3. Test cljs: TBD
+4. Update version in `project.clj`. 
+5. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
+6. Update Quil version in `README.md`.
+7. Change version, commit, create git tag with new version.
+8. Upload to clojars.
+9. Update quil.info website.
+10. Make an announcement on clj-processing and possibly clojure google groups.
+11. Update Quil version in all places below.
+
 ### Where update Quil version
 * https://github.com/quil/quil/blob/master/README.md
 * https://github.com/quil/quil/wiki/Dynamic-Workflow-%28for-generic-editors%29
