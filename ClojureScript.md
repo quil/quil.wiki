@@ -100,7 +100,6 @@ Processing.js API externs file is included in Quil and you can use it like this:
 ```Clojure
 :cljsbuild
 {:builds [{:source-paths ["src"]
-           :jar false
            :compiler
           {:output-to "web/js/main.js"
            :externs ["externs/processing-externs.js"]
