@@ -104,7 +104,7 @@ Processing.js API externs file is included in Quil and you can use it like this:
           {:output-to "web/js/main.js"
            :externs ["externs/processing-externs.js"]
            :optimizations :advanced
-           :pretty-print true}}]})
+           :pretty-print false}}]})
 ```
 
 ### Ways to run sketch
