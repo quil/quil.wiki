@@ -83,6 +83,8 @@ navigation-3d based on fun-mode, so all position-related information is stored i
   :middleware [m/fun-mode m/navigation-3d])
 ```
 
+It is regular Quil sketch. If you want to run in ClojureScript you'll need to add `:include-macros true` to `ns` declaration and specify `:host` parameter in `defsketch`. 
+
 #### How it works
 navigation-3d wraps several handlers such as `setup`, `draw`, `mouse-dragged`, `key-pressed` so it can catch all position-changing events and update the state map. In `:draw` navigation-3d simply calls `camera`, passing values based on on current position and then calls user provided `draw`. If you're curious - check [sources](https://github.com/quil/quil/blob/master/src/cljx/quil/middlewares/navigation_3d.cljx).
 
