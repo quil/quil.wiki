@@ -89,7 +89,7 @@ Congratulations! Finally you can have fun fixing all issues caused by updating t
 8. Upload to clojars.
 9. Update quil.info website.
 10. Make an announcement on clj-processing and possibly clojure google groups.
-11. Update Quil version in all places below.
+11. Update Quil version in third-party sites/pages. Check list below.
 
 ### Where update Quil version
 * https://github.com/quil/quil/blob/master/README.md
