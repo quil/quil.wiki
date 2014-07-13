@@ -81,13 +81,27 @@ ClojureScript has a few important limitations:
 
 If you have not worked with ClojureScript before carefully read the links at the beginning of the page.
 
+#### How to translate your Quil sketch to ClojureScript?
+
+Use the following outline:
+
+1. Make html page with ```canvas``` element with specified ```id``` field;
+2. Create copy of your sketch clj file with cljs extension;
+3. Add ```:include-macros true``` to ```(:require [quil.core :as q])``` or add ```(:require-macro ...)``` to ```ns``` declaration. And fix all names of used functions and macros if necessary;
+4. Add [ClojureScript](https://github.com/clojure/clojurescript) to dependensies in ```project.clj```;
+5. Add [Leiningen CljsBuild plugin](https://github.com/emezeske/lein-cljsbuild) to plugins in ```project.clj```;
+6. Add ```leiningen.cljsbuild``` to hooks in ```project.clj```;
+7. Set ```:cljsbuild``` parameter in ```project.clj```.
+
+If you did everything correctly then you can call ```lein compile``` and open html page in browser to see your sketch.
+
 #### ClojureScript and Clojure versions in project.clj
 
 ClojureScript [0.0-2261](https://github.com/clojure/clojurescript/blob/master/changes.md#00-2261) depends on Clojure 1.6.0, so you can't use older Clojure version, like 1.5.1.
 
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we don't test Quil for previous versions of Clojure, so it might work or might not).
 
-### Advanced compilation of Quil ClojureScript project
+#### Advanced compilation of Quil ClojureScript project
 
 You can read this http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html for understanding how to ClojureScript provides support for external libraries.
 
