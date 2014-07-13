@@ -65,11 +65,10 @@ Here is an ready-to-go example, just copy it and run.
   (q/lights)
   (q/fill 150 100 150)
   (q/sphere 75)
-  (doseq [x [150 0 -150]
-          y [150 0 -150]
-          z [150 0 -150]
-          :when (->> [x y z] (filter zero?) count (= 2))]
-    (q/with-translation [x y z]
+  (doseq [pos [[150 0 0] [-150 0 0]
+               [0 150 0] [0 -150 0]
+               [0 0 150] [0 0 -150]]]
+    (q/with-translation pos
       (q/box 75))))
 
 (q/defsketch my-sketch
