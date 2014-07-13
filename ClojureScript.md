@@ -33,7 +33,7 @@ The main thing in Quil is ```defsketch``` macro. Therefore consider the main dif
 The key point is that we have to assign sketch to a canvas element on a html page. This canvas element is specified using ```id``` field. This means that ClojureScript sketch has to "know" about the ```id```. Use ```:host``` property for that:
 
 ```Clojure
-(defsketch my-sketch-definition
+(q/defsketch my-sketch-definition
   :host "canvas-id"
   :draw draw
   :size [300 300])
@@ -65,7 +65,7 @@ Code, wrapped in ```with-sketch```, can call any Quil functions. For [example](h
 
 ```Clojure
 (defn ^:export clean-sketch []
-  (with-sketch (q/get-sketch-by-id host)
+  (q/with-sketch (q/get-sketch-by-id host)
     (q/background 255)))
 ```
 
@@ -148,15 +148,14 @@ Sketch code:
 
 ```Clojure
 (ns hello.core
-  (:require [quil.core :as q])
-  (:use-macros [quil.core :only [defsketch]]))
+  (:require [quil.core :as q :include-macros true]))
 
 (defn draw []
   (q/background 255)
   (q/fill 0)
   (q/ellipse 56 46 55 55))
 
-(defsketch hello
+(q/defsketch hello
   :draw draw
   :host "hello"
   :size [300 300])
@@ -173,15 +172,14 @@ Suppose you have the following code:
 
 ```Clojure
 (ns hello.core
-  (:require [quil.core :as q])
-  (:use-macros [quil.core :only [defsketch]]))
+  (:require [quil.core :as q :include-macros true]))
 
 (defn draw []
   (q/background 255)
   (q/fill 0)
   (q/ellipse 56 46 55 55))
 
-(defsketch hello
+(q/defsketch hello
   :draw draw
   :host "hello"
   :features [:no-start]
