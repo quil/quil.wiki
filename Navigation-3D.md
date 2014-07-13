@@ -47,7 +47,7 @@ You can customize the middleware by providing map as `:navigation-3d` option in 
 * `:step-size` - number, number of pixels to move on each key event. Default is 20.
 * `:rotate-on` - keyword, either `:mouse-dragged` or `:mouse-moved`. Specifies on which mouse event camera should rotate. Default is `:mouse-dragged`.
 
-#### Accessing positions information
+#### Accessing position information
 
 navigation-3d based on fun-mode, so all position-related information is stored in the state map. It means that you can access it in `draw`, `update` or any other handler and modify it if you need to. Position information is a map which is stored under `:navigation-3d` key in the state map. The position map consists of
 3 values: `:position`, `:straight` and `:up`. See \"Customization\" section above for description of each value.
