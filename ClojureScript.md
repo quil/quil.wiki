@@ -91,7 +91,7 @@ If you have not worked with ClojureScript before carefully read the links at the
 6. Add [CljsBuild plugin](https://github.com/emezeske/lein-cljsbuild) to `:plugins` in ```project.clj```.
 7. Add ```leiningen.cljsbuild``` to `:hooks` in ```project.clj```.
 8. Set ```:cljsbuild``` parameter in ```project.clj```.
-9. Add links on your html page to ```processing-x.js``` and your output ```js``` script.
+9. Include ```processing-1.4.8.js``` and ClojureScript output ```js``` scripts in the html page.
 10. Run ```lein compile``` and open the html page in browser to see your sketch.
 
 #### ClojureScript and Clojure versions in project.clj
