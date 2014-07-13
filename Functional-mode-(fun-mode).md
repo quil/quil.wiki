@@ -10,7 +10,7 @@ Fun-mode changes semantics of all handler functions: `setup`, `draw`, `mouse-cli
 * `draw` function takes state as an argument and draws the passed state. Value returned from `draw` is ignored. 
 * All other handlers, like mouse and keyboard handlers, take one or two arguments. First argument is an old state. Most handlers receive additional second argument - event object. Value returned from handler is used as a new state. 
 
-##### How to enable fun-mode?
+##### How to enable fun-mode
 To enable fun-mode, do the following:
 * Update all you functions as described above to take and return arguments.
 * Add `quil.middleware/fun-mode` as middleware:
