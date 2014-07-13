@@ -88,10 +88,11 @@ Use the following outline:
 1. Make html page with ```canvas``` element with specified ```id``` field;
 2. Create copy of your sketch clj file with cljs extension;
 3. Add ```:include-macros true``` to ```(:require [quil.core :as q])``` or add ```(:require-macro ...)``` to ```ns``` declaration. And fix all names of used functions and macros if necessary;
-4. Add [ClojureScript](https://github.com/clojure/clojurescript) to dependensies in ```project.clj```;
-5. Add [Leiningen CljsBuild plugin](https://github.com/emezeske/lein-cljsbuild) to plugins in ```project.clj```;
-6. Add ```leiningen.cljsbuild``` to hooks in ```project.clj```;
-7. Set ```:cljsbuild``` parameter in ```project.clj```.
+4. Add ```:host``` parameter to ```q/defsketch```;
+5. Add [ClojureScript](https://github.com/clojure/clojurescript) to dependensies in ```project.clj```;
+6. Add [Leiningen CljsBuild plugin](https://github.com/emezeske/lein-cljsbuild) to plugins in ```project.clj```;
+7. Add ```leiningen.cljsbuild``` to hooks in ```project.clj```;
+8. Set ```:cljsbuild``` parameter in ```project.clj```.
 
 If you did everything correctly then you can call ```lein compile``` and open html page in browser to see your sketch.
 
