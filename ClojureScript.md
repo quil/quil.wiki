@@ -214,8 +214,8 @@ If you want to have all control over you sketches you should use ```quil.core/sk
     :size [300 300]))
 ```
 
-You can call ```hello.core.hello``` from ClojureScript or JavaScript to run previous sketch.
+You can call ```hello.core.hello``` from ClojureScript or JavaScript to run the sketch.
 
 ```quil.core/sketch``` support all parameters of ```defsketch```. But you must specify ```:host``` parameter for ```quil.core/sketch``` unlike ```defsketch``` macro.
 
-This approach will be necessary for you, if you want to change the order of initialization is implemented in ```defsketch```.
+This approach should be used if you want to change the initialization order.
