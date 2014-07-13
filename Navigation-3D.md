@@ -1,6 +1,6 @@
 #### What is navigation 3D?
 
-Navigation 3D (`navigation-3d`) is Quil middleware that enables navigation in 3D space. It simulates shooter-like navigation:  WASD navigation, space is go up, drag mouse to look around. For obvious reasons it works only with `:p3d` renderer.
+Navigation 3D is Quil middleware that enables navigation in 3D space. It simulates shooter-like navigation:  WASD navigation, space is go up, drag mouse to look around. For obvious reasons it works only with `:p3d` renderer.
 
 #### How to enable Navigation 3D
 
