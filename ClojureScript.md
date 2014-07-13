@@ -83,7 +83,7 @@ If you have not worked with ClojureScript before carefully read the links at the
 
 #### ClojureScript and Clojure versions in project.clj
 
-ClojureScript [0.0-2261](https://github.com/clojure/clojurescript/blob/master/changes.md#00-2261) depends on CLojure 1.6.0, so you can't use older Clojure version, like 1.5.1.
+ClojureScript [0.0-2261](https://github.com/clojure/clojurescript/blob/master/changes.md#00-2261) depends on Clojure 1.6.0, so you can't use older Clojure version, like 1.5.1.
 
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we don't test Quil for previous versions of Clojure, so it might work or might not).
 
