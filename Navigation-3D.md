@@ -76,7 +76,7 @@ Here is an ready-to-go example, just copy it and run.
   :size [500 500]
   :renderer :p3d
   ; Enable navigation-3d.
-  ; Note, that it should be used together with fun-mode.
+  ; Note: it should be used together with fun-mode.
   :middleware [m/fun-mode m/navigation-3d])
 ```
 The example above is a regular Quil sketch. If you want to run it on ClojureScript, you'll need to add `:include-macros true` to `ns` declaration and specify `:host` parameter in `defsketch`. Check article on [Quil on ClojureScript](https://github.com/quil/quil/wiki/ClojureScript#how-to-translate-regular-quil-sketch-to-clojurescript) for more details.
