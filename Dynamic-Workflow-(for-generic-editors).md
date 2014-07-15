@@ -13,17 +13,17 @@ Open notepad and edit `project.clj`. It should look as follows:
 ```clojure
 (defproject quil-workflow "1.0.0-SNAPSHOT"
   :dependencies [[org.clojure/clojure "1.6.0"]
-                 [quil "2.1.0"]])
+                 [quil "2.2.0"]])
 ```
 
 Now pull in all your deps with `lein deps`. Great, we're now ready to rock. Open up `quil_workflow/core.clj` and make it look as follows:
 
 ```clojure
 (ns quil-workflow.core
-  (:use quil.core)
+  (:require [quil.core :as q])
   (:require [quil-workflow.dynamic :as dynamic]))
     
-(defsketch example                
+(q/defsketch example                
   :title "Oh so many grey circles"
   :setup dynamic/setup           
   :draw dynamic/draw              
@@ -33,22 +33,22 @@ Now, create a new file `quil_workflow/dynamic.clj` and make it look as follows:
 
 ```clojure
 (ns quil-workflow.dynamic
-  (:require [quil.core :refer :all])) 
+  (:require [quil.core :as q])) 
 
 (defn setup []
-  (smooth)
-  (frame-rate 1)
-  (background 200))
+  (q/smooth)
+  (q/frame-rate 1)
+  (q/background 200))
 
 (defn draw []
-  (stroke (random 255))
-  (stroke-weight (random 10))
-  (fill (random 255))
+  (q/stroke (q/random 255))
+  (q/stroke-weight (q/random 10))
+  (q/fill (q/random 255))
 
-  (let [diam (random 100)
-        x    (random (width))
-        y    (random (height))]
-    (ellipse x y diam diam)))
+  (let [diam (q/random 100)
+        x    (q/random (width))
+        y    (q/random (height))]
+    (q/ellipse x y diam diam)))
 ```
 
 Notice how we took the example from the [README](https://github.com/quil/quil/blob/master/README.md) and split it over two files `core.clj` and `dynamic.clj`. 
