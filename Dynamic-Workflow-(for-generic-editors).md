@@ -61,7 +61,7 @@ Now, in the project root dir fire up a REPL with `lein repl` and use the core ns
 Now you should see pretty grey circles appearing slowly on the screen. Now, let's remove our monochrome glasses and add some brilliant COLOUR! Modify the `draw` fn in `dynamic.clj` so that the call to `stroke` looks as follows:
 
 ```clojure
-(stroke (random 255) (random 255) (random 255))
+(q/stroke (q/random 255) (q/random 255) (q/random 255))
 ```
 
 Now, on the REPL, reload the dynamic ns:
