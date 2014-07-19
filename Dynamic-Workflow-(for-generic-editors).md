@@ -46,8 +46,8 @@ Now, create a new file `quil_workflow/dynamic.clj` and make it look as follows:
   (q/fill (q/random 255))
 
   (let [diam (q/random 100)
-        x    (q/random (width))
-        y    (q/random (height))]
+        x    (q/random (q/width))
+        y    (q/random (q/height))]
     (q/ellipse x y diam diam)))
 ```
 
