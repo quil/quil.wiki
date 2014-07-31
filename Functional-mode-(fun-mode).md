@@ -114,7 +114,7 @@ Here is a sketch that uses fun-mode. The idea of the sketch is to draw a circle 
   (q/background 255)
   (q/ellipse (:x state) (:y state) (:r state) (:r state)))
 
-; decrease radius by 1 but not less than min-r
+; decrease radius by 1 but keeping it not less than min-r
 (defn shrink [r]
   (max min-r (dec r)))
 
