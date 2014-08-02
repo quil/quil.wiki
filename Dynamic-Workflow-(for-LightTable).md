@@ -18,6 +18,6 @@ Let's add some color to the already running sketch by changing the first line of
 ```clojure
 ; (q/background 240)
 ```
-Commenting out `q/backgound` will prevent screen from clearing on each frame. Now press Ctrl+Enter. This will cause LightTable to change the definition of the draw function, so you can see trail made by the circle as sketch is never cleared.
+Commenting out `q/background` will prevent screen from clearing on each frame. Now press Ctrl+Enter. This will cause LightTable to change the definition of the draw function, so you can see trail made by the circle as sketch is never cleared.
 
 Nice part of this workflow is that you only need to reload the parts that have actually changed without restarting the whole sketch.
