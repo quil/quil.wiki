@@ -5,11 +5,11 @@ So you want to live program some art do you? Eh? Well, lucky thing that - this i
 * Something friendly called [Leiningen](https://github.com/technomancy/leiningen) installed (visit the link to find installation instructions)
 * A terminal emulator with a lovely font and pretty colours.
 
-OK, so the first step is to create yourself a new project directory structure. You can do that with `lein new ....`. For example:
+OK, so the first step is to create yourself a new project directory structure. You can do that with `lein new quil ...`. For example:
 
 ```text
-/Users/sam/demo $ lein new my-art
-Generating a project called my-art based on the 'default' template.
+/Users/sam/demo $ lein new quil my-art
+Generating a project called my-art based on the 'quil' template.
 To see other templates (app, lein plugin, etc), try `lein help new`.
 ```
 
@@ -21,24 +21,7 @@ Now `cd` into your new project dir:
 Check to see if everything is in order:
 ```text
 /Users/sam/demo/my-art $ ls
-doc  LICENSE  project.clj  README.md  resources  src  test
-```
-
-Now use your super best editor to modify `project.clj`:
-```text
-/Users/sam/demo/my-art $ emacs project.clj
-```
-
-It should look like this post-modification:
-
-```clojure
-(defproject my-art "0.1.0-SNAPSHOT"
-  :description "FIXME: write description"
-  :url "http://example.com/FIXME"
-  :license {:name "Eclipse Public License"
-            :url "http://www.eclipse.org/legal/epl-v10.html"}
-  :dependencies [ [org.clojure/clojure "1.5.1"]
-                  [quil "2.0.0"] ])
+LICENSE  project.clj  README.md  src
 ```
 
 Finally, fire up a REPL for coding fun:
