@@ -81,7 +81,7 @@ Congratulations! Finally you can have fun fixing all issues caused by updating t
 
 1. Run "automated" tests: `lein test`. Watch out for exceptions in console.
 2. Run manual tests: `lein test :manual`.
-3. Test cljs: TBD
+3. Test cljs: `lein with-profile test-1.6.0 compile` and then go to `test/html` and open `test.html` file.
 4. Update version in `project.clj`. 
 5. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
 6. Update Quil version in `README.md`.
