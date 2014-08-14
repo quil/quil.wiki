@@ -1,5 +1,27 @@
 Random useful notes for developing quil itself.
 
+## Release process
+
+1. Run "automated" tests: `lein test`. Watch out for exceptions in console.
+2. Run manual tests: `lein test :manual`.
+3. Test cljs: `lein with-profile test-1.6.0 compile` and then go to `test/html` and open `test.html` file.
+4. Update version in `project.clj`. 
+5. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
+6. Update Quil version in `README.md`.
+7. Change version, commit, create git tag with new version.
+8. Upload to clojars.
+9. Update quil.info website.
+10. Update templates.
+11. Make an announcement on clj-processing and possibly clojure google groups.
+12. Update Quil version in third-party sites/pages. Check list below.
+
+### Where update Quil version
+* https://github.com/quil/quil/blob/master/README.md
+* https://github.com/quil/quil/wiki/Runnable-jar
+* https://github.com/quil/quil-examples/blob/master/project.clj
+* https://github.com/nbeloglazov/blog-projects
+* https://github.com/nbeloglazov/nbeloglazov.github.io
+
 ## How to update quil when new version of Processing is released
 Unfortunately Processing doesn't use maven so we can't just update versions in `project.clj` and we have to upload Processing jars to clojars ourselves. 
 ### Uploading Processing jars
@@ -75,28 +97,6 @@ Basically script does following: download all dependencies of provided artifacts
 
 3-6 - Repeat steps 3-6 of **"Uploading Processing jars"** part.
 
-Congratulations! Finally you can have fun fixing all issues caused by updating to latest Processing!
-
-## Release process
-
-1. Run "automated" tests: `lein test`. Watch out for exceptions in console.
-2. Run manual tests: `lein test :manual`.
-3. Test cljs: `lein with-profile test-1.6.0 compile` and then go to `test/html` and open `test.html` file.
-4. Update version in `project.clj`. 
-5. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
-6. Update Quil version in `README.md`.
-7. Change version, commit, create git tag with new version.
-8. Upload to clojars.
-9. Update quil.info website.
-10. Update templates.
-11. Make an announcement on clj-processing and possibly clojure google groups.
-12. Update Quil version in third-party sites/pages. Check list below.
-
-### Where update Quil version
-* https://github.com/quil/quil/blob/master/README.md
-* https://github.com/quil/quil/wiki/Runnable-jar
-* https://github.com/quil/quil-examples/blob/master/project.clj
-* https://github.com/nbeloglazov/blog-projects
-* https://github.com/nbeloglazov/nbeloglazov.github.io
+Congratulations! Finally you can have fun fixing all the issues caused by updating to the latest Processing!
 
 
