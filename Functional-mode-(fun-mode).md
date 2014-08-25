@@ -45,7 +45,7 @@ Some handlers take an additional parameter - event. Example of an event will be 
 **mouse-pressed**: (fn [old-state event]) -> new-state  
 ```clojure
 {:x 10 :y 20 
- :button :left ; possible values are :left, :right, :middle
+ :button :left ; possible values are :left, :right, :center
 }
 ```
 **mouse-released**: (fn [old-state event]) -> new-state  
@@ -55,7 +55,7 @@ Some handlers take an additional parameter - event. Example of an event will be 
 **mouse-clicked**: (fn [old-state event]) -> new-state  
 ```clojure
 {:x 10 :y 20 
- :button :left ; possible values are :left, :right, :middle
+ :button :left ; possible values are :left, :right, :center
 }
 ```
 **mouse-moved**: (fn [old-state event]) -> new-state  
@@ -68,7 +68,7 @@ Some handlers take an additional parameter - event. Example of an event will be 
 ```clojure
 {:x 10 :y 20 
  :p-x 5 :p-y 10 ; p-x and p-y are previous mouse position
- :button :left ; possible values are :left, :right, :middle
+ :button :left ; possible values are :left, :right, :center
 }
 ```
 **mouse-wheel**: (fn [old-state event]) -> new-state  
