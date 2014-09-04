@@ -13,7 +13,7 @@ Open notepad and edit `project.clj`. It should look as follows:
 ```clojure
 (defproject quil-workflow "1.0.0-SNAPSHOT"
   :dependencies [[org.clojure/clojure "1.6.0"]
-                 [quil "2.2.0"]])
+                 [quil "2.2.1"]])
 ```
 
 Now pull in all your deps with `lein deps`. Great, we're now ready to rock. Open up `quil_workflow/core.clj` and make it look as follows:
