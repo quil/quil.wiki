@@ -4,28 +4,71 @@ My default suggestion for the dynamic modification of Quil illustrations is to u
 
 Let's assume you're hacking with [Notepad](http://en.wikipedia.org/wiki/Notepad_(software)). I know, I know, that's far too simplistic for _your_ programming needs. But if I can show you how to do it with Notepad, you can do it with whatever swanky tool you happen to be rocking today (and tomorrow).
 
-So, let's get started. First up create a new project using quil template. 
+So, let's get started. First up create a new project...
 
-    lein new quil quil-workflow
+    lein new quil-workflow
 
-Now pull in all your deps with `lein deps`. Great, we're now ready to rock. Open up `quil_workflow/core.clj`.
+Open notepad and edit `project.clj`. It should look as follows:
+ 
+```clojure
+(defproject quil-workflow "1.0.0-SNAPSHOT"
+  :dependencies [[org.clojure/clojure "1.6.0"]
+                 [quil "2.2.0"]])
+```
+
+Now pull in all your deps with `lein deps`. Great, we're now ready to rock. Open up `quil_workflow/core.clj` and make it look as follows:
+
+```clojure
+(ns quil-workflow.core
+  (:require [quil.core :as q])
+  (:require [quil-workflow.dynamic :as dynamic]))
+    
+(q/defsketch example                
+  :title "Oh so many grey circles"
+  :setup dynamic/setup           
+  :draw dynamic/draw              
+  :size [323 200])                
+```
+Now, create a new file `quil_workflow/dynamic.clj` and make it look as follows:
+
+```clojure
+(ns quil-workflow.dynamic
+  (:require [quil.core :as q])) 
+
+(defn setup []
+  (q/smooth)
+  (q/frame-rate 1)
+  (q/background 200))
+
+(defn draw []
+  (q/stroke (q/random 255))
+  (q/stroke-weight (q/random 10))
+  (q/fill (q/random 255))
+
+  (let [diam (q/random 100)
+        x    (q/random (q/width))
+        y    (q/random (q/height))]
+    (q/ellipse x y diam diam)))
+```
+
+Notice how we took the example from the [README](https://github.com/quil/quil/blob/master/README.md) and split it over two files `core.clj` and `dynamic.clj`. 
 
 Now, in the project root dir fire up a REPL with `lein repl` and use the core ns:
 ```clojure
 (use 'quil-workflow.core)
 ```
 
-Now you should see pretty color-changing circle rotating around the screen. Now, let's disable screen clearing on each frame. Modify the `draw` fn in `core.clj` and comment out call to `background` function:
+Now you should see pretty grey circles appearing slowly on the screen. Now, let's remove our monochrome glasses and add some brilliant COLOUR! Modify the `draw` fn in `dynamic.clj` so that the call to `stroke` looks as follows:
 
 ```clojure
-; (q/background 240)
+(q/stroke (q/random 255) (q/random 255) (q/random 255))
 ```
 
 Now, on the REPL, reload the dynamic ns:
 
 ```clojure
-(use :reload 'quil-workflow.core)
+(use :reload 'quil-workflow.dynamic)
 ```
 
-Hey Presto! You should now be seeing the circle leaving trace. Weep with joy! Now, just start hacking about in `core.clj` and reloading the ns for an infinite stream of immediate joys.
+Hey Presto! You should now be seeing coloured circles appear in your Quil illustration. Weep with joy! Now, just start hacking about in `dynamic.clj` and reloading the ns for an infinite stream of immediate joys.
 
