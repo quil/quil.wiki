@@ -10,6 +10,9 @@ In ```web``` directory you have host html page for that sketch and (in ```js``` 
 
 Processing.js library is used as rendering backend for Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```processing.min.js```](http://processingjs.org/download/) for minified version.  
 
+You can use ```:preamble ["processing.min.js"]``` for adding code from ```processing.min.js``` to resulting JavaScript file.
+Or you can use ```link``` tag in HTML and using you prefer version of Processing.js.
+
 To run sketch run ```lein compile``` and then open ```web/index.html```.
 
 ### Useful links
