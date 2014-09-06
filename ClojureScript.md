@@ -8,9 +8,7 @@ In ```src``` directory you have ClojureScript with an example of a sketch.
 
 In ```web``` directory you have host html page for that sketch and (in ```js``` directory) ```processing-1.4.8.js``` library.
 
-Processing.js library is used as rendering backend for Quil on ClojureScript. You can replate ```processing-1.4.8.js``` to [```processing.min.js```](http://processingjs.org/download/) for minified version.  
-
-You can use ```:preamble ["processing.min.js"]``` for adding code from ```processing.min.js``` to resulting JavaScript file.
+Processing.js library is used as rendering backend for Quil on ClojureScript. You can use ```:preamble ["processing.min.js"]``` (fore release) or ```:preamble ["processing.js"]``` (for developing) for adding code from ```processing.min.js``` to resulting JavaScript file.
 Or you can use ```link``` tag in HTML and using you prefer version of Processing.js.
 
 To run sketch run ```lein compile``` and then open ```web/index.html```.
