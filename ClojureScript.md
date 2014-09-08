@@ -101,24 +101,26 @@ This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or Cloju
 
 #### Advanced compilation of Quil ClojureScript project
 
-You can read this http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html for understanding how to ClojureScript provides support for external libraries.
+Advanced compilation mode drastically reduces size of compiled js by renaming all functions and stripping out unused code. To compile Quil in advanced mode do following:
 
-To minimize size of generated JavaScript code you must use ```:advanced``` parameter for cljsbuild. 
+* use `:optimizations :advanced`;
+* disable pretty printing by specifying: `:pretty-print false`;
+* specify processing.js externs file: `:externs ["externs/processing.js"]`;
+* use minified version of processing.js: `:preamble ["processing.min.js"]`;
 
-But Processing.js not compatible with Google Closure compiler. That means that we have to include Processing.js as external library and provide (for Google Closure compiler) objects and functions declarations in special JS file, called externs.
-
-Processing.js API externs file is included in Quil and you can use it like this:
-
-```Clojure
+Example:
+```clojure
 :cljsbuild
 {:builds [{:source-paths ["src"]
            :compiler
           {:output-to "web/js/main.js"
            :externs ["externs/processing.js"]
-           :preamble ["processing-min.js"]
+           :preamble ["processing.min.js"]
            :optimizations :advanced
            :pretty-print false}}]})
 ```
+
+More info about ClojureScript and advanced mode: http://lukevanderhart.com/2011/09/30/using-javascript-and-clojurescript.html.
 
 ### Ways to run sketch
 
