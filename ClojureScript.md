@@ -99,7 +99,7 @@ ClojureScript [0.0-2261](https://github.com/clojure/clojurescript/blob/master/ch
 
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we don't test Quil for previous versions of Clojure, so it might work or might not).
 
-#### Advanced compilation of Quil ClojureScript project
+#### Advanced compilation mode
 
 Advanced compilation mode drastically reduces size of compiled js by renaming all functions and stripping out unused code. To compile Quil in advanced mode do following:
 
