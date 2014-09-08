@@ -6,11 +6,8 @@ Use `quil-cljs` Leiningen template to create a project from scratch:
 
 In ```src``` directory you have ClojureScript with an example of a sketch.
 
-In ```web``` directory you have host html page for that sketch and (in ```js``` directory) ```processing-1.4.8.js``` library.
-
-Processing.js library is used as rendering backend for Quil on ClojureScript.
-You can use ```:preamble ["processing.min.js"]``` (fore release) or ```:preamble ["processing.js"]``` (for develop) for adding code from ```processing.min.js``` to resulting JavaScript file.
-Or you can use ```link``` tag in HTML and using you prefer version of Processing.js.
+Processing.js library is used as rendering backend for Quil on ClojureScript. It is automatically added to compiled js file via ```:preamble ["processing.js"]``` options.
+Alternatively you can include processing.js to the page manually, using `script` tag.
 
 To run sketch run ```lein compile``` and then open ```web/index.html```.
 
@@ -117,7 +114,8 @@ Processing.js API externs file is included in Quil and you can use it like this:
 {:builds [{:source-paths ["src"]
            :compiler
           {:output-to "web/js/main.js"
-           :externs ["externs/processing-externs.js"]
+           :externs ["externs/processing.js"]
+           :preamble ["processing-min.js"]
            :optimizations :advanced
            :pretty-print false}}]})
 ```
