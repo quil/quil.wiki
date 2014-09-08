@@ -4,7 +4,7 @@ Random useful notes for developing quil itself.
 
 1. Run "automated" tests: `lein test`. Watch out for exceptions in console.
 2. Run manual tests: `lein test :manual`.
-3. Test cljs: `lein with-profile test-1.6.0 ring server`. Run both "automated" and manul tests.
+3. Test cljs: `lein with-profile test-1.6.0 ring server`. Run both "automated" and manual tests. In Chrome, Firefox and ideally IE.
 4. Update version in `project.clj`. 
 5. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
 6. Update Quil version in `README.md`.
