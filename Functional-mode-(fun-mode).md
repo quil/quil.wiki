@@ -12,7 +12,7 @@ Fun-mode changes semantics of all handler functions: `setup`, `draw`, `mouse-cli
 
 ##### How to enable fun-mode
 To enable fun-mode, do the following:
-* Update all you functions as described above to take and return arguments.
+* Update all your functions as described above to take and return arguments.
 * Add `quil.middleware/fun-mode` as middleware:
 ```clojure
 (ns my-sketch
