@@ -5,6 +5,6 @@ Things are still growing around here...
 * [[Quil on ClojureScript|ClojureScript]]
 * [[Dynamic Workflow (for LightTable)|Dynamic-Workflow-(for-LightTable)]]
 * [[Dynamic Workflow (for REPL)|Dynamic-Workflow-(for-REPL)]]
-* [[Runnable Jar|Runnable-jar]]
+* [[How To's]]
 * [[Middleware]]
 * [[Functional mode|Functional-mode-(fun-mode)]]
