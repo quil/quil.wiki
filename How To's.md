@@ -1,5 +1,6 @@
 [How to create runnable jar](#how-to-create-runnable-jar)  
-[How to disable exit behaviour on esc button](#how-to-disable-exit-behaviour-on-esc-button)
+[How to disable exit behaviour on esc button](#how-to-disable-exit-behaviour-on-esc-button)  
+[How to close sketch programmatically from outside](#how-to-close-sketch-programmatically-from-outside)
 
 ##### How to create runnable jar
 [Tutorial on runnable jars in Quil](https://github.com/quil/quil/wiki/Runnable-jar)
@@ -15,4 +16,14 @@ By default Quil closes sketches when esc button is pressed. To disable it we sho
 (q/defsketch my-sketch
   ...
   :key-pressed key-pressed)
+```
+
+##### How to close sketch programmatically from outside
+Sometimes you might need to close sketch programmatically. For example sketch is a part of a system in Stuart Sierra's [Component](https://github.com/stuartsierra/component). Quil provides [`exit`](http://quil.info/api/structure#exit) function but it works only from `draw` or other handlers. So it doesn't go with outside world very well. You can use internal `quil.applet/applet-close` function:
+```clojure
+(defsketch my-sketch
+  ...)
+
+; Time to close.
+(quil.applet/applet-close my-sketch)
 ```
