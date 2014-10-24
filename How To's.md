@@ -19,7 +19,7 @@ By default Quil closes sketches when esc button is pressed. To disable it we sho
 ```
 
 ##### How to close sketch programmatically from outside
-Sometimes you might need to close sketch programmatically. For example sketch is a part of a system in Stuart Sierra's [Component](https://github.com/stuartsierra/component). Quil provides [`exit`](http://quil.info/api/structure#exit) function but it works only from `draw` or other handlers. So it doesn't go with outside world very well. You can use internal `quil.applet/applet-close` function:
+Sometimes you might need to close sketch programmatically. For example sketch is a part of a system in Stuart Sierra's [Component](https://github.com/stuartsierra/component). Quil provides [`exit`](http://quil.info/api/structure#exit) function but it works only from `draw` or other handlers. So it doesn't go with outside world very well. You can use internal `quil.applet/applet-close` function instead:
 ```clojure
 (defsketch my-sketch
   ...)
