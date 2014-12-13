@@ -1,7 +1,7 @@
 So you want to live program some art do you? Eh? Well, lucky thing that - this is just the place to get you started. First up you need a few things:
 
 * A Computer (a working one is best)
-* A JVM - most computers have one of these inside
+* A JVM - most computers have one of these inside (you will need a JRE that has graphics components)
 * Something friendly called [Leiningen](https://github.com/technomancy/leiningen) installed (visit the link to find installation instructions)
 * A terminal emulator with a lovely font and pretty colours.
 
