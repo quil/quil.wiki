@@ -1,6 +1,7 @@
 [How to create runnable jar](#how-to-create-runnable-jar)  
 [How to disable exit behaviour on esc button](#how-to-disable-exit-behaviour-on-esc-button)  
 [How to close sketch programmatically from outside](#how-to-close-sketch-programmatically-from-outside)
+[I cannot see sketch on OSX](#i-cannot-see-sketch-on-os-x)
 
 ##### How to create runnable jar
 [Tutorial on runnable jars in Quil](https://github.com/quil/quil/wiki/Runnable-jar)
@@ -27,3 +28,6 @@ Sometimes you might need to close sketch programmatically. For example sketch is
 ; Time to close.
 (quil.applet/applet-close my-sketch)
 ```
+
+##### I cannot see sketch on OS X
+When you launch sketch on OS X in some cases it is created behind your current window which is terminal or IDE. If the current window is fullscreen the chance is high that you won't see the sketch. As a workaround you can quit fullscreen. If you have ideas how to bring the sketch to front programmatically - please share.
