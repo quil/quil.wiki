@@ -1,6 +1,6 @@
 [How to create runnable jar](#how-to-create-runnable-jar)  
 [How to disable exit behaviour on esc button](#how-to-disable-exit-behaviour-on-esc-button)  
-[How to close sketch programmatically from outside](#how-to-close-sketch-programmatically-from-outside)
+[How to close sketch programmatically from outside](#how-to-close-sketch-programmatically-from-outside)  
 [I cannot see sketch on OS X](#i-cannot-see-sketch-on-os-x)
 
 ##### How to create runnable jar
