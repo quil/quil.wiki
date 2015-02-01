@@ -18,7 +18,10 @@ Random useful notes for developing quil itself.
 Subject:  
 [ANN] Quil $VERSION Release  
 Body:  
-Happy to announce release of Quil $VERSION. It is available on clojars: https://clojars.org/quil. List of changes:  
+Happy to announce Quil 2.2.5 release.  
+Quil is a Clojure/ClojureScript library for creating interactive drawings and animations.  
+
+The release available on clojars: https://clojars.org/quil. List of changes:  
 
 * Change 1
 * Change 2
