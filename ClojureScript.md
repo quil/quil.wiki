@@ -6,10 +6,7 @@ Use `quil-cljs` Leiningen template to create a project from scratch:
 
 In ```src``` directory you have ClojureScript with an example of a sketch.
 
-Processing.js library is used as rendering backend for Quil on ClojureScript. It is automatically added to compiled js file via ```:preamble ["processing.js"]``` options.
-Alternatively you can include processing.js to the page manually, using `script` tag.
-
-To run sketch run ```lein compile``` and then open ```web/index.html```.
+Processing.js library is used as rendering backend for Quil on ClojureScript. To run sketch run ```lein compile``` and then open ```web/index.html```.
 
 ### Useful links
 
@@ -99,9 +96,11 @@ ClojureScript [0.0-2261](https://github.com/clojure/clojurescript/blob/master/ch
 
 This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or ClojureScript 0.0-2234 or less and Clojure 1.5.1 (we don't test Quil for previous versions of Clojure, so it might work or might not).
 
-#### Advanced compilation mode
+#### Advanced compilation mode 
 
-Advanced compilation mode drastically reduces size of compiled js by renaming all functions and stripping out unused code. To compile Quil in advanced mode do following:
+##### Note: this is no longer applies for 2.2.5 as all externs and preamble are automatically applied without you need to do anything, just change optimization mode to `:advanced`.
+
+For quil 2.2.4 and below. Advanced compilation mode drastically reduces size of compiled js by renaming all functions and stripping out unused code. To compile Quil in advanced mode do following:
 
 * use `:optimizations :advanced`;
 * disable pretty printing by specifying: `:pretty-print false`;
