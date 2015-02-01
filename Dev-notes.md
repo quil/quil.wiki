@@ -14,6 +14,20 @@ Random useful notes for developing quil itself.
 11. Make an announcement on clj-processing and possibly clojure google groups.
 12. Update Quil version in third-party sites/pages. Check list below.
 
+### Announcement template
+Subject:  
+[ANN] Quil $VERSION Release  
+Body:  
+Happy to announce release of Quil $VERSION. It is available on clojars: https://clojars.org/quil. List of changes:  
+
+* Change 1
+* Change 2
+
+Documentation on http://quil.info has been updated as well.
+
+Happy hacking!  
+$YOUR_NAME
+
 ### Places to update Quil version
 * https://github.com/quil/quil/blob/master/README.md
 * https://github.com/quil/quil/wiki/Runnable-jar
