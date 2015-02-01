@@ -98,7 +98,7 @@ This means that you must use ClojureScript 0.0-2261+ and Clojure 1.6.0+ or Cloju
 
 #### Advanced compilation mode 
 
-##### Note: this is no longer applies for 2.2.5 as all externs and preamble are automatically applied without you need to do anything, just change optimization mode to `:advanced`.
+##### Note: this is no longer applies for Quil 2.2.5 as all externs and preamble are automatically applied without you need to do anything, just change optimization mode to `:advanced`.
 
 For quil 2.2.4 and below. Advanced compilation mode drastically reduces size of compiled js by renaming all functions and stripping out unused code. To compile Quil in advanced mode do following:
 
