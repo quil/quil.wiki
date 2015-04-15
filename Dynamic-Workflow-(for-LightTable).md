@@ -12,7 +12,7 @@ You can now view the project folder via the workspace navigator, opened by
 
     View → Workspace
 
-Open the core.clj file. Now press Ctrl+Shift+Enter. LightTable will spawn a Clojure process, update the dependencies and connect to it. After a while you will see crazy circle spinning around the screen.
+Open the core.clj file. Now press Ctrl+Shift+Enter (Command+Enter on OSX). LightTable will spawn a Clojure process, update the dependencies and connect to it. After a while you will see crazy circle spinning around the screen.
 
 Let's add some color to the already running sketch by changing the first line of the draw function to
 ```clojure
