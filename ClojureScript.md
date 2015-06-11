@@ -6,7 +6,7 @@ Use `quil-cljs` Leiningen template to create a project from scratch:
 
 In ```src``` directory you have ClojureScript with an example of a sketch.
 
-Processing.js library is used as rendering backend for Quil on ClojureScript. To run sketch run ```lein compile``` and then open ```web/index.html```.
+Processing.js library is used as rendering backend for Quil on ClojureScript. To run sketch run ```lein compile``` and then open ```./index.html```.
 
 ### Useful links
 
