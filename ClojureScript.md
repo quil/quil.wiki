@@ -15,7 +15,7 @@ If you haven't used ClojureScript before check following links:
 1. ClojureScript: https://github.com/clojure/clojurescript
 2. cljsbuild Leiningen plugin: https://github.com/emezeske/lein-cljsbuild
 
-And keep in the mind that _ClojureScript code translated to JavaScript outside of the browser_.
+And keep in the mind that _ClojureScript code is translated to JavaScript outside of the browser_.
 
 We try to keep maximal compatibility between Clojure and ClojureScript versions of Quil, but it's not complete.
 You can see list of supported (in ClojureScript version) functions on this page: https://github.com/quil/quil/wiki/List-of-available-functions-in-ClojureScript
