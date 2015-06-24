@@ -18,7 +18,7 @@ If you haven't used ClojureScript before check following links:
 And keep in the mind that _ClojureScript code is translated to JavaScript outside of the browser_.
 
 We try to keep maximal compatibility between Clojure and ClojureScript versions of Quil, but it's not complete.
-You can see list of supported (in ClojureScript version) functions on this page: https://github.com/quil/quil/wiki/List-of-available-functions-in-ClojureScript
+You can see a list of supported (in ClojureScript version) functions on this page: https://github.com/quil/quil/wiki/List-of-available-functions-in-ClojureScript
 
 ## Usage details
 
