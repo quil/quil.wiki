@@ -2,7 +2,7 @@ Random useful notes for developing quil itself.
 
 ## Release process
 
-1. Run "automated" tests: `lein test`. Watch out for exceptions in console.
+1. Run "automated" tests: `lein test`. If tests through open GL error and cannot be executed all in single run - ru n them using sets: `lein test :set-0`, `lein test :set-1`, etc. Watch out for exceptions in console. If you want to run tests one by one manually proceeding to the next test - use `MANUAL=true lein test`. 
 2. Run manual tests: `lein with-profile cljs-testing ring server`. Run both "automated" and manual tests. In Chrome, Firefox and ideally IE.
 4. Update version in `project.clj`. 
 5. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
