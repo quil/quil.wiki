@@ -17,7 +17,7 @@ To enable fun-mode, do the following:
 ```clojure
 (ns my-sketch
   (:require [quil.core :as q]
-            [quil.middleware :as m]]))
+            [quil.middleware :as m]))
 
 ...
 
