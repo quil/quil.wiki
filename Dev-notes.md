@@ -69,7 +69,7 @@ Unfortunately Processing doesn't use maven so we can't just update versions in `
 Check that `<version>1.2.3</version>` is correct version of Processing.  
 4 - Upload all jars one by one to clojars using following command:
 ```shell
-scp pom.xml processing-core-1.2.3.jar clojars@clojars.org:
+lein deploy clojars quil/processing-core 1.2.3 processing-core-1.2.3.jar pom.xml
 ```
 Be sure you modified `<artifactId>` entry in `pom.xml` before uploading `pdf.jar` and `dxf.jar`.
 More on pushing manually to clojars: https://github.com/ato/clojars-web/wiki/Pushing#ssh  
@@ -114,5 +114,4 @@ Basically script does following: download all dependencies of provided artifacts
 3-6 - Repeat steps 3-6 of **"Uploading Processing jars"** part.
 
 Congratulations! Finally you can have fun fixing all the issues caused by updating to the latest Processing!
-
 
