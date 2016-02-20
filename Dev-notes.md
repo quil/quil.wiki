@@ -44,9 +44,9 @@ Unfortunately Processing doesn't use maven so we can't just update versions in `
 
 1 - Download new version of Processing, let it be `1.2.3`.  
 2 - Create temp folder and copy 3 Processing jars there: 
-  * `core/library/core.jar` -> `temp/processing-core-1.2.3.jar`
-  * `modes/java/libraries/pdf/library/pdf.jar` -> `temp/processing-pdf-1.2.3.jar`
-  * `modes/java/libraries/dfx/library/dxf/jar` -> `temp/processing-dfx-1.2.3.jar` 
+  * `cp core/library/core.jar temp/processing-core-1.2.3.jar`
+  * `cp modes/java/libraries/pdf/library/pdf.jar temp/processing-pdf-1.2.3.jar`
+  * `cp modes/java/libraries/dfx/library/dxf/jar temp/processing-dfx-1.2.3.jar` 
  
 3 - Create `temp/pom.xml` like this:
 ```xml
