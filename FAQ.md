@@ -64,7 +64,7 @@ So we need to translate it into clojure/quil. It's going to look something like 
 (def foo (atom nil))
 (def setup []
   ...
-  (reset! feature (some.awesome.plugin.AwesomeFoo. (quil.applet/current-applet)))
+  (reset! foo (some.awesome.plugin.AwesomeFoo. (quil.applet/current-applet)))
 
 (defn draw []
   ...
@@ -79,6 +79,6 @@ If you use fun-mode then instead of having global atom with plugin object you ca
   ...
   {:foo (some.awesome.plugin.AwesomeFoo. (quil.applet/current-applet))})
 
-(defn setup [state]
+(defn draw [state]
   (.makeEverythingAwesome (:foo state)))
 ```
