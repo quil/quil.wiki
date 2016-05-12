@@ -60,7 +60,7 @@ void draw() {
 }
 ```
 So we need to translate it into clojure/quil. It's going to look something like this:
-```
+```clojure
 (def foo (atom nil))
 (def setup []
   ...
