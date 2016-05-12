@@ -37,10 +37,10 @@ When you launch sketch on OS X in some cases it is created behind your current w
 ##### How to use Processing plugin
 Quil is based on Processing so theoretically all plugins that you use in Processing can be used in Quil as well. First of all, you need to install them. 
 
-####### Installing
+###### Installing
 If they're available in Maven/Clojars - just add them to `project.clj`. Otherwise download plugin files and put them somewhere in in project directory. Then add path to the files in `:resource-paths` in `project.clj`. 
 
-####### Using 
+###### Using 
 To use plugin you'll have to use java interop features as plugin was written in java so we're in Java world now. Let's assume that on plugin README you see following example:
 ```java
 import some.awesome.plugin.AwesomeFoo;
