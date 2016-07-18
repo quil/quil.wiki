@@ -1,4 +1,4 @@
-So you want to live program some art do you? Eh? Well, lucky thing that - this is just the place to get you started. First up you need a few things:
+So you want to live program some art, do you? Eh? Well, lucky thing that - this is just the place to get you started. First up you need a few things:
 
 * A Computer (a working one is best)
 * A JVM - most computers have one of these inside (you will need a JRE that has graphics components)
@@ -32,8 +32,23 @@ Finally, fire up a REPL for coding fun:
 nREPL server started on port 54408 on host 127.0.0.1
 ...
 
-user=> (use 'quil.core)
-nil
-user=> (sketch :setup (fn [] (background 20) (ellipse 50 50 80 80)) :title "The moon delights the night")
+user=> (use 'my-art.core :reload-all true)
 ```
-Behold, your first Quil painting...
+Behold, your first Quil painting...  
+
+Now close Quil window, open `src/my_art/core.clj` in your favorite text editor and increase rotation speed by changing line
+
+```clojure
+:angle (+ (:angle state) 0.1)
+```
+to 
+```clojure
+:angle (+ (:angle state) 0.3)
+```
+
+Save and start sketch again:
+```
+user=> (use 'my-art.core :reload-all true)
+```
+
+Now circle rotates 3 times faster! For more advanced workflow where you don't need to close sketch window at all, but can update code on fly check [Dynamic Workflow for REPL](https://github.com/quil/quil/wiki/Dynamic-Workflow-(for-REPL)).
