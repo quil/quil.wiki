@@ -47,6 +47,7 @@ Unfortunately Processing doesn't use maven so we can't just update versions in `
   * `cp core/library/core.jar temp/processing-core-1.2.3.jar`
   * `cp modes/java/libraries/pdf/library/pdf.jar temp/processing-pdf-1.2.3.jar`
   * `cp modes/java/libraries/dxf/library/dxf.jar temp/processing-dfx-1.2.3.jar` 
+  * `cp modes/java/libraries/svg/library/svg.jar temp/processing-svg-1.2.3.jar` 
  
 3 - Create `temp/pom.xml` like this:
 ```xml
