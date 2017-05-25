@@ -70,5 +70,5 @@ Now, on the REPL, reload the dynamic ns:
 (use :reload 'quil-workflow.dynamic)
 ```
 
-Hey Presto! You should now be seeing coloured circles appear in your Quil illustration. Weep with joy! Now, just start hacking about in `dynamic.clj` and reloading the ns for an infinite stream of immediate joys.
-
+Hey Presto! You should now be seeing coloured circles appear in your Quil illustration. Weep with joy! Now, just start hacking about in `dynamic.clj` and reloading the ns for an infinite stream of immediate joys.  
+For more exciting ideas have a look at [Functional Mode](https://github.com/quil/quil/wiki/Functional-mode-(fun-mode))
