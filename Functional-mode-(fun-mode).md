@@ -6,7 +6,7 @@ Functional mode (fun-mode) is a Quil [middleware](https://github.com/quil/quil/w
 ##### What does fun-mode do?
 Fun-mode changes semantics of all handler functions: `setup`, `draw`, `mouse-click`, `mouse-wheel`, etc. Here are the changes:
 * Value returned from `setup` function is used as initial state. Thus, you should not use `set-state!` inside `setup` function.
-* New `update` function is introduced. `update` is a pure function, which takes an old state and returns a new state. It will be called before `draw` on each frame except the first one.
+* New `update` function is introduced. `update` is a pure function, which takes an old state and returns a new state. It will be called before `draw` on each frame except the first one.  The state returned by `update` is stored while `draw` executes, and after `draw` returns it is passed back to the next invocation of `update`.
 * `draw` function takes state as an argument and draws the passed state. Value returned from `draw` is ignored. 
 * All other handlers, like mouse and keyboard handlers, take one or two arguments. First argument is an old state. Most handlers receive additional second argument - event object. Value returned from handler is used as a new state. 
 
