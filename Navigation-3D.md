@@ -82,7 +82,7 @@ Here is an ready-to-go example, just copy it and run.
 The example above is a regular Quil sketch. If you want to run it on ClojureScript, you'll need to add `:include-macros true` to `ns` declaration and specify `:host` parameter in `defsketch`. Check article on [Quil on ClojureScript](https://github.com/quil/quil/wiki/ClojureScript#how-to-translate-regular-quil-sketch-to-clojurescript) for more details.
 
 #### How it works
-navigation-3d wraps several handlers such as `setup`, `draw`, `mouse-dragged`, `key-pressed` so it can catch all position-changing events and update the state map. No magic, only a bit of linear algebra to calculate rotations. If you're curious - check [source](https://github.com/quil/quil/blob/master/src/cljx/quil/middlewares/navigation_3d.cljx).
+navigation-3d wraps several handlers such as `setup`, `draw`, `mouse-dragged`, `key-pressed` so it can catch all position-changing events and update the state map. No magic, only a bit of linear algebra to calculate rotations. If you're curious - check [source](https://github.com/quil/quil/blob/d4b66c9a828c616aefa14a78b727a28c59c866cf/src/cljc/quil/middlewares/navigation_3d.cljc).
 
 #### There is a cool feature missing from navigation-3d...
 If you have ideas of how to improve it - pull requests are welcome!
