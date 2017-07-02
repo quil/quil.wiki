@@ -4,16 +4,17 @@ Random useful notes for developing quil itself.
 
 1. Run `lein check` and verify that there are no reflection warnings. 
 2. Run "automated" tests: `lein test`. If tests through open GL error and cannot be executed all in single run - ru n them using sets: `lein test :set-0`, `lein test :set-1`, etc. Watch out for exceptions in console. If you want to run tests one by one manually proceeding to the next test - use `MANUAL=true lein test`. 
-3. Run manual tests: `lein with-profile cljs-testing ring server`. Run both "automated" and manual tests. In Chrome, Firefox and ideally IE.
-4. Update version in `project.clj`. 
-5. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
-6. Update Quil version in `README.md`.
-7. Change version, commit, create git tag with new version.
-8. Upload to clojars.
-9. Update quil.info website.
-10. Update templates.
-11. Make an announcement on clj-processing and possibly clojure google groups.
-12. Update Quil version in third-party sites/pages. Check list below.
+3. Run manual Clojure tests: `lein test :manual`.
+4. Run manual ClojureScript tests: `lein with-profile cljs-testing ring server`. Run both "automated" and manual tests. In Chrome, Firefox and ideally IE.
+5. Update version in `project.clj`. 
+6. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
+7. Update Quil version in `README.md`.
+8. Change version, commit, create git tag with new version.
+9. Upload to clojars.
+10. Update quil.info website.
+11. Update templates.
+12. Make an announcement on clj-processing and possibly clojure google groups.
+13. Update Quil version in third-party sites/pages. Check list below.
 
 ### Announcement template
 Subject:  
