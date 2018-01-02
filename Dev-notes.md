@@ -7,7 +7,7 @@ Random useful notes for developing quil itself.
 3. Run manual Clojure tests: `lein test :manual`.
 4. Run manual ClojureScript tests: `lein with-profile cljs-testing ring server`. Run both "automated" and manual tests. In Chrome, Firefox and ideally IE.
 5. Update version in `project.clj`. 
-6. Update `RELEASE-NOTES.md`, filling all changes which went to to the release.
+6. Update `RELEASE-NOTES.md`, filling all changes which went to the release.
 7. Update Quil version in `README.md`.
 8. Change version, commit, create git tag with new version.
 9. Upload to clojars.
@@ -77,9 +77,11 @@ lein deploy clojars quil/processing-core 1.2.3 processing-core-1.2.3.jar pom.xml
 Be sure you modified `<artifactId>` entry in `pom.xml` before uploading `pdf.jar` and `dxf.jar`.
 More on pushing manually to clojars: https://github.com/ato/clojars-web/wiki/Pushing#ssh  
 5 - Check if jars were uploaded successfully:
-http://clojars.org/quil/processing-core
-http://clojars.org/quil/processing-pdf
-http://clojars.org/quil/processing-dfx  
+ * http://clojars.org/quil/processing-core
+ * http://clojars.org/quil/processing-pdf
+ * http://clojars.org/quil/processing-dfx  
+ * http://clojars.org/quil/processing-svg  
+
 6 - Modify `project.clj` to use new jars:
 ```clojure
 :dependencies [...
