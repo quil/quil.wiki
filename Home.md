@@ -9,3 +9,4 @@ Things are still growing around here...
 * [[Middleware]]
 * [[Functional mode|Functional-mode-(fun-mode)]]
 * [[How to add new example to quil.info|Adding-new-example-to-quil.info]]
+* [[How to create PDFs|Create-PDFs]]
