@@ -67,7 +67,7 @@ Sketch can do more than just using passed function as listener. It can process u
 
 ## Full code
 
-Here is the full example of the progress bar. Cljs is used so that you can play with it online: [link](http://quil.info/sketches/show/445343a932611cfede50ff7a2bb87c7c10de1827fa5b8a1b5d65a5b07dabcd20).
+Here is the full example of the progress bar. Cljs is used so that you can play with it online: [link](http://quil.info/sketches/show/307274905965be88d1658c21d70705ee292e556176ecddeca0e922a9f74d379f).
 
 ```clojure
 (ns progress-bar
@@ -97,23 +97,28 @@ Here is the full example of the progress bar. Cljs is used so that you can play 
 
 (defn start-sketch [state reset-progress-bar]
   (q/sketch
-    :host "test"
+    :host "host"
     :size [500 300]
     :draw #(draw @state)
     :mouse-clicked reset-progress-bar))
 
+; Returns random nubmer representing amount of time in milliseconds
+; to wait between updating progress bar.
 (defn rand-time-to-wait []
   (rand-nth [30 50 200]))
 
 (defn progress-bar-iteration [state]
+  ; Reset state to 0 once it reaches 100. Otherwise just increment it.
   (swap! state #(if (= % 100) 0 (inc %)))
+  ; Schedule next iteration using random delay.
   (js/setTimeout (partial progress-bar-iteration state)
                  (rand-time-to-wait)))
 
 (defn start-progress-bar []
-  (let [state (atom 0)]
+  (let [state (atom 0)
+        reset-progress-bar #(reset! state 0 )]
     (progress-bar-iteration state)
-    (start-sketch state #(reset! state 0 ))))
+    (start-sketch state reset-progress-bar)))
 
 (start-progress-bar)
 ```
