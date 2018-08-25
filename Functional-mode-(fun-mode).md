@@ -80,7 +80,7 @@ event is a number, either 1 or -1
  :raw-key \c  ; see quil.core/raw-key
 }
 ```
-**key-released**: (fn [old-state]) -> new-state  
+**key-released**: (fn [old-state event]) -> new-state  
 **key-typed**: (fn [old-state event]) -> new-state  
 ```clojure
 {:key :c      ; might be nil, see quil.core/key-as-keyword
