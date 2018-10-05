@@ -20,4 +20,26 @@ Snippets live in https://github.com/quil/quil/tree/master/src/cljc/quil/snippets
   (q/text (str "(q/abs -0.5) = " (q/abs -0.5)) 10 40))
 ```
 
-Snippet is defined using [`defsnippet`](https://github.com/quil/quil/blob/master/src/clj/quil/snippets/macro.clj#L4) macro. Name of the snippet doesn't really matter. It just need to be unique in the snippet file. Second argument is the name of the function this snippet is testing. For example in `abs` snippet we use many Quil functions (background, fill, text, abs) but in fact snippet exercises only `abs`. 
+Snippet is defined using [`defsnippet`](https://github.com/quil/quil/blob/master/src/clj/quil/snippets/macro.clj#L4) macro. Macro has documentation describing how to use it. Please note that comments in snippets should be added as `(comment "hello world)` instead of `;hello world` so that they are not stripped by reader.
+
+### Testing snippets
+
+To run clj test use the following command:
+```bash
+MANUAL=true lein test :only quil.snippet/quil_snippets_math_calculation_abs
+```
+Substituting `match_calculation_abs` with snippet's category_subcategory_name. 
+
+To run cljs use the following commands:
+```bash
+lein with-profile cljs-testing do cljsbuild once tests, ring server
+```
+It will compile cljs snippets to js and starts a http server. Open "Common Quil API tests", select your snippet and it should render it. 
+
+### Running all snippets
+
+TODO
+
+### Generate documention
+
+TODO  
