@@ -11,7 +11,7 @@ Create an issue in [quil-site](https://github.com/quil/quil-site/issues) repo pr
 So you decided to do everything by yourself. Brave decision! Here is the outline of steps involved:
 
 0. Fork [quil-site](https://github.com/quil/quil-site) repo and clone to your computer. 
-1. Create a new file under `src/cljs/quil_site/examples/your_sketch.cljs` where `your_sketch` - actual name of the sketch. Please follow the style of other sketches in that folder, e.g. [leaf.cljs](https://github.com/quil/quil-site/blob/master/src/cljs/main/quil_site/examples/leaf.cljs). All lines that end with `;DELETE` will be removed from the sketch source when users open its source code. 
+1. Create a new file under `src/cljs/main/quil_site/examples/your_sketch.cljs` where `your_sketch` - actual name of the sketch. Please follow the style of other sketches in that folder, e.g. [leaf.cljs](https://github.com/quil/quil-site/blob/master/src/cljs/main/quil_site/examples/leaf.cljs). All lines that end with `;DELETE` will be removed from the sketch source when users open its source code. 
 2. Run clojurescript compiler to check that everything compiles correctly `lein cljsbuild auto`. 
 3. In `project.clj` file add new entry in `:cljsbuild -> :builds -> :modules`. This is necessary because each example compiled as separate module (resulting in separate js file for each example). This way we can dynamically load only the modules necessary on a page. Unfortunately it means we have to list each example in `project.clj`. 
 4. Add new entry in `available-examples` vector in [main.cljs](https://github.com/quil/quil-site/blob/master/src/cljs/quil_site/main.cljs). The name should match the name you used in step 1 in `register-example!` function. 
