@@ -72,3 +72,50 @@ Now, on the REPL, reload the dynamic ns:
 
 Hey Presto! You should now be seeing coloured circles appear in your Quil illustration. Weep with joy! Now, just start hacking about in `dynamic.clj` and reloading the ns for an infinite stream of immediate joys.  
 For more exciting ideas have a look at [Functional Mode](https://github.com/quil/quil/wiki/Functional-mode-(fun-mode)).
+
+##### Calling API functions in REPL
+The example above used the quil function `random` to get random coordinates and colors for the circles. Most API functions only [work inside sketch functions](http://quil.info/api/math/random#random), i.e. `setup` and `draw`. When called in the REPL, you'll get an error like this:
+
+```clojure
+(quil.core/random 10)
+NullPointerException   quil.core/random (core.cljc:3027)
+```
+
+In order to call the functions directly in the REPL, they need to be wrapped with the current sketch:
+
+```clojure
+(quil.applet/with-applet quil-workflow.core/example 
+  (quil.core/random 10)) 
+``` 
+
+##### Pause/Unpause draw loop
+The `draw` function is [repeatedly called](http://quil.info/api/environment#defsketch) and redraws the sketch. To [pause](http://quil.info/api/structure#no-loop) this loop from within the REPL call:
+
+```clojure
+(quil.applet/with-applet quil-workflow.core/example
+  (quil.core/no-loop)
+```
+
+and `start-loop` 
+
+```clojure
+(quil.applet/with-applet quil-workflow.core/example
+  (quil.core/start-loop)
+```
+
+to [unpause](http://quil.info/api/structure#start-loop).
+
+##### Dealing with errors
+Because of the repeated calling of `draw`, any programming mistake leading to error is also repeatedly evaluated. For example changing the `draw` fn in `dynamic.clj` so that the call to `stroke` looks as follows
+
+```clojure
+(q/stroke (q/random 255) (q/random 255) (q/random 255) "oops")
+```
+
+and, on the REPL, reload the ns:
+
+```clojure
+(use :reload 'quil-workflow.dynamic)
+```
+
+produces many `java.lang.ClassCastException`, because string "oops" cannot be casted to float. To gracefully handle such mistakes, the `pause-on-error` [middleware](https://github.com/quil/quil/wiki/Middleware) comes in handy.
