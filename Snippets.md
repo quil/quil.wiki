@@ -42,4 +42,25 @@ TODO
 
 ### Generate documention
 
-TODO  
+Snippets are used in quil.info to provide examples how to use each function. During each Quil release we need to generate a `snippets.clj` file that contains info about all snippets. This file is later copied to quil-site as `snippets-data-$QUIL_VERSION.clj`. Here are the steps to generate the file:
+
+1. Compile cljs code that will generate cljs versions of all snippets: 
+```bash
+lein with-profile cljs-testing cljsbuild once snippets-generation
+``` 
+While compiling the file you might see an error "FileNotFoundException: snippets.clj (No such file or directory)". Ignore it, it caused by evaluation of different clj file.
+
+2. Open `snippets_generator.html` and copy data from the text area to a `snippets.clj` file that you need to create in root of quil repo.
+```bash
+google-chrome dev-resources/utils/snippets_generator.html
+```
+
+3. Now generate clj versions of all snippets. Run `lein repl` and then:
+```clojure
+(load-file "dev-resources/utils/snippets_generator.clj")
+```
+This script will append clj versions of snippets to the `snippets.clj`.
+
+4. Now copy `snippets.clj` to `snippets-data-$QUIL_VERSION.clj` in quil-site folder. 
+
+It would be nice to automate this process of generating snippets data, but current approach is ok given we have to do it once per release. 
