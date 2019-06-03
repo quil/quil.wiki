@@ -131,11 +131,11 @@ To see all differences for failed snippets try:
 ```shell
 $IMAGEVIEWER path/to/screenshots/folder/*difference*
 ```
-where $IMAGEVIEWER is your an image viewer. For example on ubuntu it can be `eog`.
+where $IMAGEVIEWER is your image viewer. For example on ubuntu it can be `eog`.
 
 #### Running clj
 
-In clj simply run regular tests like `lein test :set-0`, `lein test :set-1`, etc. It will automatically compare impages and print to console names of failed tests if diff exceeds thresold.
+In clj simply run regular tests like `lein test :set-0`, `lein test :set-1`, etc. It will automatically compare images and print to console names of failed tests if diff exceeds thresold.
 
 #### Running cljs
 
@@ -150,4 +150,3 @@ After that you can run the test that using webdriver goes through all snippets, 
 ```shell
 lein test :manual :only quil.snippet/all-cljs-snippets-produce-expected-output
 ```
-
