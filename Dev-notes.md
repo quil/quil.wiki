@@ -120,3 +120,34 @@ Basically script does following: download all dependencies of provided artifacts
 
 Congratulations! Finally you can have fun fixing all the issues caused by updating to the latest Processing!
 
+### Automated image tests
+
+Quil has tests that run all snippets, take screenshots and compare them with expected goldens which are stored in repo. It supports both clj and cljs. During test run a screenshot of the sketch is taken and compared with reference image. If difference exceeds threshold then snippet considered failed and `snippet-name-difference.png` is stored in the folder where screenshots are kept. 
+
+Ensure that you have imagemagick and geckodriver installed before running tests. Imagemagick required for both clj and cljs while geckodriver is needed only for cljs. 
+
+To see all differences for failed snippets try:
+
+```shell
+$IMAGEVIEWER path/to/screenshots/folder/*difference*
+```
+where $IMAGEVIEWER is your an image viewer. For example on ubuntu it can be `eog`.
+
+#### Running clj
+
+In clj simply run regular tests like `lein test :set-0`, `lein test :set-1`, etc. It will automatically compare impages and print to console names of failed tests if diff exceeds thresold.
+
+#### Running cljs
+
+Before running cljs test you need to compile cljs snippets and start test page server:
+
+```shell
+lein with-profile cljs-testing do cljsbuild once tests, ring server
+```
+
+After that you can run the test that using webdriver goes through all snippets, takes screenshots and compares them:
+
+```shell
+lein test :manual :only quil.snippet/all-cljs-snippets-produce-expected-output
+```
+
