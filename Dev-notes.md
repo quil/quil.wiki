@@ -137,6 +137,12 @@ where $IMAGEVIEWER is your image viewer. For example on ubuntu it can be `eog`.
 
 In clj simply run regular tests like `lein test :set-0`, `lein test :set-1`, etc. It will automatically compare images and print to console names of failed tests if diff exceeds thresold.
 
+To update screenshots (save existing screenshots as `foo-expected.png`) - prepend `UPDATE_SCREENSHOTS=true` to the `lein` command:
+
+```bash
+UPDATE_SCREENSHOTS=true lein test :set-0
+```
+
 #### Running cljs
 
 Before running cljs test you need to compile cljs snippets and start test page server:
