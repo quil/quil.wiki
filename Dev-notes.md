@@ -158,4 +158,4 @@ To update screenshots (save existing screenshots as `foo-expected.png`) - prepen
 ```bash
 UPDATE_SCREENSHOTS=true lein test :set-0
 ```
-
+Works for both clj and cljs.
