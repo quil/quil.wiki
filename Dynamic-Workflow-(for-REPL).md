@@ -119,3 +119,42 @@ and, on the REPL, reload the ns:
 ```
 
 produces many `java.lang.ClassCastException`, because string "oops" cannot be casted to float. To gracefully handle such mistakes, the `pause-on-error` [middleware](https://github.com/quil/quil/wiki/Middleware) comes in handy.
+
+##### An alternative repl workflow
+A slightly different approach if you want to heavily do REPL based development, is to use the code below.
+
+The advantage of this is the use of `#'` or [`var`](https://clojuredocs.org/clojure.core/var). It's use ensures that reevaluating the entire file in your editor means that the function definitions get changed directly. So for example if you change the definition of `update-state` or `draw-state`, re-evaluating the file means that instead of spawning a new quil sketch window, your existing window changes seamlessly.
+
+Note this isn't perfect, for example, changes to `setup` or if an exception causes `m/pause-on-error` to trigger, will often require re-creating the window, which can easily be done by temporarily changing the `defonce sketch` to `def sketch`, reevaluating it and then changing it back.
+
+However this provides a pleasant environment for rapid prototyping.
+
+```clojure
+(ns quil-example.core
+  (:require [quil.core :as q]
+            [quil.middleware :as m]))
+
+(defn setup []
+  (q/frame-rate 30)
+  (q/color-mode :hsb)
+  {:colour 140})
+
+(defn update-state [state]
+  {:color (mod (+ (:colour state) 0.7) 255)})
+
+(defn draw-state [state]
+  (q/background (:colour state)))
+
+(defn create-sketch []
+  (q/sketch
+    :title "Quil Example"
+    :size [500 500]
+    :setup #'setup
+    :update #'update-state
+    :draw #'draw-state
+    :renderer :p3d
+    :features [:keep-on-top]
+    :middleware [m/fun-mode m/pause-on-error]))
+
+(defonce sketch (create-sketch))
+```
