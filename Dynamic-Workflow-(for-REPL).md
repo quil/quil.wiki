@@ -120,7 +120,7 @@ and, on the REPL, reload the ns:
 
 produces many `java.lang.ClassCastException`, because string "oops" cannot be casted to float. To gracefully handle such mistakes, the `pause-on-error` [middleware](https://github.com/quil/quil/wiki/Middleware) comes in handy.
 
-##### An alternative repl workflow
+### An Alternative REPL Workflow
 A slightly different approach if you want to heavily do REPL based development, is to use the code below.
 
 The advantage of this is the use of `#'` or [`var`](https://clojuredocs.org/clojure.core/var). It's use ensures that reevaluating the entire file in your editor means that the function definitions get changed directly. So for example if you change the definition of `update-state` or `draw-state`, re-evaluating the file means that instead of spawning a new quil sketch window, your existing window changes seamlessly.
