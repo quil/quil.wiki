@@ -32,7 +32,7 @@ Finally, fire up a REPL for coding fun:
 nREPL server started on port 54408 on host 127.0.0.1
 ...
 
-user=> (use 'my-art.core :reload-all true)
+user=> (use 'my-art.core :reload-all)
 ```
 Behold, your first Quil painting...  
 
@@ -48,7 +48,7 @@ to
 
 Save and start sketch again:
 ```
-user=> (use 'my-art.core :reload-all true)
+user=> (use 'my-art.core :reload-all)
 ```
 
 Now circle rotates 3 times faster! For more advanced workflow where you don't need to close sketch window at all, but can update code on fly check [Dynamic Workflow for REPL](https://github.com/quil/quil/wiki/Dynamic-Workflow-(for-REPL)).
