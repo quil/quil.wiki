@@ -1,10 +1,11 @@
 ### using lein?
-* add this to your project.clj ("name of your project + core")
+1. add this to your `project.clj`
 
-ex :main "hello-quil.core"
+       :main "name-of-your-project.core"
 
 
-add this to your "projectname/src/core.clj"
-* (defn -main [& args])
+2. add this to your `projectname/src/core.clj`
 
-and then you can run lein run ! 
+       (defn -main [& args])
+
+and then you can run `lein run` ! 
