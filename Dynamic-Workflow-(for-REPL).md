@@ -140,7 +140,7 @@ However this provides a pleasant environment for rapid prototyping.
   {:colour 140})
 
 (defn update-state [state]
-  {:color (mod (+ (:colour state) 0.7) 255)})
+  {:colour (mod (+ (:colour state) 0.7) 255)})
 
 (defn draw-state [state]
   (q/background (:colour state)))
