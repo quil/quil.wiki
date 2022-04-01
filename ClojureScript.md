@@ -26,7 +26,7 @@ You can see a list of supported (in ClojureScript version) functions on this pag
 
 The main thing in Quil is ```defsketch``` macro. Therefore consider the main differences in this macro between Clojure and ClojureScript versions.
 
-The key point is that we have to assign sketch to a canvas element on a html page. This canvas element is specified using ```id``` field. This means that ClojureScript sketch has to "know" about the ```id```. Use ```:host``` property for that:
+The key point is that we have to assign sketch to a div element on a html page. This div element is specified using ```id``` field. This means that ClojureScript sketch has to "know" about the ```id```. Use ```:host``` property for that:
 
 ```Clojure
 (q/defsketch my-sketch-definition
@@ -37,10 +37,10 @@ The key point is that we have to assign sketch to a canvas element on a html pag
 
 somewhere on page:
 ```html
-<canvas id="canvas-id"></canvas>
+<div id="canvas-id"></div>
 ```
 
-If the ```:host``` property is not defined then Quil uses **sketch name** as ```id```. In previous example sketch name was ```my-sketch-definition```, so if we omitted ```:host``` property Quil would look for canvas with id ```my-sketch-definition```.
+If the ```:host``` property is not defined then Quil uses **sketch name** as ```id```. In previous example sketch name was ```my-sketch-definition```, so if we omitted ```:host``` property Quil would look for a div with id ```my-sketch-definition```.
 
 Currently you can use the following properties for ```defsketch``` macro in ClojureScript:
 
@@ -79,7 +79,7 @@ If you have not worked with ClojureScript before carefully read the links at the
 
 #### How to translate regular Quil sketch to ClojureScript
 
-1. Create an html page with ```canvas``` element with specified ```id``` field.
+1. Create an html page with ```div``` element with specified ```id``` field.
 2. Create a copy of sketch ```clj``` file with ```cljs``` extension.
 3. Add ```:include-macros true``` to ```(:require [quil.core :as q])```: `(:require [quil.core :as q :include-macros true])`.
 4. Add ```:host``` parameter to ```q/defsketch```.
@@ -138,7 +138,7 @@ HTML page:
   <script type="text/javascript" src="js/main.js"></script>
 </head>
 <body>
-  <canvas id="hello"></canvas>
+  <div id="hello"></div>
 </body>
 </html>
 ```
@@ -195,7 +195,7 @@ To run this sketch  call ```(hello.core/hello)``` from ClojureScript or ```hello
   <script type="text/javascript" src="js/main.js"></script>
 </head>
 <body>
-  <canvas id="hello"></canvas>
+  <div id="hello"></div>
   <button onclick="hello.core.hello()">Run sketch!</button>
 </body>
 </html>
