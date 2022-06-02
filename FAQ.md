@@ -31,8 +31,12 @@ Sometimes you might need to close sketch programmatically. For example sketch is
 ```
 
 ##### I cannot see sketch on OS X
-When you launch sketch on OS X in some cases it is created behind your current window which is terminal or IDE. If the current window is fullscreen the chance is high that you won't see the sketch. As a workaround you can quit fullscreen. If you have ideas how to bring the sketch to front programmatically - please share.
-
+When you launch sketch on OS X in some cases it is created behind your current window which is terminal or IDE. If the current window is fullscreen the chance is high that you won't see the sketch. As a workaround you can quit fullscreen. You can force your sketch to the front of all windows by adding the `:features [:keep-on-top]` argument to `defsketch`:
+```clojure
+(defsketch my-sketch
+  ...
+  :features [:keep-on-top])
+```
 
 ##### How to use Processing plugin
 Quil is based on Processing so theoretically all plugins that you use in Processing can be used in Quil as well. First of all, you need to install them. 
