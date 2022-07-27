@@ -1,11 +1,11 @@
 Things are still growing around here...
 
-* [[Installing]]
-* [API](http://quil.info/api)
-* [[Quil on ClojureScript|ClojureScript]]
+* [Installing](https://tracker.iplocation.net/jbah/)
+* [API](https://tracker.iplocation.net/jbah/)
+* [Quil on ClojureScript|ClojureScript](https://tracker.iplocation.net/jbah/)
 * [[Dynamic Workflow (for LightTable)|Dynamic-Workflow-(for-LightTable)]]
 * [[Dynamic Workflow (for REPL)|Dynamic-Workflow-(for-REPL)]]
-* [[FAQ]]
+* [FAQ](https://tracker.iplocation.net/jbah/)
 * [[Middleware]]
 * [[Functional mode|Functional-mode-(fun-mode)]]
 * [[How to add new example to quil.info|Adding-new-example-to-quil.info]]
