@@ -41,8 +41,8 @@ Example of `core.clj`:
 And here is `project.clj`:
 ```clojure
 (defproject runnable-quil "0.1.0-SNAPSHOT"
-  :dependencies [[org.clojure/clojure "1.8.0"]
-                 [quil "2.5.0"]]
+  :dependencies [[org.clojure/clojure "1.11.1"]
+                 [quil "4.3.1323"]]
   :aot [runnable-quil.core]
   :main runnable-quil.core)
 ```
