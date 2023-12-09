@@ -135,7 +135,7 @@ where $IMAGEVIEWER is your image viewer. For example on ubuntu it can be `eog`.
 
 #### Running clj
 
-In clj simply run regular tests like `lein test :set-0`, `lein test :set-1`, etc. It will automatically compare images and print to console names of failed tests if diff exceeds thresold.
+In clj simply run regular tests like `lein test`. It will automatically compare images and print to console names of failed tests if diff exceeds threshold.
 
 #### Running cljs
 
@@ -156,6 +156,10 @@ lein test :manual :only quil.snippet/all-cljs-snippets-produce-expected-output
 To update screenshots (save existing screenshots as `foo-expected.png`) - prepend `UPDATE_SCREENSHOTS=true` to the `lein` command:
 
 ```bash
-UPDATE_SCREENSHOTS=true lein test :set-0
+# all CLJ tests
+UPDATE_SCREENSHOTS=true lein test 
+# or to just update on test, in this example the output.save-frame test
+UPDATE_SCREENSHOTS=true lein test :only quil.snippet/quil_snippets_output_save-frame
+# cljs tests
+lein test :manual :only quil.snippet/all-cljs-snippets-produce-expected-output
 ```
-Works for both clj and cljs.
