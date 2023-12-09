@@ -177,5 +177,5 @@ UPDATE_SCREENSHOTS=true lein test
 # or to just update on test, in this example the output.save-frame test
 UPDATE_SCREENSHOTS=true lein test :only quil.snippet/quil_snippets_output_save-frame
 # cljs tests
-lein test :manual :only quil.snippet/all-cljs-snippets-produce-expected-output
+UPDATE SCREENSHOTS=true lein test :manual :only quil.snippet/all-cljs-snippets-produce-expected-output
 ```
