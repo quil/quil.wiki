@@ -135,7 +135,7 @@ where $IMAGEVIEWER is your image viewer. For example on ubuntu it can be `eog`.
 
 #### Running clj
 
-In clj simply run regular tests like `lein test`. It will automatically compare images and print to console names of failed tests if diff exceeds threshold. An example would be:
+In clj simply run regular tests like `lein test`. It will automatically compare images and print to console names of failed tests if diff exceeds threshold. An example snapshot difference failure would look like:
 
 ```
 lein test :only quil.snippet/quil_snippets_output_save-frame
