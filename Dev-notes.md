@@ -135,7 +135,23 @@ where $IMAGEVIEWER is your image viewer. For example on ubuntu it can be `eog`.
 
 #### Running clj
 
-In clj simply run regular tests like `lein test`. It will automatically compare images and print to console names of failed tests if diff exceeds threshold.
+In clj simply run regular tests like `lein test`. It will automatically compare images and print to console names of failed tests if diff exceeds threshold. An example would be:
+
+```
+lein test :only quil.snippet/quil_snippets_output_save-frame
+
+FAIL in (quil_snippets_output_save-frame) (test_util.clj:73)
+Image differences in "save-frame", see: dev-resources/snippet-snapshots/clj/normal/save-frame-difference.png
+dev-resources/snippet-snapshots/clj/normal/save-frame-actual.png PNG 500x500 500x500+0+0 8-bit sRGB 5870B 0.000u 0:00.000
+dev-resources/snippet-snapshots/clj/normal/save-frame-expected.png PNG 500x500 500x500+0+0 8-bit sRGB 3929B 0.000u 0:00.000
+
+expected: (<= result threshold)
+  actual: (not (<= 0.0974062 0.03))
+```
+
+The first line shows how to re-run just that test (possibly with the `MANUAL=true` environment variable to interact with the sketch while it's running). The "Image differences" line reports the diff image to inspect to see why it failed. The next two lines are output from `identify` which helps verify the sizes are equivalent. Finally we see can the see the threshold for comparison that was exceeded.
+
+This can be adjusted on a per snippet basis using the `:accepted-diff-threshold` key. Snippets can also skip the snapshot test entirely by setting `:skip-image-diff?` to true. Image diffs can be unreliable so feel free to either increase the threshold or skip the test entirely if it's not deterministic, or hard to keep it deterministic across different machines or architectures.
 
 #### Running cljs
 
