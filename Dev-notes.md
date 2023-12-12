@@ -3,7 +3,7 @@ Random useful notes for developing quil itself.
 ## Release process
 
 1. Run `lein do check, cljfmt check` and verify that there are no reflection warnings and that everything is formatted. 
-2. Run "automated" tests: `lein test`. If tests through open GL error and cannot be executed all in single run - run them using sets: `lein test :set-0`, `lein test :set-1`, etc. Watch out for exceptions in console. If you want to run tests one by one manually proceeding to the next test - use `MANUAL=true lein test`. 
+2. Run "automated" tests: `lein test`. Watch out for exceptions in console. If you want to run tests one by one manually proceeding to the next test - use `MANUAL=true lein test`. 
 3. Run manual Clojure tests: `lein test :manual`.
 4. Run manual ClojureScript tests: `lein with-profile cljs-testing do cljsbuild once tests, ring server`. Run both "automated" and manual tests. In Chrome, Firefox and ideally IE.
 5. Update version in `project.clj`. 
